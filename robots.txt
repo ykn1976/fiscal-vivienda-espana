@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ykn1976.github.io/fiscal-vivienda-espana/sitemap.xml
