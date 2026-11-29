@@ -3,22 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Calculadora ITP y Gastos de Compra en Comunidad de Madrid (2026) — 6%</title>
-  <meta name="description" content="Simulador actualizado 2026 de ITP (6%), IVA, AJD (0.75%), notaría y registro para comprar vivienda en Comunidad de Madrid." />
+  <title>Calculadora ITP, IVA y Gastos de Compra en Comunidad de Madrid (2026)</title>
+  <meta name="description" content="Calcule el ITP (6%), IVA, AJD (0.75%), Notaría, Registro y cuota hipotecaria para comprar vivienda en Comunidad de Madrid (Comunidad de Madrid) en 2026." />
   <link rel="canonical" href="https://ykn1976.github.io/fiscal-vivienda-espana/itp-madrid.html" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto es el ITP en Comunidad de Madrid en 2026?", "acceptedAnswer": {"@type": "Answer", "text": "En Comunidad de Madrid (Comunidad de Madrid), el tipo general del Impuesto de Transmisiones Patrimoniales (ITP) para vivienda de segunda mano es del 6%, existiendo un tipo reducido de referencia del 4% (Familia Numerosa (4%) / Bonificación habitual ≤250k€ (5,4%)). Madrid aplica el ITP general más competitivo de régimen común (6%), con bonificación del 10% en cuota (5,4% efectivo) para viviendas habituales hasta 250.000 € y tipo superreducido del 4% para familias numerosas."}}, {"@type": "Question", "name": "¿Qué impuestos paga una vivienda de obra nueva en Comunidad de Madrid?", "acceptedAnswer": {"@type": "Answer", "text": "La compra de obra nueva en Comunidad de Madrid tributa al 10% de IVA más un 0.75% de Actos Jurídicos Documentados (AJD), además de los aranceles de Notaría, Registro de la Propiedad y Gestoría."}}]}</script>
+  <link rel="alternate" hreflang="es" href="https://ykn1976.github.io/fiscal-vivienda-espana/itp-madrid.html" /><link rel="alternate" hreflang="ca" href="https://ykn1976.github.io/fiscal-vivienda-espana/ca/itp-madrid.html" /><link rel="alternate" hreflang="en" href="https://ykn1976.github.io/fiscal-vivienda-espana/en/itp-madrid.html" /><link rel="alternate" hreflang="de" href="https://ykn1976.github.io/fiscal-vivienda-espana/de/itp-madrid.html" /><link rel="alternate" hreflang="ru" href="https://ykn1976.github.io/fiscal-vivienda-espana/ru/itp-madrid.html" /><link rel="alternate" hreflang="x-default" href="https://ykn1976.github.io/fiscal-vivienda-espana/itp-madrid.html" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     * { border-radius: 0px !important; }
-    body {
-      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-      background-color: #F4F1EA;
-      color: #0B1220;
-      font-variant-numeric: tabular-nums;
-    }
+    body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background-color: #F4F1EA; color: #0B1220; font-variant-numeric: tabular-nums; }
     .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
     .line-b { border-bottom: 1px solid #D5CFC2; }
     .line-t { border-top: 1px solid #D5CFC2; }
@@ -26,23 +21,15 @@
     .line-box { border: 1px solid #D5CFC2; }
     .hero-grid-bg {
       background-color: #0B1220;
-      background-image:
-        linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-image: linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
       background-size: 48px 48px;
     }
-    input[type="range"] {
-      -webkit-appearance: none; appearance: none; width: 100%; height: 3px; background: #0B1220; outline: none;
-    }
-    input[type="range"]::-webkit-slider-thumb {
-      -webkit-appearance: none; appearance: none; width: 22px; height: 22px;
-      background: #C87D28; border: 2px solid #0B1220; cursor: ew-resize; transition: transform 120ms ease;
-    }
-    input[type="range"]::-webkit-slider-thumb:active { transform: scale(1.18); }
+    input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 3px; background: #0B1220; outline: none; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 22px; height: 22px; background: #C87D28; border: 2px solid #0B1220; cursor: ew-resize; }
     .bar-seg { transition: width 320ms cubic-bezier(0.22, 1, 0.36, 1); }
     .print-only { display: none; }
     @media print {
-      @page { size: A4 portrait; margin: 10mm 12mm; }
+      @page { size: A4 portrait; margin: 9mm 11mm; }
       * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
       .no-print { display: none !important; }
       .print-only { display: block !important; }
@@ -52,36 +39,32 @@
 </head>
 <body class="antialiased selection:bg-[#C87D28] selection:text-white">
 
-  <!-- Architectural Dark Fintech Header + Hero -->
+  <!-- Header + 5-Language Switcher -->
   <div class="no-print hero-grid-bg text-[#F4F1EA] border-b border-white/15">
     <header class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4 border-b border-white/10">
       <a href="index.html" class="flex items-center gap-3">
         <span class="px-2 py-0.5 bg-[#C87D28] text-[#0B1220] text-[11px] font-extrabold tracking-widest">ES·26</span>
         <span class="font-serif text-2xl font-bold tracking-tight">FiscalVivienda España</span>
-        <span class="hidden sm:inline text-[11px] uppercase tracking-[0.16em] text-slate-400 border-l border-white/15 pl-3">Observatorio Tributario Inmobiliario</span>
+        <span class="hidden md:inline text-[11px] uppercase tracking-[0.14em] text-slate-400 border-l border-white/15 pl-3">Observatorio Tributario Inmobiliario</span>
       </a>
-      <nav class="flex items-center gap-6 text-xs uppercase tracking-[0.12em] font-semibold text-slate-300">
-        <a href="#calculadora" class="hover:text-[#F59E0B] transition">Simulador</a>
-        <a href="#comparativa" class="hover:text-[#F59E0B] transition">Ranking CC.AA.</a>
-        <a href="#comunidades" class="hover:text-[#F59E0B] transition">17 Regiones</a>
-        <a href="https://ykn1976.github.io/importar-coche-espana/" target="_blank" class="text-[#F59E0B] hover:underline">BOE Coches ↗</a>
-      </nav>
+      <div class="flex flex-wrap items-center gap-4">
+        <nav class="hidden sm:flex items-center gap-5 text-xs uppercase tracking-[0.12em] font-semibold text-slate-300">
+          <a href="#calculadora" class="hover:text-[#F59E0B] transition"> Calculator</a>
+          <a href="#comunidades" class="hover:text-[#F59E0B] transition">17 CC.AA.</a>
+          <a href="https://ykn1976.github.io/importar-coche-espana/" target="_blank" class="text-[#F59E0B] hover:underline">BOE Auto ↗</a>
+        </nav>
+        <div class="flex items-center border border-white/20"><span class="px-2 py-1 bg-[#C87D28] text-white text-[11px] font-bold">ES</span><a href="ca/itp-madrid.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold transition">CA</a><a href="en/itp-madrid.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold transition">EN</a><a href="de/itp-madrid.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold transition">DE</a><a href="ru/itp-madrid.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold transition">RU</a></div>
+      </div>
     </header>
 
-    <div class="max-w-7xl mx-auto px-6 py-10 lg:py-12 grid lg:grid-cols-12 gap-8 items-end">
+    <div class="max-w-7xl mx-auto px-6 py-10 grid lg:grid-cols-12 gap-8 items-end">
       <div class="lg:col-span-8">
         <div class="inline-flex items-center gap-2 px-3 py-1 bg-white/5 border border-white/15 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#F59E0B]">
           <span>NORMATIVA AUTONÓMICA VIGENTE 2026 · COMUNIDAD DE MADRID</span>
         </div>
-        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[58px] font-bold text-white leading-[1.03] mt-4">
-          Impuestos y Gastos de Compra de Vivienda en <span class="italic text-[#F59E0B]">Comunidad de Madrid</span>
-        </h1>
-        <p class="text-sm text-slate-300 mt-3 max-w-2xl leading-relaxed">
-          Cálculo exacto de <strong>ITP (6%)</strong>, <strong>IVA (10%)</strong>, <strong>AJD (0.75%)</strong>, aranceles notariales, registrales y estructura hipotecaria en Comunidad de Madrid.
-        </p>
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[56px] font-bold text-white leading-[1.04] mt-4">Impuestos y Gastos de Compra de Vivienda en <span class='italic text-[#F59E0B]'>Comunidad de Madrid</span></h1>
+        <p class="text-sm text-slate-300 mt-3 max-w-2xl leading-relaxed">Simulador oficial 2026 de <strong>ITP (6%)</strong>, <strong>IVA (10%)</strong>, <strong>AJD (0.75%)</strong>, aranceles notariales y estructura hipotecaria en Comunidad de Madrid.</p>
       </div>
-
-      <!-- Live Top KPI Strip -->
       <div class="lg:col-span-4 grid grid-cols-2 border border-white/15 bg-[#0F182B]">
         <div class="p-4 border-r border-white/15">
           <div class="text-[10px] uppercase tracking-widest text-slate-400">Tipo General ITP</div>
@@ -97,41 +80,34 @@
     </div>
   </div>
 
-  <!-- Main Workspace -->
+  <!-- Interactive Workspace -->
   <main id="calculadora" class="no-print max-w-7xl mx-auto px-4 sm:px-6 py-10">
-
-    <!-- Live Visual Capital Structure Bar -->
-    <div class="no-print bg-white line-box p-5 sm:p-6 mb-8 shadow-sm">
+    <div class="bg-white line-box p-5 sm:p-6 mb-8 shadow-sm">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
         <span class="text-xs font-bold uppercase tracking-[0.14em] text-[#0B1220]">Estructura Financiera Total del Desembolso</span>
-        <span class="text-xs text-slate-500" id="barTotalCaption">Desembolso total: 0 €</span>
+        <span class="text-xs text-slate-500" id="barTotalCaption">Total: 0 €</span>
       </div>
       <div class="w-full h-5 bg-[#E8E3D9] flex overflow-hidden border border-[#0B1220]/20">
-        <div id="segLoan" class="bar-seg bg-[#0B1220] h-full" style="width: 72%" title="Hipoteca Bancaria"></div>
-        <div id="segDown" class="bar-seg bg-[#475569] h-full" style="width: 18%" title="Entrada Neta Comprador"></div>
-        <div id="segTax" class="bar-seg bg-[#C87D28] h-full" style="width: 8%" title="Impuestos Autonómicos"></div>
-        <div id="segFees" class="bar-seg bg-[#D97706]/55 h-full" style="width: 2%" title="Notaría, Registro y Gestoría"></div>
+        <div id="segLoan" class="bar-seg bg-[#0B1220] h-full" style="width: 72%"></div>
+        <div id="segDown" class="bar-seg bg-[#475569] h-full" style="width: 18%"></div>
+        <div id="segTax" class="bar-seg bg-[#C87D28] h-full" style="width: 8%"></div>
+        <div id="segFees" class="bar-seg bg-[#D97706]/55 h-full" style="width: 2%"></div>
       </div>
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-3 text-[11px]">
         <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#0B1220] inline-block"></span><span>Préstamo Banco: <strong id="legLoan">0 €</strong></span></div>
-        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#475569] inline-block"></span><span>Entrada (20%): <strong id="legDown">0 €</strong></span></div>
-        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#C87D28] inline-block"></span><span>Impuestos (Comunidad de Madrid): <strong id="legTax">0 €</strong></span></div>
-        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#D97706]/55 inline-block"></span><span>Notaría + Registro + Tasación: <strong id="legFees">0 €</strong></span></div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#475569] inline-block"></span><span>Entrada Propia: <strong id="legDown">0 €</strong></span></div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#C87D28] inline-block"></span><span>Impuestos: <strong id="legTax">0 €</strong></span></div>
+        <div class="flex items-center gap-2"><span class="w-3 h-3 bg-[#D97706]/55 inline-block"></span><span>Notaría + Tasación: <strong id="legFees">0 €</strong></span></div>
       </div>
     </div>
 
     <div class="grid lg:grid-cols-12 gap-8 items-start">
-      <!-- Left Column: Interactive Controls -->
-      <div class="no-print lg:col-span-6 bg-white line-box p-6 sm:p-8 space-y-6 shadow-sm">
+      <div class="lg:col-span-6 bg-white line-box p-6 sm:p-8 space-y-6 shadow-sm">
         <div>
           <label class="block text-xs font-bold uppercase tracking-[0.14em] text-slate-500 mb-2.5">1. Régimen de Transmisión</label>
           <div class="grid grid-cols-2 line-box">
-            <button type="button" id="btnUsed" onclick="setMode('used')" class="py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-[#0B1220] text-white line-r">
-              Segunda Mano (ITP)
-            </button>
-            <button type="button" id="btnNew" onclick="setMode('new')" class="py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-white text-[#0B1220] hover:bg-slate-100">
-              Obra Nueva (IVA + AJD)
-            </button>
+            <button type="button" id="btnUsed" onclick="setMode('used')" class="py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-[#0B1220] text-white line-r">Segunda Mano (ITP)</button>
+            <button type="button" id="btnNew" onclick="setMode('new')" class="py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-white text-[#0B1220] hover:bg-slate-100">Obra Nueva (IVA + AJD)</button>
           </div>
         </div>
 
@@ -141,8 +117,6 @@
             <span class="font-serif text-3xl sm:text-4xl font-bold text-[#0B1220]" id="priceDisplay">385,000 €</span>
           </div>
           <input id="priceRange" type="range" min="60000" max="2000000" step="5000" value="385000" oninput="syncPrice(this.value)" />
-
-          <!-- Quick Price Chips -->
           <div class="grid grid-cols-5 gap-1.5 mt-3">
             <button type="button" onclick="syncPrice(180000)" class="py-1.5 bg-[#F4F1EA] hover:bg-[#0B1220] hover:text-white line-box text-[11px] font-semibold transition">180k €</button>
             <button type="button" onclick="syncPrice(320000)" class="py-1.5 bg-[#F4F1EA] hover:bg-[#0B1220] hover:text-white line-box text-[11px] font-semibold transition">320k €</button>
@@ -150,7 +124,6 @@
             <button type="button" onclick="syncPrice(850000)" class="py-1.5 bg-[#F4F1EA] hover:bg-[#0B1220] hover:text-white line-box text-[11px] font-semibold transition">850k €</button>
             <button type="button" onclick="syncPrice(1250000)" class="py-1.5 bg-[#F4F1EA] hover:bg-[#0B1220] hover:text-white line-box text-[11px] font-semibold transition">1,25M €</button>
           </div>
-
           <div class="mt-3 flex items-center justify-between gap-3 bg-[#F4F1EA] px-3.5 py-2 line-box">
             <span class="text-xs text-slate-600 font-medium">Importe exacto de escritura (€):</span>
             <input id="priceNumber" type="number" min="20000" max="15000000" step="1000" value="385000" oninput="syncPrice(this.value)" class="px-3 py-1 bg-white line-box text-sm font-bold w-36 text-right focus:outline-none focus:border-[#0B1220]" />
@@ -176,30 +149,29 @@
             <div>
               <label class="block text-[11px] font-semibold text-slate-600 mb-1">% Financiado (LTV)</label>
               <select id="ltvSelect" onchange="recalc()" class="w-full p-2.5 bg-white line-box text-xs font-semibold">
-                <option value="0.80" selected>80% (1ª Vivienda Habitual)</option>
-                <option value="0.70">70% (2ª Residencia / Inversión)</option>
-                <option value="0.90">90% (Jóvenes / Aval ICO)</option>
-                <option value="0.60">60% (No Residentes / Patrimonial)</option>
+                <option value="0.80" selected>80% (Resident Standard)</option>
+                <option value="0.70">70% (Non-Resident EU / 2nd Home)</option>
+                <option value="0.90">90% (Young Buyers / ICO)</option>
+                <option value="0.60">60% (Non-EU / Wealth Asset)</option>
               </select>
             </div>
             <div>
               <label class="block text-[11px] font-semibold text-slate-600 mb-1">Tipo de Interés (TIN 30 años)</label>
               <select id="rateSelect" onchange="recalc()" class="w-full p-2.5 bg-white line-box text-xs font-semibold">
-                <option value="2.55" selected>2,55% Fijo Bonificado</option>
-                <option value="2.95">2,95% Fijo Sin Nómina</option>
-                <option value="3.35">3,35% Hipoteca No Residentes</option>
+                <option value="2.55" selected>2,55% Fixed Bonificado</option>
+                <option value="2.95">2,95% Fixed Standard</option>
+                <option value="3.35">3,35% Non-Resident Fixed</option>
               </select>
             </div>
           </div>
         </div>
 
         <div class="pt-3 text-xs text-slate-700 bg-[#F4F1EA] p-4 line-box leading-relaxed border-l-4 border-l-[#C87D28]">
-          <strong class="text-[#0B1220] uppercase tracking-wider text-[11px] block mb-1">Criterio Tributario Comunidad de Madrid:</strong>
+          <strong class="text-[#0B1220] uppercase tracking-wider text-[11px] block mb-1">Comunidad de Madrid:</strong>
           Madrid aplica el ITP general más competitivo de régimen común (6%), con bonificación del 10% en cuota (5,4% efectivo) para viviendas habituales hasta 250.000 € y tipo superreducido del 4% para familias numerosas.
         </div>
       </div>
 
-      <!-- Right Column: Live Official Breakdown + Native CPA Slots -->
       <div class="lg:col-span-6 space-y-6">
         <div class="bg-white line-box p-6 sm:p-8 shadow-xl">
           <div class="flex items-center justify-between pb-4 line-b">
@@ -207,37 +179,19 @@
               <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-[#C87D28]">HOJA DE LIQUIDACIÓN 2026</span>
               <h2 class="font-serif text-3xl font-bold text-[#0B1220]">Comunidad de Madrid</h2>
             </div>
-            <button type="button" onclick="window.print()" class="no-print px-4 py-2.5 bg-[#0B1220] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#C87D28] transition">
-              ⎙ Imprimir / PDF
+            <button type="button" onclick="window.print()" class="px-4 py-2.5 bg-[#0B1220] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#C87D28] transition">
+              ⎙ Imprimir Memorándum PDF
             </button>
           </div>
 
           <table class="w-full text-xs mt-4 border-collapse">
             <tbody class="divide-y divide-[#E2DDD3]">
-              <tr>
-                <td class="py-3 text-slate-600">Valor escriturado del inmueble</td>
-                <td class="py-3 text-right font-semibold text-[#0B1220]" id="rowPrice">0 €</td>
-              </tr>
-              <tr class="bg-amber-50/50">
-                <td class="py-3.5 px-2 font-medium text-[#0B1220]" id="rowTaxLabel">Impuesto ITP (Comunidad de Madrid)</td>
-                <td class="py-3.5 px-2 text-right font-bold text-[#C87D28] text-sm" id="rowTaxVal">0 €</td>
-              </tr>
-              <tr>
-                <td class="py-3 text-slate-600">Aranceles de Notaría (escritura compraventa)</td>
-                <td class="py-3 text-right font-semibold" id="rowNotary">0 €</td>
-              </tr>
-              <tr>
-                <td class="py-3 text-slate-600">Inscripción en Registro de la Propiedad</td>
-                <td class="py-3 text-right font-semibold" id="rowRegistry">0 €</td>
-              </tr>
-              <tr>
-                <td class="py-3 text-slate-600">Gestoría administrativa y liquidación Modelo 600</td>
-                <td class="py-3 text-right font-semibold" id="rowGestoria">420 €</td>
-              </tr>
-              <tr id="rowTasacionWrap">
-                <td class="py-3 text-slate-600">Tasación oficial homologada (ECO/805/2003)</td>
-                <td class="py-3 text-right font-semibold" id="rowTasacion">380 €</td>
-              </tr>
+              <tr><td class="py-3 text-slate-600">Valor escriturado del inmueble</td><td class="py-3 text-right font-semibold text-[#0B1220]" id="rowPrice">0 €</td></tr>
+              <tr class="bg-amber-50/50"><td class="py-3.5 px-2 font-medium text-[#0B1220]" id="rowTaxLabel">ITP (Comunidad de Madrid)</td><td class="py-3.5 px-2 text-right font-bold text-[#C87D28] text-sm" id="rowTaxVal">0 €</td></tr>
+              <tr><td class="py-3 text-slate-600">Aranceles de Notaría (escritura compraventa)</td><td class="py-3 text-right font-semibold" id="rowNotary">0 €</td></tr>
+              <tr><td class="py-3 text-slate-600">Inscripción en Registro de la Propiedad</td><td class="py-3 text-right font-semibold" id="rowRegistry">0 €</td></tr>
+              <tr><td class="py-3 text-slate-600">Gestoría administrativa y Modelo 600</td><td class="py-3 text-right font-semibold" id="rowGestoria">420 €</td></tr>
+              <tr id="rowTasacionWrap"><td class="py-3 text-slate-600">Tasación oficial homologada (ECO/805/2003)</td><td class="py-3 text-right font-semibold" id="rowTasacion">380 €</td></tr>
             </tbody>
             <tfoot>
               <tr class="bg-[#F4F1EA] line-t">
@@ -251,7 +205,6 @@
             </tfoot>
           </table>
 
-          <!-- Savings Needed & Monthly Payment Strip -->
           <div id="mortgageSummaryStrip" class="mt-5 grid sm:grid-cols-2 gap-3 pt-4 line-t">
             <div class="p-4 bg-[#F4F1EA] line-box">
               <div class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Ahorro Propio Necesario</div>
@@ -266,185 +219,126 @@
           </div>
         </div>
 
-        <!-- MONETIZATION SLOT 1: High-Ticket Mortgage CPA -->
-        <div class="no-print hero-grid-bg text-white p-6 line-box shadow-lg">
-          <div class="flex items-center justify-between">
-            <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-[#F59E0B]">COMPARADOR HIPOTECARIO 2026</span>
-            <span class="text-[10px] px-2 py-0.5 bg-emerald-500/20 text-emerald-300 font-bold uppercase">Sin Comisiones</span>
-          </div>
-          <h3 class="font-serif text-2xl font-bold mt-1.5">¿Necesita hipoteca? Compare ofertas vinculantes de +20 bancos en España</h3>
+        <div class="hero-grid-bg text-white p-6 line-box shadow-lg">
+          <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-[#F59E0B]">COMPARADOR HIPOTECARIO 2026</span>
+          <h3 class="font-serif text-2xl font-bold mt-1">¿Necesita hipoteca? Compare ofertas vinculantes de +20 bancos en España</h3>
           <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Estudio gratuito sin compromiso. Ahorre hasta 18.400 € en intereses con tipos fijos y mixtos bonificados.</p>
           <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="mt-4 inline-block w-full text-center bg-[#C87D28] hover:bg-[#D97706] text-white font-bold text-xs uppercase tracking-[0.12em] py-4 px-5 transition">
             Simular Mejores Hipotecas Gratis →
           </a>
         </div>
-
-        <!-- MONETIZATION SLOT 2: Home & Life Insurance CPA -->
-        <div class="no-print bg-white p-5 line-box flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <div>
-            <span class="text-[10px] font-bold uppercase tracking-widest text-[#C87D28]">AHORRO EN GASTOS VINCULADOS</span>
-            <h4 class="font-bold text-sm text-[#0B1220] mt-0.5">No contrate el seguro del banco: ahorre hasta un 45% anual</h4>
-            <p class="text-xs text-slate-600 mt-0.5">La Ley de Crédito Inmobiliario prohíbe obligarle a contratar el seguro de vida u hogar con el banco.</p>
-          </div>
-          <a href="https://www.rastreator.com/seguros-de-hogar.aspx" target="_blank" rel="sponsored noopener" class="shrink-0 px-4 py-3 bg-[#F4F1EA] hover:bg-[#0B1220] hover:text-white line-box text-xs font-bold uppercase tracking-wider transition">
-            Comparar →
-          </a>
-        </div>
       </div>
     </div>
 
-    <!-- Live Regional Tax Comparison Bar Chart -->
-    <section id="comparativa" class="no-print mt-12 bg-white line-box p-6 sm:p-8">
+    <section id="comparativa" class="mt-12 bg-white line-box p-6 sm:p-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 line-b">
-        <div>
-          <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-[#C87D28]">RANKING FISCAL AUTONÓMICO 2026</span>
-          <h2 class="font-serif text-3xl font-bold text-[#0B1220] mt-0.5">¿Cuánto pagaría de ITP este mismo inmueble en otras comunidades?</h2>
-        </div>
-        <span class="text-xs text-slate-500">Comparativa en tiempo real para <strong id="benchPriceLabel">0 €</strong></span>
+        <h2 class="font-serif text-3xl font-bold text-[#0B1220]">¿Cuánto pagaría de ITP este mismo inmueble en otras comunidades?</h2>
+        <span class="text-xs text-slate-500"><strong id="benchPriceLabel">0 €</strong></span>
       </div>
       <div id="benchmarkBars" class="mt-5 space-y-3 text-xs"></div>
     </section>
 
-    <!-- SEO Internal Linking Matrix: All 17 Autonomous Communities -->
-    <section id="comunidades" class="no-print mt-12 pt-10 line-t">
-      <h2 class="font-serif text-3xl font-bold text-[#0B1220]">Impuesto ITP y AJD por Comunidad Autónoma en 2026</h2>
-      <p class="text-xs text-slate-600 mt-1 mb-5">Seleccione una comunidad autónoma para abrir su calculadora normativa específica:</p>
-      <div class="flex flex-wrap gap-2">
-        <a href="itp-madrid.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Comunidad de Madrid (6%)</a><a href="itp-cataluna.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Cataluña (10%)</a><a href="itp-comunidad-valenciana.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Comunidad Valenciana (9%)</a><a href="itp-andalucia.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Andalucía (7%)</a><a href="itp-baleares.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Islas Baleares (8%)</a><a href="itp-canarias.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Canarias (6.5%)</a><a href="itp-pais-vasco.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">País Vasco (4%)</a><a href="itp-galicia.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Galicia (8%)</a><a href="itp-murcia.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Región de Murcia (7.75%)</a><a href="itp-aragon.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Aragón (8%)</a><a href="itp-asturias.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Principado de Asturias (8%)</a><a href="itp-cantabria.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Cantabria (9%)</a><a href="itp-castilla-y-leon.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Castilla y León (8%)</a><a href="itp-castilla-la-mancha.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Castilla-La Mancha (9%)</a><a href="itp-extremadura.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Extremadura (8%)</a><a href="itp-navarra.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">Comunidad Foral de Navarra (6%)</a><a href="itp-la-rioja.html" class="px-3 py-2 border border-[#D6D1C7] bg-white hover:bg-[#0F172A] hover:text-white text-xs font-medium transition">La Rioja (7%)</a>
-      </div>
+    <section id="comunidades" class="mt-12 pt-10 line-t">
+      <h2 class="font-serif text-3xl font-bold text-[#0B1220] mb-4">Impuesto ITP y AJD por Comunidad Autónoma en 2026</h2>
+      <div class="flex flex-wrap gap-2"><a href="itp-madrid.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Comunidad de Madrid (6%)</a><a href="itp-cataluna.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Cataluña (10%)</a><a href="itp-comunidad-valenciana.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Comunidad Valenciana (9%)</a><a href="itp-andalucia.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Andalucía (7%)</a><a href="itp-baleares.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Islas Baleares (8%)</a><a href="itp-canarias.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Canarias (6.5%)</a><a href="itp-pais-vasco.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">País Vasco (4%)</a><a href="itp-galicia.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Galicia (8%)</a><a href="itp-murcia.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Región de Murcia (7.75%)</a><a href="itp-aragon.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Aragón (8%)</a><a href="itp-asturias.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Principado de Asturias (8%)</a><a href="itp-cantabria.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Cantabria (9%)</a><a href="itp-castilla-y-leon.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Castilla y León (8%)</a><a href="itp-castilla-la-mancha.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Castilla-La Mancha (9%)</a><a href="itp-extremadura.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Extremadura (8%)</a><a href="itp-navarra.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Comunidad Foral de Navarra (6%)</a><a href="itp-la-rioja.html" class="px-3 py-2 border border-[#D5CFC2] bg-white hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">La Rioja (7%)</a></div>
     </section>
 
-    <!-- SEO Internal Linking Matrix: 70+ Major Spanish Municipalities -->
-    <section id="municipios" class="no-print mt-12 pt-8 line-t">
-      <h2 class="font-serif text-2xl font-bold text-[#0B1220]">Simuladores Locales por Municipio en España</h2>
-      <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-x-4 gap-y-1.5 mt-4">
-        <a href="gastos-compra-madrid-capital.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Madrid Capital</a><a href="gastos-compra-pozuelo-de-alarcon.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Pozuelo de Alarcón</a><a href="gastos-compra-majadahonda.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Majadahonda</a><a href="gastos-compra-las-rozas.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Las Rozas de Madrid</a><a href="gastos-compra-boadilla-del-monte.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Boadilla del Monte</a><a href="gastos-compra-alcobendas.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Alcobendas</a><a href="gastos-compra-getafe.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Getafe</a><a href="gastos-compra-alcala-de-henares.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Alcalá de Henares</a><a href="gastos-compra-mostoles.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Móstoles</a><a href="gastos-compra-barcelona.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Barcelona</a><a href="gastos-compra-sant-cugat-del-valles.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Sant Cugat del Vallès</a><a href="gastos-compra-sitges.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Sitges</a><a href="gastos-compra-castelldefels.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Castelldefels</a><a href="gastos-compra-badalona.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Badalona</a><a href="gastos-compra-sabadell.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Sabadell</a><a href="gastos-compra-terrassa.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Terrassa</a><a href="gastos-compra-girona.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Girona</a><a href="gastos-compra-tarragona.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Tarragona</a><a href="gastos-compra-valencia.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Valencia</a><a href="gastos-compra-alicante.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Alicante</a><a href="gastos-compra-benidorm.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Benidorm</a><a href="gastos-compra-torrevieja.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Torrevieja</a><a href="gastos-compra-javea.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Jávea / Xàbia</a><a href="gastos-compra-denia.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Dénia</a><a href="gastos-compra-elche.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Elche</a><a href="gastos-compra-castellon-de-la-plana.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Castellón de la Plana</a><a href="gastos-compra-malaga.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Málaga</a><a href="gastos-compra-marbella.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Marbella</a><a href="gastos-compra-estepona.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Estepona</a><a href="gastos-compra-fuengirola.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Fuengirola</a><a href="gastos-compra-benalmadena.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Benalmádena</a><a href="gastos-compra-sevilla.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Sevilla</a><a href="gastos-compra-granada.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Granada</a><a href="gastos-compra-cordoba.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Córdoba</a><a href="gastos-compra-cadiz.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Cádiz</a><a href="gastos-compra-palma-de-mallorca.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Palma de Mallorca</a><a href="gastos-compra-calvia.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Calvià</a><a href="gastos-compra-ibiza.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Ibiza / Eivissa</a><a href="gastos-compra-santa-eularia.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Santa Eulària des Riu</a><a href="gastos-compra-mahon.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Mahón / Maó</a><a href="gastos-compra-las-palmas-de-gran-canaria.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Las Palmas de Gran Canaria</a><a href="gastos-compra-santa-cruz-de-tenerife.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Santa Cruz de Tenerife</a><a href="gastos-compra-costa-adeje.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Adeje / Costa Adeje</a><a href="gastos-compra-arona.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Arona (Los Cristianos)</a><a href="gastos-compra-san-bartolome-de-tirajana.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">San Bartolomé de Tirajana (Maspalomas)</a><a href="gastos-compra-bilbao.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Bilbao</a><a href="gastos-compra-san-sebastian.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Donostia / San Sebastián</a><a href="gastos-compra-vitoria-gasteiz.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Vitoria-Gasteiz</a><a href="gastos-compra-getxo.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Getxo</a><a href="gastos-compra-a-coruna.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">A Coruña</a><a href="gastos-compra-vigo.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Vigo</a><a href="gastos-compra-santiago-de-compostela.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Santiago de Compostela</a><a href="gastos-compra-pontevedra.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Pontevedra</a><a href="gastos-compra-murcia-capital.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Murcia Capital</a><a href="gastos-compra-cartagena.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Cartagena</a><a href="gastos-compra-la-manga.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">La Manga / San Javier</a><a href="gastos-compra-zaragoza.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Zaragoza</a><a href="gastos-compra-huesca.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Huesca</a><a href="gastos-compra-oviedo.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Oviedo</a><a href="gastos-compra-gijon.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Gijón</a><a href="gastos-compra-santander.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Santander</a><a href="gastos-compra-castro-urdiales.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Castro-Urdiales</a><a href="gastos-compra-valladolid.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Valladolid</a><a href="gastos-compra-salamanca.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Salamanca</a><a href="gastos-compra-burgos.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Burgos</a><a href="gastos-compra-toledo.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Toledo</a><a href="gastos-compra-guadalajara.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Guadalajara</a><a href="gastos-compra-albacete.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Albacete</a><a href="gastos-compra-badajoz.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Badajoz</a><a href="gastos-compra-caceres.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Cáceres</a><a href="gastos-compra-pamplona.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Pamplona / Iruña</a><a href="gastos-compra-logrono.html" class="text-xs text-[#475569] hover:text-[#B45309] underline decoration-[#CBD5E1] py-1">Logroño</a>
-      </div>
+    <section id="municipios" class="mt-12 pt-8 line-t">
+      <h2 class="font-serif text-2xl font-bold text-[#0B1220] mb-4">Simuladores Locales por Municipio en España</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-x-4 gap-y-1.5"><a href="gastos-compra-madrid-capital.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Madrid Capital</a><a href="gastos-compra-pozuelo-de-alarcon.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Pozuelo de Alarcón</a><a href="gastos-compra-majadahonda.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Majadahonda</a><a href="gastos-compra-las-rozas.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Las Rozas de Madrid</a><a href="gastos-compra-boadilla-del-monte.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Boadilla del Monte</a><a href="gastos-compra-alcobendas.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Alcobendas</a><a href="gastos-compra-getafe.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Getafe</a><a href="gastos-compra-alcala-de-henares.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Alcalá de Henares</a><a href="gastos-compra-mostoles.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Móstoles</a><a href="gastos-compra-barcelona.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Barcelona</a><a href="gastos-compra-sant-cugat-del-valles.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Sant Cugat del Vallès</a><a href="gastos-compra-sitges.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Sitges</a><a href="gastos-compra-castelldefels.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Castelldefels</a><a href="gastos-compra-badalona.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Badalona</a><a href="gastos-compra-sabadell.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Sabadell</a><a href="gastos-compra-terrassa.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Terrassa</a><a href="gastos-compra-girona.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Girona</a><a href="gastos-compra-tarragona.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Tarragona</a><a href="gastos-compra-valencia.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Valencia</a><a href="gastos-compra-alicante.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Alicante</a><a href="gastos-compra-benidorm.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Benidorm</a><a href="gastos-compra-torrevieja.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Torrevieja</a><a href="gastos-compra-javea.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Jávea / Xàbia</a><a href="gastos-compra-denia.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Dénia</a><a href="gastos-compra-elche.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Elche</a><a href="gastos-compra-castellon-de-la-plana.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Castellón de la Plana</a><a href="gastos-compra-malaga.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Málaga</a><a href="gastos-compra-marbella.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Marbella</a><a href="gastos-compra-estepona.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Estepona</a><a href="gastos-compra-fuengirola.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Fuengirola</a><a href="gastos-compra-benalmadena.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Benalmádena</a><a href="gastos-compra-sevilla.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Sevilla</a><a href="gastos-compra-granada.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Granada</a><a href="gastos-compra-cordoba.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Córdoba</a><a href="gastos-compra-cadiz.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Cádiz</a><a href="gastos-compra-palma-de-mallorca.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Palma de Mallorca</a><a href="gastos-compra-calvia.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Calvià</a><a href="gastos-compra-ibiza.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Ibiza / Eivissa</a><a href="gastos-compra-santa-eularia.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Santa Eulària des Riu</a><a href="gastos-compra-mahon.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Mahón / Maó</a><a href="gastos-compra-las-palmas-de-gran-canaria.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Las Palmas de Gran Canaria</a><a href="gastos-compra-santa-cruz-de-tenerife.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Santa Cruz de Tenerife</a><a href="gastos-compra-costa-adeje.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Adeje / Costa Adeje</a><a href="gastos-compra-arona.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Arona (Los Cristianos)</a><a href="gastos-compra-san-bartolome-de-tirajana.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">San Bartolomé de Tirajana (Maspalomas)</a><a href="gastos-compra-bilbao.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Bilbao</a><a href="gastos-compra-san-sebastian.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Donostia / San Sebastián</a><a href="gastos-compra-vitoria-gasteiz.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Vitoria-Gasteiz</a><a href="gastos-compra-getxo.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Getxo</a><a href="gastos-compra-a-coruna.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">A Coruña</a><a href="gastos-compra-vigo.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Vigo</a><a href="gastos-compra-santiago-de-compostela.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Santiago de Compostela</a><a href="gastos-compra-pontevedra.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Pontevedra</a><a href="gastos-compra-murcia-capital.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Murcia Capital</a><a href="gastos-compra-cartagena.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Cartagena</a><a href="gastos-compra-la-manga.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">La Manga / San Javier</a><a href="gastos-compra-zaragoza.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Zaragoza</a><a href="gastos-compra-huesca.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Huesca</a><a href="gastos-compra-oviedo.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Oviedo</a><a href="gastos-compra-gijon.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Gijón</a><a href="gastos-compra-santander.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Santander</a><a href="gastos-compra-castro-urdiales.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Castro-Urdiales</a><a href="gastos-compra-valladolid.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Valladolid</a><a href="gastos-compra-salamanca.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Salamanca</a><a href="gastos-compra-burgos.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Burgos</a><a href="gastos-compra-toledo.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Toledo</a><a href="gastos-compra-guadalajara.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Guadalajara</a><a href="gastos-compra-albacete.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Albacete</a><a href="gastos-compra-badajoz.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Badajoz</a><a href="gastos-compra-caceres.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Cáceres</a><a href="gastos-compra-pamplona.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Pamplona / Iruña</a><a href="gastos-compra-logrono.html" class="text-xs text-[#475569] hover:text-[#C87D28] underline decoration-[#CBD5E1] py-1">Logroño</a></div>
     </section>
   </main>
 
-  <!-- BESPOKE OLD-MONEY PRIVATE ADVISORY A4 PRINT DOSSIER -->
+  <!-- 10/10 PRIVATE-WEALTH A4 PRINT DOSSIER (QR + OMF BANCO DE ESPAÑA + [ ] CHECKLIST) -->
   <section id="printDossier" class="print-only">
     <div style="border: 1.5px solid #1B2838; padding: 4px;">
-      <div style="border: 1px solid #C8B58E; padding: 22px 26px; font-family: 'Cormorant Garamond', Georgia, serif; color: #1B2838;">
+      <div style="border: 1px solid #C8B58E; padding: 18px 22px; font-family: 'Cormorant Garamond', Georgia, serif; color: #1B2838;">
 
-        <!-- Institutional Masthead with Prominent Website URL -->
-        <div style="display:flex; justify-content:space-between; align-items:flex-end; border-bottom: 3px double #C8B58E; padding-bottom: 12px; margin-bottom: 16px;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; border-bottom: 3px double #C8B58E; padding-bottom: 10px; margin-bottom: 12px;">
           <div>
-            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; letter-spacing:0.22em; text-transform:uppercase; color:#B8860B; font-weight:700;">
-              OBSERVATORIO TRIBUTARIO INMOBILIARIO · MEMORÁNDUM TÉCNICO
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8.5px; letter-spacing:0.22em; text-transform:uppercase; color:#B8860B; font-weight:700;">
+              OBSERVATORIO TRIBUTARIO INMOBILIARIO · MEMORÁNDUM PATRIMONIAL RESERVADO
             </div>
-            <div style="font-size:26px; font-weight:700; color:#1B2838; line-height:1.1; margin-top:3px;">
-              FiscalVivienda España — Dossier Patrimonial 2026
+            <div style="font-size:23px; font-weight:700; color:#1B2838; line-height:1.1; margin-top:2px;">
+              FiscalVivienda España — Dossier de Adquisición 2026
             </div>
-            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:10px; color:#1B2838; font-weight:600; margin-top:4px;">
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9.5px; color:#1B2838; font-weight:600; margin-top:3px;">
               Portal Oficial: <span style="color:#B8860B; text-decoration:underline;">ykn1976.github.io/fiscal-vivienda-espana</span>
             </div>
           </div>
-          <div style="text-align:right; font-family:'Plus Jakarta Sans',sans-serif; font-size:9.5px; color:#555555; line-height:1.45;">
-            <div><strong style="color:#1B2838;">EXPEDIENTE:</strong> FV-2026-MAD84</div>
+          <div style="text-align:right; font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; color:#555555; line-height:1.4;">
+            <div><strong style="color:#1B2838;">EXPEDIENTE:</strong> FV-2026-MAD91</div>
             <div><strong style="color:#1B2838;">JURISDICCIÓN:</strong> Comunidad de Madrid (Comunidad de Madrid)</div>
-            <div><strong style="color:#1B2838;">EMISIÓN:</strong> 2026-11-29</div>
+            <div><strong style="color:#1B2838;">FECHA:</strong> 2026-11-29</div>
           </div>
         </div>
 
-        <!-- Executive BLUF Metrics Strip (3 Columns) -->
-        <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 16px;">
-          <div style="background:#F5EFE6; border-left: 3.5px solid #1B2838; padding: 10px 14px;">
-            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8.5px; text-transform:uppercase; letter-spacing:0.14em; color:#666666; font-weight:700;">Inversión Total (Inmueble + Gastos)</div>
-            <div id="pGrandTotal" style="font-size:24px; font-weight:700; color:#1B2838; margin-top:2px;">0 €</div>
+        <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 13px;">
+          <div style="background:#F5EFE6; border-left: 3.5px solid #1B2838; padding: 8px 12px;">
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8px; text-transform:uppercase; letter-spacing:0.12em; color:#666666; font-weight:700;">Inversión Total (Inmueble + Gastos)</div>
+            <div id="pGrandTotal" style="font-size:21px; font-weight:700; color:#1B2838; margin-top:1px;">0 €</div>
           </div>
-          <div style="background:#F5EFE6; border-left: 3.5px solid #B8860B; padding: 10px 14px;">
-            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8.5px; text-transform:uppercase; letter-spacing:0.14em; color:#666666; font-weight:700;">Fondos Propios Requeridos</div>
-            <div id="pCashNeeded" style="font-size:24px; font-weight:700; color:#B8860B; margin-top:2px;">0 €</div>
+          <div style="background:#F5EFE6; border-left: 3.5px solid #B8860B; padding: 8px 12px;">
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8px; text-transform:uppercase; letter-spacing:0.12em; color:#666666; font-weight:700;">Fondos Propios Requeridos</div>
+            <div id="pCashNeeded" style="font-size:21px; font-weight:700; color:#B8860B; margin-top:1px;">0 €</div>
           </div>
-          <div style="background:#F5EFE6; border-left: 3.5px solid #1B2838; padding: 10px 14px;">
-            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8.5px; text-transform:uppercase; letter-spacing:0.14em; color:#666666; font-weight:700;">Cuota Hipotecaria (30 años)</div>
-            <div id="pMonthly" style="font-size:24px; font-weight:700; color:#1B2838; margin-top:2px;">Sin hipoteca</div>
+          <div style="background:#F5EFE6; border-left: 3.5px solid #1B2838; padding: 8px 12px;">
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8px; text-transform:uppercase; letter-spacing:0.12em; color:#666666; font-weight:700;">Cuota Hipotecaria (30 años)</div>
+            <div id="pMonthly" style="font-size:21px; font-weight:700; color:#1B2838; margin-top:1px;">0 €/mes</div>
           </div>
         </div>
 
-        <!-- Section I: Itemized Tax & Notary Table -->
-        <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#1B2838; margin-bottom:6px;">
+        <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:0.15em; color:#1B2838; margin-bottom:5px;">
           I. Cuadro de Liquidación Tributaria y Arancelaria (Comunidad de Madrid)
         </div>
-        <table style="width:100%; border-collapse:collapse; font-family:'Plus Jakarta Sans',sans-serif; font-size:10.5px; margin-bottom:16px; border:1px solid #C8B58E;">
+        <table style="width:100%; border-collapse:collapse; font-family:'Plus Jakarta Sans',sans-serif; font-size:9.8px; margin-bottom:13px; border:1px solid #C8B58E;">
           <thead>
-            <tr style="background:#1B2838; color:#FFFFFF; font-size:9px; text-transform:uppercase; letter-spacing:0.12em;">
-              <th style="padding:7px 10px; text-align:left;">Concepto Jurídico / Tributario</th>
-              <th style="padding:7px 10px; text-align:left;">Base Legal / Norma</th>
-              <th style="padding:7px 10px; text-align:right;">Importe Estimado</th>
+            <tr style="background:#1B2838; color:#FFFFFF; font-size:8.5px; text-transform:uppercase; letter-spacing:0.1em;">
+              <th style="padding:6px 9px; text-align:left;">Concepto Jurídico / Tributario</th>
+              <th style="padding:6px 9px; text-align:left;">Base Legal</th>
+              <th style="padding:6px 9px; text-align:right;">Importe</th>
             </tr>
           </thead>
           <tbody>
-            <tr style="border-bottom:1px solid #E5DEC9;">
-              <td style="padding:7px 10px; font-weight:600;">Valor de adquisición escriturado</td>
-              <td style="padding:7px 10px; color:#555;">Escritura Pública de Compraventa</td>
-              <td id="pPrice" style="padding:7px 10px; text-align:right; font-weight:700;">0 €</td>
-            </tr>
-            <tr style="background:#F5EFE6; border-bottom:1px solid #E5DEC9;">
-              <td id="pTaxLabel" style="padding:7px 10px; font-weight:700; color:#B8860B;">Impuesto Autonómico ITP</td>
-              <td style="padding:7px 10px; color:#555;">RD Leg. 1/1993 · Ley Autonómica Comunidad de Madrid</td>
-              <td id="pTaxVal" style="padding:7px 10px; text-align:right; font-weight:700; color:#B8860B;">0 €</td>
-            </tr>
-            <tr style="border-bottom:1px solid #E5DEC9;">
-              <td style="padding:7px 10px;">Aranceles de Notaría (matriz y copias)</td>
-              <td style="padding:7px 10px; color:#555;">RD 1426/1989 Arancel Notarial</td>
-              <td id="pNotary" style="padding:7px 10px; text-align:right; font-weight:600;">0 €</td>
-            </tr>
-            <tr style="border-bottom:1px solid #E5DEC9;">
-              <td style="padding:7px 10px;">Inscripción en el Registro de la Propiedad</td>
-              <td style="padding:7px 10px; color:#555;">RD 1427/1989 Arancel Registral</td>
-              <td id="pRegistry" style="padding:7px 10px; text-align:right; font-weight:600;">0 €</td>
-            </tr>
-            <tr style="border-bottom:1px solid #E5DEC9;">
-              <td style="padding:7px 10px;">Gestoría administrativa y presentación Modelo 600</td>
-              <td style="padding:7px 10px; color:#555;">Tramitación telemática Hacienda Autonómica</td>
-              <td style="padding:7px 10px; text-align:right; font-weight:600;">420 €</td>
-            </tr>
-            <tr id="pTasacionRow" style="border-bottom:1px solid #C8B58E;">
-              <td style="padding:7px 10px;">Tasación oficial homologada Banco de España</td>
-              <td style="padding:7px 10px; color:#555;">Orden ECO/805/2003 (libre elección cliente)</td>
-              <td id="pTasacion" style="padding:7px 10px; text-align:right; font-weight:600;">380 €</td>
-            </tr>
+            <tr style="border-bottom:1px solid #E5DEC9;"><td style="padding:5.5px 9px; font-weight:600;">Valor escriturado del inmueble</td><td style="padding:5.5px 9px; color:#555;">Escritura Pública Compraventa</td><td id="pPrice" style="padding:5.5px 9px; text-align:right; font-weight:700;">0 €</td></tr>
+            <tr style="background:#F5EFE6; border-bottom:1px solid #E5DEC9;"><td id="pTaxLabel" style="padding:5.5px 9px; font-weight:700; color:#B8860B;">Impuesto Autonómico ITP</td><td style="padding:5.5px 9px; color:#555;">RD Leg. 1/1993 · Comunidad de Madrid</td><td id="pTaxVal" style="padding:5.5px 9px; text-align:right; font-weight:700; color:#B8860B;">0 €</td></tr>
+            <tr style="border-bottom:1px solid #E5DEC9;"><td style="padding:5.5px 9px;">Aranceles Notariales</td><td style="padding:5.5px 9px; color:#555;">RD 1426/1989 Arancel Notarial</td><td id="pNotary" style="padding:5.5px 9px; text-align:right; font-weight:600;">0 €</td></tr>
+            <tr style="border-bottom:1px solid #E5DEC9;"><td style="padding:5.5px 9px;">Registro de la Propiedad</td><td style="padding:5.5px 9px; color:#555;">RD 1427/1989 Arancel Registral</td><td id="pRegistry" style="padding:5.5px 9px; text-align:right; font-weight:600;">0 €</td></tr>
+            <tr style="border-bottom:1px solid #E5DEC9;"><td style="padding:5.5px 9px;">Gestoría y presentación Modelo 600</td><td style="padding:5.5px 9px; color:#555;">Tramitación telemática</td><td style="padding:5.5px 9px; text-align:right; font-weight:600;">420 €</td></tr>
+            <tr id="pTasacionRow" style="border-bottom:1px solid #C8B58E;"><td style="padding:5.5px 9px;">Tasación homologada Banco de España</td><td style="padding:5.5px 9px; color:#555;">Orden ECO/805/2003</td><td style="padding:5.5px 9px; text-align:right; font-weight:600;">380 €</td></tr>
             <tr style="background:#1B2838; color:#FFFFFF;">
-              <td colspan="2" style="padding:9px 10px; font-weight:700; text-transform:uppercase; font-size:9.5px; letter-spacing:0.1em;">
-                Total Impuestos y Gastos Anexos a la Compra (<span id="pPct">0%</span> sobre precio)
-              </td>
-              <td id="pExpenses" style="padding:9px 10px; text-align:right; font-weight:700; font-size:13px; color:#F59E0B;">0 €</td>
+              <td colspan="2" style="padding:7px 9px; font-weight:700; text-transform:uppercase; font-size:9px; letter-spacing:0.08em;">Total Impuestos y Gastos Anexos (<span id="pPct">0%</span>)</td>
+              <td id="pExpenses" style="padding:7px 9px; text-align:right; font-weight:700; font-size:12px; color:#F59E0B;">0 €</td>
             </tr>
           </tbody>
         </table>
 
-        <!-- Section II: Exclusive Fiscal & Legal Secrets ("Сокровенные знания") -->
-        <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#1B2838; margin-bottom:6px;">
-          II. Claves Jurídico-Fiscales Reservadas · Protocolo de Ahorro y Blindaje Legal
+        <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:0.15em; color:#1B2838; margin-bottom:5px;">
+          II. Claves Jurídico-Fiscales Reservadas · Protocolo de Ahorro Bancario y Tributario
         </div>
-        <div style="background:#F5EFE6; border:1px solid #C8B58E; border-left:4px solid #B8860B; padding:12px 15px; font-family:'Plus Jakarta Sans',sans-serif; font-size:9.6px; line-height:1.48; color:#1B2838;">
-          <div style="margin-bottom:7px;">
-            <strong>1. Auditoría Previa del Valor de Referencia Catastral (Ley 11/2021 Antifraude):</strong> La Hacienda Autonómica NO liquida el ITP sobre el precio pactado si el <em>Valor de Referencia del Catastro</em> es superior. Antes de firmar arras, extraiga el certificado en la Sede Electrónica del Catastro con su DNI/Cl@ve; si compra un inmueble a reformar por debajo de dicho valor, solicite acta fotográfica notarial en el día de la firma para impugnar recargos.
-          </div>
-          <div style="margin-bottom:7px;">
-            <strong>2. Exención Total de Gastos de Constitución Hipotecaria (Ley 5/2019 LCCI, Art. 14.1.e):</strong> La entidad bancaria está obligada imperativamente por ley a asumir el <strong>100% de la Notaría, Registro, Gestoría e Impuesto AJD del préstamo hipotecario</strong>. Rechace cualquier provisión de fondos que duplique aranceles hipotecarios y aporte usted su propia tasadora homologada (el banco está obligado por ley a aceptarla sin recargo).
-          </div>
-          <div style="margin-bottom:7px;">
-            <strong>3. Derecho de Desistimiento en Seguros Bancarios a Prima Única (Ley 50/1980, Art. 83.a):</strong> Si el banco condiciona la firma a un seguro de vida o protección de pagos financiado, la ley le otorga <strong>30 días naturales desde la entrega de la póliza</strong> para revocarlo por burofax/escrito fehaciente exigiendo la devolución íntegra de la prima no consumida, pudiendo presentar póliza alternativa de igual cobertura sin perder bonificación desproporcionada.
-          </div>
-          <div>
-            <strong>4. Ventana Crítica Modelo 600 y Bonificaciones Comunidad de Madrid:</strong> Dispone exactamente de <strong>30 días hábiles</strong> desde la escritura para autoliquidar el Modelo 600. Nota regional aplicable: <em>Madrid aplica el ITP general más competitivo de régimen común (6%), con bonificación del 10% en cuota (5,4% efectivo) para viviendas habituales hasta 250.000 € y tipo superreducido del 4% para familias numerosas.</em>
-          </div>
+        <div style="background:#F5EFE6; border:1px solid #C8B58E; border-left:4px solid #B8860B; padding:10px 13px; font-family:'Plus Jakarta Sans',sans-serif; font-size:8.9px; line-height:1.44; color:#1B2838; margin-bottom:12px;">
+          <div style="margin-bottom:5px;"><strong>1. Comisión Oculta por Cheque Bancario vs. OMF Banco de España (Ahorro 1.200–2.500 €):</strong> La banca comercial española aplica comisiones del 0,3%–0,5% por emitir cheques bancarios nominativos para notaría. Exija realizar el pago mediante <em>Transferencia OMF vía Banco de España</em> pactando tarifa plana máxima antes de abrir cuenta o firmar la FEIN.</div>
+          <div style="margin-bottom:5px;"><strong>2. Auditoría Valor de Referencia Catastral (Ley 11/2021):</strong> Hacienda liquida el ITP sobre el mayor entre precio escriturado y <em>Valor de Referencia del Catastro</em>. Descargue el certificado catastral ANTES de firmar arras; si el inmueble requiere reforma integral, levante acta fotográfica notarial el día de la firma para anular complementarias.</div>
+          <div style="margin-bottom:5px;"><strong>3. Gastos Hipotecarios 0 € para el Comprador (Ley 5/2019 LCCI, Art. 14):</strong> El banco paga por ley el 100% de Notaría, Registro, Gestoría y AJD de la hipoteca, y está obligado a aceptar su tasación homologada independiente.</div>
+          <div><strong>4. Revocación Legal de Seguros Bancarios en 30 Días (Ley 50/1980, Art. 83.a):</strong> Dispone de 30 días naturales desde la entrega de póliza para cancelar por escrito cualquier seguro de vida/pagos a prima única financiado en notaría.</div>
         </div>
 
-        <!-- Institutional Colophon & Verification Signature -->
-        <div style="margin-top:14px; padding-top:10px; border-top:2px double #C8B58E; display:flex; justify-content:space-between; align-items:center; font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; color:#555555;">
+        <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:0.15em; color:#1B2838; margin-bottom:5px;">
+          III. Lista de Verificación del Comprador (Marque cada hito antes de firmar)
+        </div>
+        <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8.7px; color:#1B2838; line-height:1.55; margin-bottom:10px;">
+          <div>☐ <strong>Antes de Arras:</strong> Extraer Nota Simple actualizada + Certificado de Valor de Referencia en Sede del Catastro.</div>
+          <div>☐ <strong>10 días antes de Notaría:</strong> Firmar Acta de Transparencia gratuita (FEIN) y pactar transferencia OMF sin comisión porcentual.</div>
+          <div>☐ <strong>Día de Escritura:</strong> Aportar Certificado de Eficiencia Energética + Certificado de Deuda Cero de Comunidad + último recibo IBI.</div>
+          <div>☐ <strong>Plazo 30 días hábiles post-firma:</strong> Liquidar Modelo 600 autonómico e inscribir título en el Registro de la Propiedad.</div>
+        </div>
+
+        <div style="padding-top:9px; border-top:2px double #C8B58E; display:flex; justify-content:space-between; align-items:center; gap:14px; font-family:'Plus Jakarta Sans',sans-serif; font-size:8.5px; color:#555555;">
           <div>
-            <strong style="color:#1B2838;">FISCALVIVIENDA ESPAÑA</strong> · Documento generado en <strong>https://ykn1976.github.io/fiscal-vivienda-espana/itp-madrid.html</strong><br/>
-            Herramienta complementaria de importación de vehículos BOE: <strong>t.me/ImportarCocheBOE_bot</strong>
+            <strong style="color:#1B2838;">FISCALVIVIENDA ESPAÑA</strong> · https://ykn1976.github.io/fiscal-vivienda-espana/itp-madrid.html<br/>
+            Importación de vehículos BOE en Telegram: <strong style="color:#B8860B;">@ImportarCocheBOE_bot</strong> · Escanee el código QR para recalcular en vivo →
           </div>
-          <div style="text-align:right;">
-            <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:15px; font-weight:700; color:#1B2838;">Unidad de Análisis Tributario</div>
-            <div>Normativa Vigente 2026 · España</div>
-          </div>
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&color=1B2838&bgcolor=FFFFFF&data=https%3A//ykn1976.github.io/fiscal-vivienda-espana/itp-madrid.html" alt="QR Verificación" style="width:52px; height:52px; border:1px solid #C8B58E; padding:2px; background:#FFF;" />
         </div>
 
       </div>
@@ -453,8 +347,8 @@
 
   <footer class="no-print bg-[#0B1220] text-slate-400 text-xs py-10 px-6 mt-12 border-t border-white/10">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between gap-4">
-      <div><strong class="text-white">FiscalVivienda España</strong> · Simulador orientativo actualizado conforme a las leyes de presupuestos autonómicos 2025/2026.</div>
-      <div>Herramienta hermana: <a href="https://t.me/ImportarCocheBOE_bot" target="_blank" class="text-[#F59E0B] underline">@ImportarCocheBOE_bot (Matriculación BOE)</a></div>
+      <div><strong class="text-white">FiscalVivienda España</strong> · 2026 (ES · CA · EN · DE · RU)</div>
+      <div>Telegram: <a href="https://t.me/ImportarCocheBOE_bot" target="_blank" class="text-[#F59E0B] underline">@ImportarCocheBOE_bot</a></div>
     </div>
   </footer>
 
@@ -468,7 +362,6 @@
       newBuildRate: 10.0,
       brackets: null
     };
-
     const BENCHMARK_REGIONS = [
       { name: 'País Vasco (4%)', rate: 4.0, url: 'itp-pais-vasco.html' },
       { name: 'Comunidad de Madrid (6%)', rate: 6.0, url: 'itp-madrid.html' },
@@ -478,24 +371,16 @@
       { name: 'Comunidad Valenciana (9%)', rate: 9.0, url: 'itp-comunidad-valenciana.html' },
       { name: 'Cataluña (10%–13%)', rate: 10.0, url: 'itp-cataluna.html' }
     ];
-
     let mode = 'used';
     let currentPrice = 385000;
-
     function fmt(n) { return Math.round(n).toLocaleString('es-ES') + ' €'; }
-
     function setMode(m) {
       mode = m;
-      document.getElementById('btnUsed').className = m === 'used'
-        ? 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-[#0B1220] text-white line-r'
-        : 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-white text-[#0B1220] hover:bg-slate-100 line-r';
-      document.getElementById('btnNew').className = m === 'new'
-        ? 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-[#0B1220] text-white'
-        : 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-white text-[#0B1220] hover:bg-slate-100';
+      document.getElementById('btnUsed').className = m === 'used' ? 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-[#0B1220] text-white line-r' : 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-white text-[#0B1220] hover:bg-slate-100 line-r';
+      document.getElementById('btnNew').className = m === 'new' ? 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-[#0B1220] text-white' : 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-white text-[#0B1220] hover:bg-slate-100';
       document.getElementById('reducedWrap').style.display = m === 'used' ? 'block' : 'none';
       recalc();
     }
-
     function syncPrice(val) {
       const p = Math.max(20000, parseInt(val || 0, 10));
       currentPrice = p;
@@ -504,20 +389,16 @@
       if (document.activeElement.id !== 'priceNumber') document.getElementById('priceNumber').value = p;
       recalc();
     }
-
     function computeProgressiveITP(price, brackets) {
-      let tax = 0;
-      let prevCap = 0;
+      let tax = 0, prevCap = 0;
       for (const [cap, rate] of brackets) {
         if (price > prevCap) {
-          const taxable = Math.min(price, cap) - prevCap;
-          tax += taxable * (rate / 100.0);
+          tax += (Math.min(price, cap) - prevCap) * (rate / 100.0);
           prevCap = cap;
         }
       }
       return tax;
     }
-
     function recalc() {
       const isReduced = document.getElementById('chkReduced').checked;
       const hasMortgage = document.getElementById('chkMortgage').checked;
@@ -525,30 +406,23 @@
       document.getElementById('rowTasacionWrap').style.display = hasMortgage ? 'table-row' : 'none';
       document.getElementById('mortgageSummaryStrip').style.display = hasMortgage ? 'grid' : 'none';
 
-      let tax = 0;
-      let taxLabel = '';
-
+      let tax = 0, taxLabel = '';
       if (mode === 'used') {
         if (isReduced) {
           tax = currentPrice * (REGION.itpReduced / 100.0);
-          taxLabel = `Impuesto ITP Reducido (${REGION.itpReduced}%)`;
+          taxLabel = `ITP Reducido (${REGION.itpReduced}%)`;
         } else if (REGION.brackets) {
           tax = computeProgressiveITP(currentPrice, REGION.brackets);
-          const eff = ((tax / currentPrice) * 100).toFixed(2);
-          taxLabel = `Impuesto ITP Progresivo por tramos (tipo medio ${eff}%)`;
+          taxLabel = `ITP Progresivo (${((tax / currentPrice) * 100).toFixed(2)}%)`;
+        } else if (REGION.name === 'Comunidad de Madrid' && currentPrice <= 250000) {
+          tax = currentPrice * 0.054;
+          taxLabel = `ITP Madrid ≤250k€ (5,4%)`;
         } else {
-          if (REGION.name === 'Comunidad de Madrid' && currentPrice <= 250000) {
-            tax = currentPrice * 0.054;
-            taxLabel = `Impuesto ITP Madrid con bonificación ≤250k€ (5,4%)`;
-          } else {
-            tax = currentPrice * (REGION.itpGeneral / 100.0);
-            taxLabel = `Impuesto ITP General (${REGION.itpGeneral}%)`;
-          }
+          tax = currentPrice * (REGION.itpGeneral / 100.0);
+          taxLabel = `ITP General (${REGION.itpGeneral}%)`;
         }
       } else {
-        const vat = currentPrice * (REGION.newBuildRate / 100.0);
-        const ajd = currentPrice * (REGION.ajdGeneral / 100.0);
-        tax = vat + ajd;
+        tax = currentPrice * ((REGION.newBuildRate + REGION.ajdGeneral) / 100.0);
         taxLabel = `${REGION.newBuildTaxName} (${REGION.newBuildRate}%) + AJD (${REGION.ajdGeneral}%)`;
       }
 
@@ -557,7 +431,6 @@
       const gestoria = 420;
       const tasacion = hasMortgage ? 380 : 0;
       const feesOnly = notary + registry + gestoria + tasacion;
-
       const totalExpenses = tax + feesOnly;
       const grandTotal = currentPrice + totalExpenses;
       const pct = ((totalExpenses / currentPrice) * 100).toFixed(1);
@@ -571,7 +444,19 @@
       document.getElementById('rowTotalExpenses').textContent = fmt(totalExpenses);
       document.getElementById('rowGrandTotal').textContent = fmt(grandTotal);
 
-      // Populate Luxury A4 Print Dossier
+      const ltv = hasMortgage ? parseFloat(document.getElementById('ltvSelect').value) : 0;
+      const loan = currentPrice * ltv;
+      const netDown = currentPrice - loan;
+      document.getElementById('barTotalCaption').textContent = fmt(grandTotal);
+      document.getElementById('segLoan').style.width = ((loan / grandTotal) * 100).toFixed(1) + '%';
+      document.getElementById('segDown').style.width = ((netDown / grandTotal) * 100).toFixed(1) + '%';
+      document.getElementById('segTax').style.width = ((tax / grandTotal) * 100).toFixed(1) + '%';
+      document.getElementById('segFees').style.width = ((feesOnly / grandTotal) * 100).toFixed(1) + '%';
+      document.getElementById('legLoan').textContent = fmt(loan);
+      document.getElementById('legDown').textContent = fmt(netDown);
+      document.getElementById('legTax').textContent = fmt(tax);
+      document.getElementById('legFees').textContent = fmt(feesOnly);
+
       document.getElementById('pPrice').textContent = fmt(currentPrice);
       document.getElementById('pTaxLabel').textContent = taxLabel;
       document.getElementById('pTaxVal').textContent = fmt(tax);
@@ -581,25 +466,6 @@
       document.getElementById('pPct').textContent = '+' + pct + '%';
       document.getElementById('pExpenses').textContent = fmt(totalExpenses);
       document.getElementById('pGrandTotal').textContent = fmt(grandTotal);
-      if (!hasMortgage) {
-        document.getElementById('pCashNeeded').textContent = fmt(grandTotal);
-        document.getElementById('pMonthly').textContent = 'Pago al contado';
-      }
-
-      let ltv = hasMortgage ? parseFloat(document.getElementById('ltvSelect').value) : 0;
-      const loan = currentPrice * ltv;
-      const netDown = currentPrice - loan;
-
-      // Update Capital Structure Visual Bar
-      document.getElementById('barTotalCaption').textContent = 'Operación total: ' + fmt(grandTotal);
-      document.getElementById('segLoan').style.width = ((loan / grandTotal) * 100).toFixed(1) + '%';
-      document.getElementById('segDown').style.width = ((netDown / grandTotal) * 100).toFixed(1) + '%';
-      document.getElementById('segTax').style.width = ((tax / grandTotal) * 100).toFixed(1) + '%';
-      document.getElementById('segFees').style.width = ((feesOnly / grandTotal) * 100).toFixed(1) + '%';
-      document.getElementById('legLoan').textContent = fmt(loan);
-      document.getElementById('legDown').textContent = fmt(netDown);
-      document.getElementById('legTax').textContent = fmt(tax);
-      document.getElementById('legFees').textContent = fmt(feesOnly);
 
       if (hasMortgage) {
         const annualRate = parseFloat(document.getElementById('rateSelect').value) / 100.0;
@@ -610,29 +476,20 @@
         document.getElementById('monthlyPaymentVal').textContent = Math.round(monthly).toLocaleString('es-ES') + ' €/mes';
         document.getElementById('pCashNeeded').textContent = fmt(downPayment);
         document.getElementById('pMonthly').textContent = Math.round(monthly).toLocaleString('es-ES') + ' €/mes';
+      } else {
+        document.getElementById('pCashNeeded').textContent = fmt(grandTotal);
+        document.getElementById('pMonthly').textContent = '100% Cash';
       }
 
-      // Render Regional Comparison Bars
       document.getElementById('benchPriceLabel').textContent = fmt(currentPrice);
       const maxTax = currentPrice * 0.115;
-      const benchContainer = document.getElementById('benchmarkBars');
-      benchContainer.innerHTML = BENCHMARK_REGIONS.map(b => {
+      document.getElementById('benchmarkBars').innerHTML = BENCHMARK_REGIONS.map(b => {
         const bTax = currentPrice * (b.rate / 100.0);
         const wPct = Math.min(100, Math.max(10, (bTax / maxTax) * 100)).toFixed(1);
         const isCurrent = b.name.includes(REGION.name.split(' ')[0]) || (REGION.name.includes('Madrid') && b.name.includes('Madrid'));
-        const barColor = isCurrent ? 'bg-[#C87D28]' : 'bg-[#0B1220]';
-        return `
-          <div class="grid grid-cols-12 items-center gap-3">
-            <a href="${b.url}" class="col-span-5 sm:col-span-3 font-semibold hover:text-[#C87D28] truncate ${isCurrent ? 'text-[#C87D28]' : 'text-[#0B1220]'}">${b.name}</a>
-            <div class="col-span-4 sm:col-span-7 bg-[#F4F1EA] h-3.5 line-box overflow-hidden">
-              <div class="${barColor} h-full bar-seg" style="width:${wPct}%"></div>
-            </div>
-            <div class="col-span-3 sm:col-span-2 text-right font-bold">${fmt(bTax)}</div>
-          </div>
-        `;
+        return `<div class="grid grid-cols-12 items-center gap-3"><a href="${b.url}" class="col-span-5 sm:col-span-3 font-semibold hover:text-[#C87D28] truncate ${isCurrent ? 'text-[#C87D28]' : 'text-[#0B1220]'}">${b.name}</a><div class="col-span-4 sm:col-span-7 bg-[#F4F1EA] h-3.5 line-box overflow-hidden"><div class="${isCurrent ? 'bg-[#C87D28]' : 'bg-[#0B1220]'} h-full bar-seg" style="width:${wPct}%"></div></div><div class="col-span-3 sm:col-span-2 text-right font-bold">${fmt(bTax)}</div></div>`;
       }).join('');
     }
-
     syncPrice(385000);
   </script>
 </body>
