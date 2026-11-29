@@ -40,9 +40,13 @@
     }
     input[type="range"]::-webkit-slider-thumb:active { transform: scale(1.18); }
     .bar-seg { transition: width 320ms cubic-bezier(0.22, 1, 0.36, 1); }
+    .print-only { display: none; }
     @media print {
+      @page { size: A4 portrait; margin: 10mm 12mm; }
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
       .no-print { display: none !important; }
-      body { background: #FFFFFF !important; }
+      .print-only { display: block !important; }
+      body { background: #FFFFFF !important; color: #1B2838 !important; }
     }
   </style>
 </head>
@@ -94,7 +98,7 @@
   </div>
 
   <!-- Main Workspace -->
-  <main id="calculadora" class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+  <main id="calculadora" class="no-print max-w-7xl mx-auto px-4 sm:px-6 py-10">
 
     <!-- Live Visual Capital Structure Bar -->
     <div class="no-print bg-white line-box p-5 sm:p-6 mb-8 shadow-sm">
@@ -319,6 +323,134 @@
     </section>
   </main>
 
+  <!-- BESPOKE OLD-MONEY PRIVATE ADVISORY A4 PRINT DOSSIER -->
+  <section id="printDossier" class="print-only">
+    <div style="border: 1.5px solid #1B2838; padding: 4px;">
+      <div style="border: 1px solid #C8B58E; padding: 22px 26px; font-family: 'Cormorant Garamond', Georgia, serif; color: #1B2838;">
+
+        <!-- Institutional Masthead with Prominent Website URL -->
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; border-bottom: 3px double #C8B58E; padding-bottom: 12px; margin-bottom: 16px;">
+          <div>
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; letter-spacing:0.22em; text-transform:uppercase; color:#B8860B; font-weight:700;">
+              OBSERVATORIO TRIBUTARIO INMOBILIARIO · MEMORÁNDUM TÉCNICO
+            </div>
+            <div style="font-size:26px; font-weight:700; color:#1B2838; line-height:1.1; margin-top:3px;">
+              FiscalVivienda España — Dossier Patrimonial 2026
+            </div>
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:10px; color:#1B2838; font-weight:600; margin-top:4px;">
+              Portal Oficial: <span style="color:#B8860B; text-decoration:underline;">ykn1976.github.io/fiscal-vivienda-espana</span>
+            </div>
+          </div>
+          <div style="text-align:right; font-family:'Plus Jakarta Sans',sans-serif; font-size:9.5px; color:#555555; line-height:1.45;">
+            <div><strong style="color:#1B2838;">EXPEDIENTE:</strong> FV-2026-ARA84</div>
+            <div><strong style="color:#1B2838;">JURISDICCIÓN:</strong> Huesca (Aragón)</div>
+            <div><strong style="color:#1B2838;">EMISIÓN:</strong> 2026-11-29</div>
+          </div>
+        </div>
+
+        <!-- Executive BLUF Metrics Strip (3 Columns) -->
+        <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 16px;">
+          <div style="background:#F5EFE6; border-left: 3.5px solid #1B2838; padding: 10px 14px;">
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8.5px; text-transform:uppercase; letter-spacing:0.14em; color:#666666; font-weight:700;">Inversión Total (Inmueble + Gastos)</div>
+            <div id="pGrandTotal" style="font-size:24px; font-weight:700; color:#1B2838; margin-top:2px;">0 €</div>
+          </div>
+          <div style="background:#F5EFE6; border-left: 3.5px solid #B8860B; padding: 10px 14px;">
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8.5px; text-transform:uppercase; letter-spacing:0.14em; color:#666666; font-weight:700;">Fondos Propios Requeridos</div>
+            <div id="pCashNeeded" style="font-size:24px; font-weight:700; color:#B8860B; margin-top:2px;">0 €</div>
+          </div>
+          <div style="background:#F5EFE6; border-left: 3.5px solid #1B2838; padding: 10px 14px;">
+            <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:8.5px; text-transform:uppercase; letter-spacing:0.14em; color:#666666; font-weight:700;">Cuota Hipotecaria (30 años)</div>
+            <div id="pMonthly" style="font-size:24px; font-weight:700; color:#1B2838; margin-top:2px;">Sin hipoteca</div>
+          </div>
+        </div>
+
+        <!-- Section I: Itemized Tax & Notary Table -->
+        <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#1B2838; margin-bottom:6px;">
+          I. Cuadro de Liquidación Tributaria y Arancelaria (Aragón)
+        </div>
+        <table style="width:100%; border-collapse:collapse; font-family:'Plus Jakarta Sans',sans-serif; font-size:10.5px; margin-bottom:16px; border:1px solid #C8B58E;">
+          <thead>
+            <tr style="background:#1B2838; color:#FFFFFF; font-size:9px; text-transform:uppercase; letter-spacing:0.12em;">
+              <th style="padding:7px 10px; text-align:left;">Concepto Jurídico / Tributario</th>
+              <th style="padding:7px 10px; text-align:left;">Base Legal / Norma</th>
+              <th style="padding:7px 10px; text-align:right;">Importe Estimado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #E5DEC9;">
+              <td style="padding:7px 10px; font-weight:600;">Valor de adquisición escriturado</td>
+              <td style="padding:7px 10px; color:#555;">Escritura Pública de Compraventa</td>
+              <td id="pPrice" style="padding:7px 10px; text-align:right; font-weight:700;">0 €</td>
+            </tr>
+            <tr style="background:#F5EFE6; border-bottom:1px solid #E5DEC9;">
+              <td id="pTaxLabel" style="padding:7px 10px; font-weight:700; color:#B8860B;">Impuesto Autonómico ITP</td>
+              <td style="padding:7px 10px; color:#555;">RD Leg. 1/1993 · Ley Autonómica Aragón</td>
+              <td id="pTaxVal" style="padding:7px 10px; text-align:right; font-weight:700; color:#B8860B;">0 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #E5DEC9;">
+              <td style="padding:7px 10px;">Aranceles de Notaría (matriz y copias)</td>
+              <td style="padding:7px 10px; color:#555;">RD 1426/1989 Arancel Notarial</td>
+              <td id="pNotary" style="padding:7px 10px; text-align:right; font-weight:600;">0 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #E5DEC9;">
+              <td style="padding:7px 10px;">Inscripción en el Registro de la Propiedad</td>
+              <td style="padding:7px 10px; color:#555;">RD 1427/1989 Arancel Registral</td>
+              <td id="pRegistry" style="padding:7px 10px; text-align:right; font-weight:600;">0 €</td>
+            </tr>
+            <tr style="border-bottom:1px solid #E5DEC9;">
+              <td style="padding:7px 10px;">Gestoría administrativa y presentación Modelo 600</td>
+              <td style="padding:7px 10px; color:#555;">Tramitación telemática Hacienda Autonómica</td>
+              <td style="padding:7px 10px; text-align:right; font-weight:600;">420 €</td>
+            </tr>
+            <tr id="pTasacionRow" style="border-bottom:1px solid #C8B58E;">
+              <td style="padding:7px 10px;">Tasación oficial homologada Banco de España</td>
+              <td style="padding:7px 10px; color:#555;">Orden ECO/805/2003 (libre elección cliente)</td>
+              <td id="pTasacion" style="padding:7px 10px; text-align:right; font-weight:600;">380 €</td>
+            </tr>
+            <tr style="background:#1B2838; color:#FFFFFF;">
+              <td colspan="2" style="padding:9px 10px; font-weight:700; text-transform:uppercase; font-size:9.5px; letter-spacing:0.1em;">
+                Total Impuestos y Gastos Anexos a la Compra (<span id="pPct">0%</span> sobre precio)
+              </td>
+              <td id="pExpenses" style="padding:9px 10px; text-align:right; font-weight:700; font-size:13px; color:#F59E0B;">0 €</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Section II: Exclusive Fiscal & Legal Secrets ("Сокровенные знания") -->
+        <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.16em; color:#1B2838; margin-bottom:6px;">
+          II. Claves Jurídico-Fiscales Reservadas · Protocolo de Ahorro y Blindaje Legal
+        </div>
+        <div style="background:#F5EFE6; border:1px solid #C8B58E; border-left:4px solid #B8860B; padding:12px 15px; font-family:'Plus Jakarta Sans',sans-serif; font-size:9.6px; line-height:1.48; color:#1B2838;">
+          <div style="margin-bottom:7px;">
+            <strong>1. Auditoría Previa del Valor de Referencia Catastral (Ley 11/2021 Antifraude):</strong> La Hacienda Autonómica NO liquida el ITP sobre el precio pactado si el <em>Valor de Referencia del Catastro</em> es superior. Antes de firmar arras, extraiga el certificado en la Sede Electrónica del Catastro con su DNI/Cl@ve; si compra un inmueble a reformar por debajo de dicho valor, solicite acta fotográfica notarial en el día de la firma para impugnar recargos.
+          </div>
+          <div style="margin-bottom:7px;">
+            <strong>2. Exención Total de Gastos de Constitución Hipotecaria (Ley 5/2019 LCCI, Art. 14.1.e):</strong> La entidad bancaria está obligada imperativamente por ley a asumir el <strong>100% de la Notaría, Registro, Gestoría e Impuesto AJD del préstamo hipotecario</strong>. Rechace cualquier provisión de fondos que duplique aranceles hipotecarios y aporte usted su propia tasadora homologada (el banco está obligado por ley a aceptarla sin recargo).
+          </div>
+          <div style="margin-bottom:7px;">
+            <strong>3. Derecho de Desistimiento en Seguros Bancarios a Prima Única (Ley 50/1980, Art. 83.a):</strong> Si el banco condiciona la firma a un seguro de vida o protección de pagos financiado, la ley le otorga <strong>30 días naturales desde la entrega de la póliza</strong> para revocarlo por burofax/escrito fehaciente exigiendo la devolución íntegra de la prima no consumida, pudiendo presentar póliza alternativa de igual cobertura sin perder bonificación desproporcionada.
+          </div>
+          <div>
+            <strong>4. Ventana Crítica Modelo 600 y Bonificaciones Aragón:</strong> Dispone exactamente de <strong>30 días hábiles</strong> desde la escritura para autoliquidar el Modelo 600. Nota regional aplicable: <em>Aragón aplica escala progresiva desde el 8% (primeros 400.000 €) hasta el 10%, con importantes bonificaciones en cuota para familias numerosas y menores de 35 años.</em>
+          </div>
+        </div>
+
+        <!-- Institutional Colophon & Verification Signature -->
+        <div style="margin-top:14px; padding-top:10px; border-top:2px double #C8B58E; display:flex; justify-content:space-between; align-items:center; font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; color:#555555;">
+          <div>
+            <strong style="color:#1B2838;">FISCALVIVIENDA ESPAÑA</strong> · Documento generado en <strong>https://ykn1976.github.io/fiscal-vivienda-espana/gastos-compra-huesca.html</strong><br/>
+            Herramienta complementaria de importación de vehículos BOE: <strong>t.me/ImportarCocheBOE_bot</strong>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:15px; font-weight:700; color:#1B2838;">Unidad de Análisis Tributario</div>
+            <div>Normativa Vigente 2026 · España</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
   <footer class="no-print bg-[#0B1220] text-slate-400 text-xs py-10 px-6 mt-12 border-t border-white/10">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between gap-4">
       <div><strong class="text-white">FiscalVivienda España</strong> · Simulador orientativo actualizado conforme a las leyes de presupuestos autonómicos 2025/2026.</div>
@@ -439,6 +571,21 @@
       document.getElementById('rowTotalExpenses').textContent = fmt(totalExpenses);
       document.getElementById('rowGrandTotal').textContent = fmt(grandTotal);
 
+      // Populate Luxury A4 Print Dossier
+      document.getElementById('pPrice').textContent = fmt(currentPrice);
+      document.getElementById('pTaxLabel').textContent = taxLabel;
+      document.getElementById('pTaxVal').textContent = fmt(tax);
+      document.getElementById('pNotary').textContent = fmt(notary);
+      document.getElementById('pRegistry').textContent = fmt(registry);
+      document.getElementById('pTasacionRow').style.display = hasMortgage ? 'table-row' : 'none';
+      document.getElementById('pPct').textContent = '+' + pct + '%';
+      document.getElementById('pExpenses').textContent = fmt(totalExpenses);
+      document.getElementById('pGrandTotal').textContent = fmt(grandTotal);
+      if (!hasMortgage) {
+        document.getElementById('pCashNeeded').textContent = fmt(grandTotal);
+        document.getElementById('pMonthly').textContent = 'Pago al contado';
+      }
+
       let ltv = hasMortgage ? parseFloat(document.getElementById('ltvSelect').value) : 0;
       const loan = currentPrice * ltv;
       const netDown = currentPrice - loan;
@@ -461,6 +608,8 @@
         const monthly = (loan * mRate) / (1 - Math.pow(1 + mRate, -360));
         document.getElementById('cashNeededVal').textContent = fmt(downPayment);
         document.getElementById('monthlyPaymentVal').textContent = Math.round(monthly).toLocaleString('es-ES') + ' €/mes';
+        document.getElementById('pCashNeeded').textContent = fmt(downPayment);
+        document.getElementById('pMonthly').textContent = Math.round(monthly).toLocaleString('es-ES') + ' €/mes';
       }
 
       // Render Regional Comparison Bars
