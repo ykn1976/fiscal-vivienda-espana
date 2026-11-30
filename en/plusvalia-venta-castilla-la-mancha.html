@@ -28,14 +28,27 @@
   </style>
 </head>
 <body class="antialiased">
-  <div class="bg-[#0B1220] text-[#F4F1EA] border-b border-white/15">
-    <header class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4 border-b border-white/10">
-      <div class="flex items-center gap-4">
-        <a href="index.html" class="font-serif text-2xl font-bold text-white">FiscalVivienda España</a>
-        <a href="itp-castilla-la-mancha.html" class="text-xs font-semibold text-[#F59E0B] hover:underline">← Buying Property Taxes (ITP/VAT)</a>
+  <header class="bg-[#0B1220] text-white border-b border-white/15">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="https://fiscalvivienda.com/en/" class="flex items-center gap-3">
+        <span class="px-2 py-0.5 bg-[#C87D28] text-[#0B1220] text-[11px] font-extrabold tracking-widest">ES·26</span>
+        <span class="font-serif text-2xl font-bold tracking-tight">FiscalVivienda</span>
+      </a>
+      <div class="flex flex-wrap items-center gap-4">
+        <nav class="flex flex-wrap items-center gap-3.5 text-[11px] uppercase tracking-[0.09em] font-semibold text-slate-300">
+          <a href="https://fiscalvivienda.com/en/" class="hover:text-[#F59E0B] transition">Purchase Tax</a>
+          <a href="https://fiscalvivienda.com/en/que-vivienda-puedo-comprar-sueldo-espana.html" class="text-[#F59E0B] font-bold hover:underline">Max Budget</a>
+          <a href="https://fiscalvivienda.com/en/calculadora-plusvalia-irpf-venta.html" class="hover:text-[#F59E0B] transition">Capital Gains</a>
+          <a href="https://fiscalvivienda.com/en/licencia-turistica-vut-espana.html" class="hover:text-[#F59E0B] transition">Tourist License</a>
+          <a href="https://fiscalvivienda.com/en/calculadora-rentabilidad-alquiler-espana.html" class="hover:text-[#F59E0B] transition">Rental Yield</a>
+          <a href="https://fiscalvivienda.com/en/calculadora-modelo-210-irnr-no-residentes.html" class="hover:text-[#F59E0B] transition">Modelo 210</a>
+          <a href="https://ykn1976.github.io/importar-coche-espana/" target="_blank" rel="noopener" class="hover:text-[#F59E0B]">Car Import ↗</a>
+        </nav>
+        <div class="flex items-center border border-white/20"><a href="https://fiscalvivienda.com/plusvalia-venta-castilla-la-mancha.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold transition">ES</a><a href="https://fiscalvivienda.com/ca/plusvalia-venta-castilla-la-mancha.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold transition">CA</a><span class="px-2 py-1 bg-[#C87D28] text-white text-[11px] font-bold">EN</span><a href="https://fiscalvivienda.com/de/plusvalia-venta-castilla-la-mancha.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold transition">DE</a><a href="https://fiscalvivienda.com/ru/plusvalia-venta-castilla-la-mancha.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold transition">RU</a></div>
       </div>
-      <div class="flex items-center border border-white/20"><a href="../plusvalia-venta-castilla-la-mancha.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold">ES</a><span class="px-2 py-1 bg-[#C87D28] text-white text-[11px] font-bold">EN</span><a href="../de/plusvalia-venta-castilla-la-mancha.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold">DE</a><a href="../ru/plusvalia-venta-castilla-la-mancha.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold">RU</a><a href="../ca/plusvalia-venta-castilla-la-mancha.html" class="px-2 py-1 bg-white/5 hover:bg-white/15 text-slate-300 text-[11px] font-semibold">CA</a></div>
-    </header>
+    </div>
+  </header>
+  <div class="bg-[#0B1220] text-[#F4F1EA] border-b border-white/15">
     <div class="max-w-7xl mx-auto px-6 py-9">
       <span class="inline-block px-3 py-1 bg-white/5 border border-white/15 text-[11px] font-bold uppercase tracking-[0.15em] text-[#F59E0B]">PROPERTY SALE TAX SIMULATOR · SPAIN 2026</span>
       <h1 class="font-serif text-4xl sm:text-5xl font-bold text-white mt-3 leading-tight">Selling Property Tax &amp; Plusvalía Calculator in <span class='italic text-[#F59E0B]'>Castilla-La Mancha</span></h1>
@@ -109,35 +122,35 @@
             <strong id="irpfOut" class="text-white">0 €</strong>
           </div>
           <div id="ret211Row" class="hidden bg-amber-500/15 border border-amber-400/40 p-3 text-xs text-amber-200">
-            Retención comprador 3% en Notaría (Modelo 211 AEAT): <strong id="ret211Out">0 €</strong> (compensable con la cuota final IRNR).
+            Mandatory 3% buyer withholding at Notary (AEAT Modelo 211): <strong id="ret211Out">0 €</strong> (credited against final Non-Resident Capital Gains tax).
           </div>
         </div>
         <div class="pt-4 border-t border-white/15 space-y-2.5">
           <a href="itp-castilla-la-mancha.html" class="block w-full text-center bg-[#C87D28] hover:bg-amber-600 text-[#0B1220] font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">
-            ¿Compra otra vivienda? Calcular ITP / Hipoteca →
+            Buying another home in Spain? Calculate ITP & Mortgage →
           </a>
         </div>
       </div>
     </div>
 
     <section class="mt-10 bg-white line-box p-6 sm:p-8 text-xs sm:text-sm text-slate-600 space-y-2">
-      <h2 class="font-serif text-2xl font-bold text-[#0B1220]">Caso Práctico de Venta en Castilla-La Mancha: 114.700 € → 155.000 €</h2>
-      <p>Desde la reforma del <strong>Real Decreto-ley 26/2021</strong>, el vendedor en Castilla-La Mancha tiene derecho a elegir entre el <em>Método Objetivo</em> (coeficientes máximos anuales sobre el valor catastral del suelo) y el <em>Método de Plusvalía Real</em> (proporción de ganancia efectiva atribuible al suelo), pagando <strong>0 € de Plusvalía Municipal si vende con pérdidas</strong>. Además, la plusvalía municipal pagada se resta íntegramente de la ganancia patrimonial antes de aplicar la escala del ahorro del IRPF (19% hasta 6.000 €, 21% hasta 50.000 €, 23% hasta 200.000 €, 27% hasta 300.000 € y 28% en adelante).</p>
+      <h2 class="font-serif text-2xl font-bold text-[#0B1220]">Worked Sale Tax Example in Castilla-La Mancha: 114.700 € → 155.000 €</h2>
+      <p>Under Spain's <strong>Royal Decree-Law 26/2021</strong>, sellers in Castilla-La Mancha legally choose the lower Municipal Plusvalía between the <em>Objective Cadastral Formula</em> and <em>Actual Capital Gain Method</em> (0 € if sold at a loss), and deduct Municipal Plusvalía from national Capital Gains tax (19%–28%).</p>
     </section>
 
     <section class="mt-10 pt-8 line-t">
-      <h2 class="font-serif text-2xl font-bold text-[#0B1220] mb-4">Simuladores de Plusvalía e IRPF por Comunidad Autónoma</h2>
-      <div class="flex flex-wrap gap-2"><a href="plusvalia-venta-madrid.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Comunidad de Madrid</a><a href="plusvalia-venta-cataluna.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Cataluña</a><a href="plusvalia-venta-comunidad-valenciana.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Comunidad Valenciana</a><a href="plusvalia-venta-andalucia.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Andalucía</a><a href="plusvalia-venta-baleares.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Islas Baleares</a><a href="plusvalia-venta-canarias.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Canarias</a><a href="plusvalia-venta-pais-vasco.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">País Vasco</a><a href="plusvalia-venta-galicia.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Galicia</a><a href="plusvalia-venta-murcia.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Región de Murcia</a><a href="plusvalia-venta-aragon.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Aragón</a><a href="plusvalia-venta-asturias.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Principado de Asturias</a><a href="plusvalia-venta-cantabria.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Cantabria</a><a href="plusvalia-venta-castilla-y-leon.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Castilla y León</a><a href="plusvalia-venta-castilla-la-mancha.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Castilla-La Mancha</a><a href="plusvalia-venta-extremadura.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Extremadura</a><a href="plusvalia-venta-navarra.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Comunidad Foral de Navarra</a><a href="plusvalia-venta-la-rioja.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">La Rioja</a></div>
+      <h2 class="font-serif text-2xl font-bold text-[#0B1220] mb-4">Capital Gains & Plusvalía Calculators by Spanish Region (2026)</h2>
+      <div class="flex flex-wrap gap-2"><a href="plusvalia-venta-madrid.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Madrid</a><a href="plusvalia-venta-cataluna.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Catalonia</a><a href="plusvalia-venta-comunidad-valenciana.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Valencian Community</a><a href="plusvalia-venta-andalucia.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Andalusia</a><a href="plusvalia-venta-baleares.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Balearic Islands</a><a href="plusvalia-venta-canarias.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Canary Islands</a><a href="plusvalia-venta-pais-vasco.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Basque Country</a><a href="plusvalia-venta-galicia.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Galicia</a><a href="plusvalia-venta-murcia.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Murcia</a><a href="plusvalia-venta-aragon.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Aragon</a><a href="plusvalia-venta-asturias.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Asturias</a><a href="plusvalia-venta-cantabria.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Cantabria</a><a href="plusvalia-venta-castilla-y-leon.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Castile and León</a><a href="plusvalia-venta-castilla-la-mancha.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Castilla-La Mancha</a><a href="plusvalia-venta-extremadura.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Extremadura</a><a href="plusvalia-venta-navarra.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">Navarre</a><a href="plusvalia-venta-la-rioja.html" class="px-3 py-1.5 bg-white border border-[#D5CFC2] hover:bg-[#0B1220] hover:text-white text-xs font-medium transition">La Rioja</a></div>
     </section>
   </main>
 
   <footer class="bg-[#0B1220] text-slate-400 text-xs py-10 px-6 mt-12 border-t border-white/10">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-4">
-      <div><strong class="text-white">FiscalVivienda España</strong> · Normativa RD-ley 26/2021 &amp; LIRPF 35/2006</div>
+      <div><strong class="text-white">FiscalVivienda</strong> · Spanish Real Estate Tax Observatory 2026</div>
       <div class="flex flex-wrap gap-5">
-        <a href="/contacto/" class="hover:text-white underline">Quiénes somos y Contacto</a>
-        <a href="/privacidad/" class="hover:text-white underline">Política de Privacidad</a>
-        <a href="/terminos/" class="hover:text-white underline">Aviso Legal</a>
+        <a href="/contacto/" class="hover:text-white underline">About & Contact</a>
+        <a href="/privacidad/" class="hover:text-white underline">Privacy & Cookie Policy</a>
+        <a href="/terminos/" class="hover:text-white underline">Legal Notice</a>
       </div>
     </div>
   </footer>

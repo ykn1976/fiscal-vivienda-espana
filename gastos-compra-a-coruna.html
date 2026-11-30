@@ -53,11 +53,11 @@
     <header class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4 border-b border-white/10">
       <a href="index.html" class="flex items-center gap-3">
         <span class="px-2 py-0.5 bg-[#C87D28] text-[#0B1220] text-[11px] font-extrabold tracking-widest">ES·26</span>
-        <span class="font-serif text-2xl font-bold tracking-tight">FiscalVivienda España</span>
+        <span class="font-serif text-2xl font-bold tracking-tight">FiscalVivienda</span>
         <span class="hidden md:inline text-[11px] uppercase tracking-[0.14em] text-slate-400 border-l border-white/15 pl-3">Observatorio Tributario Inmobiliario</span>
       </a>
       <div class="flex flex-wrap items-center gap-4">
-        <nav class="hidden sm:flex items-center gap-5 text-xs uppercase tracking-[0.12em] font-semibold text-slate-300">
+        <nav class="hidden sm:flex flex-wrap items-center gap-4 text-[11px] uppercase tracking-[0.1em] font-semibold text-slate-300">
           <a href="#calculadora" class="hover:text-[#F59E0B] transition">ITP / Compra</a>
           <a href="que-vivienda-puedo-comprar-sueldo-espana.html" class="text-[#F59E0B] font-bold hover:underline">¿Qué Casa Puedo Comprar?</a>
           <a href="calculadora-plusvalia-irpf-venta.html" class="text-slate-200 hover:text-[#F59E0B] transition">Plusvalía / Venta</a>
@@ -163,18 +163,18 @@
             <div>
               <label class="block text-[11px] font-semibold text-slate-600 mb-1">% Financiado (LTV)</label>
               <select id="ltvSelect" onchange="recalc()" class="w-full p-2.5 bg-white line-box text-xs font-semibold">
-                <option value="0.80" selected>80% (Resident Standard)</option>
-                <option value="0.70">70% (Non-Resident EU / 2nd Home)</option>
-                <option value="0.90">90% (Young Buyers / ICO)</option>
-                <option value="0.60">60% (Non-EU / Wealth Asset)</option>
+                <option value="0.80" selected>80% (Residente Estándar)</option>
+                <option value="0.70">70% (No Residente UE / 2ª Vivienda)</option>
+                <option value="0.90">90% (Jóvenes / Aval ICO)</option>
+                <option value="0.60">60% (No Residente Extra-UE)</option>
               </select>
             </div>
             <div>
               <label class="block text-[11px] font-semibold text-slate-600 mb-1">Tipo de Interés (TIN 30 años)</label>
               <select id="rateSelect" onchange="recalc()" class="w-full p-2.5 bg-white line-box text-xs font-semibold">
-                <option value="2.55" selected>2,55% Fixed Bonificado</option>
-                <option value="2.95">2,95% Fixed Standard</option>
-                <option value="3.35">3,35% Non-Resident Fixed</option>
+                <option value="2.55" selected>2,55% Fija Bonificada</option>
+                <option value="2.95">2,95% Fija Estándar</option>
+                <option value="3.35">3,35% Fija No Residentes</option>
               </select>
             </div>
           </div>
@@ -201,7 +201,7 @@
           <table class="w-full text-xs mt-4 border-collapse">
             <tbody class="divide-y divide-[#E2DDD3]">
               <tr><td class="py-3 text-slate-600">Valor escriturado del inmueble</td><td class="py-3 text-right font-semibold text-[#0B1220]" id="rowPrice">0 €</td></tr>
-              <tr class="bg-amber-50/50"><td class="py-3.5 px-2 font-medium text-[#0B1220]" id="rowTaxLabel">ITP (Galicia)</td><td class="py-3.5 px-2 text-right font-bold text-[#C87D28] text-sm" id="rowTaxVal">0 €</td></tr>
+              <tr class="bg-amber-50/50"><td class="py-3.5 px-2 font-medium text-[#0B1220]" id="rowTaxLabel">ITP General (Galicia)</td><td class="py-3.5 px-2 text-right font-bold text-[#C87D28] text-sm" id="rowTaxVal">0 €</td></tr>
               <tr><td class="py-3 text-slate-600">Aranceles de Notaría (escritura compraventa)</td><td class="py-3 text-right font-semibold" id="rowNotary">0 €</td></tr>
               <tr><td class="py-3 text-slate-600">Inscripción en Registro de la Propiedad</td><td class="py-3 text-right font-semibold" id="rowRegistry">0 €</td></tr>
               <tr><td class="py-3 text-slate-600">Gestoría administrativa y Modelo 600</td><td class="py-3 text-right font-semibold" id="rowGestoria">420 €</td></tr>
@@ -232,9 +232,9 @@
             </div>
           </div>
 
-          <!-- HelpMyCash 30%-Savings Alert + 1-Click WhatsApp Share (UX Conversion Lifehack!) -->
+          <!-- HelpMyCash 30%-Savings Alert + 1-Click WhatsApp Share (Localized 5 languages!) -->
           <div class="mt-4 p-3.5 bg-amber-50 border-l-4 border-[#C87D28] text-xs text-slate-700 leading-relaxed no-print">
-            <strong>📌 Regla del ~30% de ahorro propio:</strong> Los bancos financian por defecto el 80%, exigiendo aportar de su bolsillo <strong id="alertCashPct" class="text-[#0B1220]">0 €</strong>. ¿Dispone de menos ahorro? Compare abajo hipotecas al <strong>90%–95%</strong>.
+            <strong>📌 Regla del ~30% de ahorro propio:</strong> Los bancos financian por defecto el 80%, exigiendo aportar de su bolsillo <strong id="alertCashPct" class="text-[#0B1220]">0 €</strong>. ¿Dispone de menos ahorro? Compare abajo hipotecas hasta el 90%–95%.
           </div>
           <a id="waShareMain" href="#" target="_blank" rel="noopener" class="mt-3 block w-full text-center bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs uppercase tracking-[0.1em] py-3 px-4 transition no-print">
             📲 Enviar este cálculo exacto por WhatsApp
@@ -242,11 +242,11 @@
         </div>
 
         <div class="hero-grid-bg text-white p-6 line-box shadow-lg">
-          <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-[#F59E0B]">COMPARADOR HIPOTECARIO 2026</span>
-          <h3 class="font-serif text-2xl font-bold mt-1">¿Necesita hipoteca? Compare ofertas vinculantes de +20 bancos en España</h3>
-          <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Estudio gratuito sin compromiso. Ahorre hasta 18.400 € en intereses con tipos fijos y mixtos bonificados.</p>
+          <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-[#F59E0B]">COMPARADOR HIPOTECARIO · ESPAÑA 2026</span>
+          <h3 class="font-serif text-2xl font-bold mt-1">Compara Hipotecas Fijas y Mixtas (Hasta 90% Financiación)</h3>
+          <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Estudio gratuito sin compromiso en +20 bancos españoles para residentes y no residentes.</p>
           <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="mt-4 inline-block w-full text-center bg-[#C87D28] hover:bg-[#D97706] text-white font-bold text-xs uppercase tracking-[0.12em] py-4 px-5 transition">
-            Simular Mejores Hipotecas Gratis →
+            Comparar Ofertas de Hipoteca (0 €) →
           </a>
         </div>
       </div>
@@ -260,30 +260,30 @@
       <div id="benchmarkBars" class="mt-5 space-y-3 text-xs"></div>
     </section>
 
-    <!-- Static Worked Case + Statutory BOE/AEAT YMYL Authority Block (Unique per Municipality/Region) -->
+    <!-- Static Worked Case + Statutory BOE/AEAT YMYL Authority Block (Localized 5 languages!) -->
     <section id="ejemplo-practico" class="mt-10 bg-white line-box p-6 sm:p-8">
       <div class="text-[11px] font-bold uppercase tracking-[0.16em] text-[#B45309]">LIQUIDACIÓN PRÁCTICA DE REFERENCIA · A CORUÑA (GALICIA)</div>
       <h2 class="font-serif text-2xl sm:text-3xl font-bold text-[#0B1220] mt-1">Ejemplo real calculado en A Coruña: vivienda de 255.000 €</h2>
       <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-        Conforme a la normativa autonómica vigente en <strong>Galicia</strong> (Galicia aplica un tipo general del 8% en ITP y un tipo superreducido del 3% para menores de 36 años y familias numerosas en vivienda habitual.), la adquisición de una vivienda tipo en <strong>A Coruña</strong> escriturada en <strong>255.000 €</strong> devenga <strong>20.400 €</strong> por Impuesto de Transmisiones Patrimoniales (tipo general 8%), o <strong>7.650 €</strong> si aplica tipo bonificado (3%, ahorro directo de <strong>12.750 €</strong>). Sumando aranceles notariales (~714 €), inscripción registral (~484 €), gestoría y tasación homologada, el desembolso total llave en mano asciende a <strong>277.398 €</strong> (fondos propios requeridos con hipoteca al 80%: <strong>73.398 €</strong>). En obra nueva, la tributación por IVA (10%) + AJD (1.5%) supone <strong>29.325 €</strong>.
+        Conforme a la normativa autonómica vigente en <strong>Galicia</strong>, la adquisición de una vivienda usada en <strong>A Coruña</strong> por <strong>255.000 €</strong> tributa <strong>20.400 €</strong> de ITP general (8%), o <strong>7.650 €</strong> con tipo reducido (3%, ahorro de <strong>12.750 €</strong>). Sumando notaría (~714 €), registro (~484 €), gestoría y tasación, el coste total llave en mano es de <strong>277.398 €</strong> (ahorro propio con hipoteca al 80%: <strong>73.398 €</strong>). En obra nueva (IVA 10% + AJD 1.5%): <strong>29.325 €</strong>.
       </p>
       <div class="mt-4 pt-4 line-t flex flex-wrap gap-x-6 gap-y-2 text-xs text-slate-600">
         <span><strong>Fuentes Normativas Oficiales:</strong></span>
-        <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">BOE — RD Legislativo 1/1993 (Ley ITP/AJD)</a>
-        <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">BOE — Ley 11/2021 Valor de Referencia</a>
-        <a href="https://www.sedecatastro.gob.es/" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">Sede Electrónica del Catastro</a>
-        <a href="https://sede.agenciatributaria.gob.es/" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">Agencia Tributaria (AEAT)</a>
+        <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">BOE — RD Legislativo 1/1993 (ITP/AJD)</a>
+        <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">BOE — Ley 11/2021</a>
+        <a href="https://www.sedecatastro.gob.es/" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">Catastro</a>
+        <a href="https://sede.agenciatributaria.gob.es/" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">AEAT</a>
       </div>
     </section>
 
-    <!-- Free Embeddable Calculator Widget for Real Estate Agencies & Gestorías (Natural Backlink Magnet) -->
+    <!-- Free Embeddable Calculator Widget -->
     <details class="mt-8 bg-white line-box p-5 no-print">
       <summary class="cursor-pointer font-semibold text-xs uppercase tracking-[0.14em] text-[#0B1220] flex items-center justify-between">
         <span>🔗 Insertar esta Calculadora Oficial de A Coruña en su Web o Inmobiliaria (Código HTML Gratis)</span>
         <span class="text-[#B45309]">+</span>
       </summary>
       <div class="mt-3 pt-3 line-t text-xs text-slate-600">
-        <p class="mb-2">Inmobiliarias, gestorías y portales financieros pueden integrar gratuitamente este simulador manteniendo la atribución normativa:</p>
+        <p class="mb-2">Inmobiliarias, gestorías y portales pueden integrar gratuitamente este simulador manteniendo la atribución:</p>
         <input type="text" readonly onclick="this.select()" value="&lt;iframe src=&quot;https://fiscalvivienda.com/gastos-compra-a-coruna.html&quot; width=&quot;100%&quot; height=&quot;680&quot; style=&quot;border:1px solid #CBD5E1;&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;&lt;p style=&quot;font-size:12px;&quot;&gt;Fuente: &lt;a href=&quot;https://fiscalvivienda.com/gastos-compra-a-coruna.html&quot;&gt;Calculadora ITP, IVA y Gastos de Compra en A Coruña (2026)&lt;/a&gt;&lt;/p&gt;" class="w-full bg-slate-100 border border-slate-300 p-2.5 font-mono text-[11px] text-slate-800" />
       </div>
     </details>
@@ -309,7 +309,7 @@
       </a>
       <a href="https://t.me/chollostec007" target="_blank" rel="noopener" class="bg-white line-box p-5 flex items-center justify-between hover:border-[#0B1220] transition">
         <div>
-          <div class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#DC2626]">EQUIPAMIENTO HOGAR &amp; DOMÓTICA</div>
+          <div class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#DC2626]">EQUIPAMIENTO HOGAR & DOMÓTICA</div>
           <div class="font-serif text-xl font-bold text-[#0B1220] mt-1">ChollosTech España — Radar en Vivo</div>
           <div class="text-xs text-slate-600 mt-1">Ofertas verificadas en electrodomésticos, domótica y tecnología en @chollostec007</div>
         </div>
@@ -319,10 +319,10 @@
 
     <footer class="mt-12 pt-6 line-t text-[11px] text-slate-500 space-y-2 no-print">
       <div class="flex flex-wrap justify-between gap-2">
-        <div><strong>Consejo Editorial Tributario · FiscalVivienda España</strong> · Revisión y vigencia normativa verificada: 2026-11-30</div>
-        <div>Sin cookies de rastreo · Cumplimiento RGPD Europeo</div>
+        <div><strong>Consejo Editorial Tributario · FiscalVivienda España · Revisión normativa:</strong> 2026-11-30</div>
+        <div>Sin cookies de rastreo invasivas · Cumplimiento RGPD Europeo</div>
       </div>
-      <p>Aviso legal (YMYL): Esta herramienta aplica los tipos autonómicos vigentes de ITP, IVA, IGIC y AJD publicados en los boletines oficiales de las 17 Comunidades Autónomas y el BOE. El cálculo tiene carácter informativo y orientativo previo a la liquidación oficial del Modelo 600 ante la hacienda autonómica competente o escritura pública notarial.</p>
+      <p>Aviso legal: Herramienta informativa basada en los tipos vigentes de ITP, IVA, IGIC, AJD e IRNR publicados en los boletines oficiales autonómicos y el BOE. No sustituye asesoramiento fiscal colegiado ni liquidación notarial.</p>
     </footer>
   </main>
 
@@ -424,7 +424,7 @@
 
   <footer class="no-print bg-[#0B1220] text-slate-400 text-xs py-10 px-6 mt-12 border-t border-white/10">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-4">
-      <div><strong class="text-white">FiscalVivienda España</strong> · Observatorio Tributario Inmobiliario 2026 (ES · CA · EN · DE · RU)</div>
+      <div><strong class="text-white">FiscalVivienda</strong> · Observatorio Tributario Inmobiliario 2026 (ES · CA · EN · DE · RU)</div>
       <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
         <a href="/contacto/" class="hover:text-white underline">Quiénes somos y Contacto</a>
         <a href="/privacidad/" class="hover:text-white underline">Política de Privacidad y Cookies</a>
@@ -446,13 +446,13 @@
       brackets: null
     };
     const BENCHMARK_REGIONS = [
-      { name: 'País Vasco (4%)', rate: 4.0, url: 'itp-pais-vasco.html' },
-      { name: 'Comunidad de Madrid (6%)', rate: 6.0, url: 'itp-madrid.html' },
-      { name: 'Canarias (6,5%)', rate: 6.5, url: 'itp-canarias.html' },
-      { name: 'Andalucía (7%)', rate: 7.0, url: 'itp-andalucia.html' },
-      { name: 'Islas Baleares (8%–13%)', rate: 8.5, url: 'itp-baleares.html' },
-      { name: 'Comunidad Valenciana (9%)', rate: 9.0, url: 'itp-comunidad-valenciana.html' },
-      { name: 'Cataluña (10%–13%)', rate: 10.0, url: 'itp-cataluna.html' }
+      { name: "Pa\u00eds Vasco (4%)", rate: 4.0, url: 'itp-pais-vasco.html', slug: 'pais-vasco' },
+      { name: "Comunidad de Madrid (6%)", rate: 6.0, url: 'itp-madrid.html', slug: 'madrid' },
+      { name: "Canarias (6,5%)", rate: 6.5, url: 'itp-canarias.html', slug: 'canarias' },
+      { name: "Andaluc\u00eda (7%)", rate: 7.0, url: 'itp-andalucia.html', slug: 'andalucia' },
+      { name: "Islas Baleares (8%\u201313%)", rate: 8.5, url: 'itp-baleares.html', slug: 'baleares' },
+      { name: "Comunidad Valenciana (9%)", rate: 9.0, url: 'itp-comunidad-valenciana.html', slug: 'comunidad-valenciana' },
+      { name: "Catalu\u00f1a (10%\u201313%)", rate: 10.0, url: 'itp-cataluna.html', slug: 'cataluna' }
     ];
     let mode = 'used';
     let currentPrice = 255000;
@@ -560,14 +560,14 @@
         document.getElementById('pCashNeeded').textContent = fmt(downPayment);
         document.getElementById('pMonthly').textContent = Math.round(monthly).toLocaleString('es-ES') + ' €/mes';
         document.getElementById('alertCashPct').textContent = fmt(downPayment) + ' (' + ((downPayment / currentPrice) * 100).toFixed(1) + '%)';
-        document.getElementById('stickyMainCash').textContent = fmt(downPayment) + ' entrada+gastos';
+        document.getElementById('stickyMainCash').textContent = fmt(downPayment) + ' (entrada+gastos)';
       } else {
         document.getElementById('pCashNeeded').textContent = fmt(grandTotal);
-        document.getElementById('pMonthly').textContent = '100% Cash';
+        document.getElementById('pMonthly').textContent = "100% Contado";
         document.getElementById('alertCashPct').textContent = fmt(grandTotal);
-        document.getElementById('stickyMainCash').textContent = fmt(totalExpenses) + ' impuestos';
+        document.getElementById('stickyMainCash').textContent = fmt(totalExpenses) + ' (impuestos)';
       }
-      const waMainTxt = `Cálculo compra vivienda en A Coruña (${fmt(currentPrice)}): ${taxLabel} = ${fmt(tax)} | Total llave en mano = ${fmt(grandTotal)} -> https://fiscalvivienda.com/gastos-compra-a-coruna.html`;
+      const waMainTxt = `Cálculo compra vivienda en A Coruña (${fmt(currentPrice)}): ${taxLabel} = ${fmt(tax)} | Total = ${fmt(grandTotal)} -> https://fiscalvivienda.com/gastos-compra-a-coruna.html`;
       document.getElementById('waShareMain').href = 'https://wa.me/?text=' + encodeURIComponent(waMainTxt);
 
       document.getElementById('benchPriceLabel').textContent = fmt(currentPrice);
@@ -575,21 +575,21 @@
       document.getElementById('benchmarkBars').innerHTML = BENCHMARK_REGIONS.map(b => {
         const bTax = currentPrice * (b.rate / 100.0);
         const wPct = Math.min(100, Math.max(10, (bTax / maxTax) * 100)).toFixed(1);
-        const isCurrent = b.name.includes(REGION.name.split(' ')[0]) || (REGION.name.includes('Madrid') && b.name.includes('Madrid'));
+        const isCurrent = (b.slug === "galicia");
         return `<div class="grid grid-cols-12 items-center gap-3"><a href="${b.url}" class="col-span-5 sm:col-span-3 font-semibold hover:text-[#C87D28] truncate ${isCurrent ? 'text-[#C87D28]' : 'text-[#0B1220]'}">${b.name}</a><div class="col-span-4 sm:col-span-7 bg-[#F4F1EA] h-3.5 line-box overflow-hidden"><div class="${isCurrent ? 'bg-[#C87D28]' : 'bg-[#0B1220]'} h-full bar-seg" style="width:${wPct}%"></div></div><div class="col-span-3 sm:col-span-2 text-right font-bold">${fmt(bTax)}</div></div>`;
       }).join('');
     }
     syncPrice(255000);
   </script>
 
-  <!-- Sticky Mobile Bottom Action Bar (IberianTax / NeedCarHelp UX Lifehack!) -->
+  <!-- Sticky Mobile Bottom Action Bar (Localized 5 languages!) -->
   <div class="fixed bottom-0 inset-x-0 z-50 sm:hidden no-print bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
     <div>
       <div class="text-[10px] uppercase text-slate-400">Ahorro requerido</div>
       <div id="stickyMainCash" class="font-bold text-xs text-[#F59E0B]">0 €</div>
     </div>
     <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="bg-[#C87D28] text-white font-bold text-[11px] uppercase tracking-wider px-3.5 py-2.5">
-      Simular Mejores Hipotecas Gratis →
+      Hipotecas 0€ →
     </a>
   </div>
 </body>
