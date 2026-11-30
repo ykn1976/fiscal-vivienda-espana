@@ -11,7 +11,72 @@
   <meta property="og:description" content="Calcule gratis cuánto paga a Hacienda (IRPF 19%-28% o Modelo 211 no residentes) y al Ayuntamiento (Plusvalía Municipal método real vs objetivo) al vender un piso en Andalucía." />
   <meta property="og:url" content="https://fiscalvivienda.com/plusvalia-venta-andalucia.html" />
   <meta name="google-adsense-account" content="ca-pub-7537646897013970" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7537646897013970" crossorigin="anonymous"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'wait_for_update': 500
+    });
+    window.__fvAdsLoaded = false;
+    window.__fvEnableAds = function() {
+      if (window.__fvAdsLoaded) return;
+      window.__fvAdsLoaded = true;
+      gtag('consent', 'update', {
+        'ad_storage': 'granted',
+        'ad_user_data': 'granted',
+        'ad_personalization': 'granted',
+        'analytics_storage': 'granted'
+      });
+      var s = document.createElement('script');
+      s.async = true;
+      s.crossOrigin = 'anonymous';
+      s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7537646897013970';
+      document.head.appendChild(s);
+    };
+    window.fvSetCookieChoice = function(choice) {
+      try { localStorage.setItem('fv_consent_v2', choice); } catch(e) {}
+      var bar = document.getElementById('fvCookieBar');
+      if (bar) bar.style.display = 'none';
+      if (choice === 'granted') {
+        window.__fvEnableAds();
+      } else {
+        gtag('consent', 'update', {
+          'ad_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied',
+          'analytics_storage': 'denied'
+        });
+      }
+    };
+    window.fvOpenCookies = function() {
+      try { localStorage.removeItem('fv_consent_v2'); } catch(e) {}
+      var bar = document.getElementById('fvCookieBar');
+      if (bar) bar.style.display = 'block';
+    };
+    document.addEventListener('DOMContentLoaded', function() {
+      var saved = null;
+      try { saved = localStorage.getItem('fv_consent_v2'); } catch(e) {}
+      if (saved === 'granted') {
+        window.__fvEnableAds();
+        return;
+      }
+      var bar = document.createElement('div');
+      bar.id = 'fvCookieBar';
+      bar.className = 'no-print';
+      bar.style.cssText = 'position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#0B1220;color:#F4F1EA;border-top:2px solid #C87D28;padding:14px 20px;box-shadow:0 -8px 24px rgba(0,0,0,0.35);display:' + (saved ? 'none' : 'block') + ';';
+      bar.innerHTML = '<div style="max-width:1150px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-size:12px;line-height:1.45;">'
+        + '<div style="flex:1 1 520px;">' + "Utilizamos cookies propias t\u00e9cnicas y, solo si usted lo acepta, cookies publicitarias de terceros (Google AdSense) para financiar gratuitamente estas calculadoras. Puede aceptar o rechazar en igualdad de condiciones." + ' <a href="/privacidad/" style="color:#F59E0B;text-decoration:underline;">' + "Pol\u00edtica de Privacidad y Cookies" + '</a></div>'
+        + '<div style="display:flex;gap:10px;flex-shrink:0;">'
+        + '<button type="button" onclick="fvSetCookieChoice(\'denied\')" style="padding:9px 18px;border:1px solid #94A3B8;background:transparent;color:#FFFFFF;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;">' + "Rechazar" + '</button>'
+        + '<button type="button" onclick="fvSetCookieChoice(\'granted\')" style="padding:9px 18px;border:1px solid #C87D28;background:#C87D28;color:#FFFFFF;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;">' + "Aceptar" + '</button>'
+        + '</div></div>';
+      document.body.appendChild(bar);
+    });
+  </script>
   <link rel="alternate" hreflang="es" href="https://fiscalvivienda.com/plusvalia-venta-andalucia.html" /><link rel="alternate" hreflang="en" href="https://fiscalvivienda.com/en/plusvalia-venta-andalucia.html" /><link rel="alternate" hreflang="de" href="https://fiscalvivienda.com/de/plusvalia-venta-andalucia.html" /><link rel="alternate" hreflang="ru" href="https://fiscalvivienda.com/ru/plusvalia-venta-andalucia.html" /><link rel="alternate" hreflang="ca" href="https://fiscalvivienda.com/ca/plusvalia-venta-andalucia.html" /><link rel="alternate" hreflang="x-default" href="https://fiscalvivienda.com/plusvalia-venta-andalucia.html" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculadora Plusvalía Municipal e IRPF Venta Vivienda en Andalucía (2026)", "url": "https://fiscalvivienda.com/plusvalia-venta-andalucia.html", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "inLanguage": "es", "dateModified": "2026-11-30"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto se paga de Plusvalía e IRPF al vender una vivienda en Andalucía?", "acceptedAnswer": {"@type": "Answer", "text": "En un ejemplo de compra por 192.400 € y venta por 260.000 € en Andalucía. la Plusvalía Municipal orientativa es de 2.538 € (deducible de la ganancia) y la cuota estatal de IRPF asciende a unos 13.844 € (0 € si reinvierte en vivienda habitual o es mayor de 65 años en su vivienda habitual)."}}]}]}</script>
   <script src="https://cdn.tailwindcss.com"></script>

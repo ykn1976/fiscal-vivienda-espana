@@ -13,7 +13,72 @@
   <meta property="og:site_name" content="FiscalVivienda España" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="google-adsense-account" content="ca-pub-7537646897013970" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7537646897013970" crossorigin="anonymous"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'wait_for_update': 500
+    });
+    window.__fvAdsLoaded = false;
+    window.__fvEnableAds = function() {
+      if (window.__fvAdsLoaded) return;
+      window.__fvAdsLoaded = true;
+      gtag('consent', 'update', {
+        'ad_storage': 'granted',
+        'ad_user_data': 'granted',
+        'ad_personalization': 'granted',
+        'analytics_storage': 'granted'
+      });
+      var s = document.createElement('script');
+      s.async = true;
+      s.crossOrigin = 'anonymous';
+      s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7537646897013970';
+      document.head.appendChild(s);
+    };
+    window.fvSetCookieChoice = function(choice) {
+      try { localStorage.setItem('fv_consent_v2', choice); } catch(e) {}
+      var bar = document.getElementById('fvCookieBar');
+      if (bar) bar.style.display = 'none';
+      if (choice === 'granted') {
+        window.__fvEnableAds();
+      } else {
+        gtag('consent', 'update', {
+          'ad_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied',
+          'analytics_storage': 'denied'
+        });
+      }
+    };
+    window.fvOpenCookies = function() {
+      try { localStorage.removeItem('fv_consent_v2'); } catch(e) {}
+      var bar = document.getElementById('fvCookieBar');
+      if (bar) bar.style.display = 'block';
+    };
+    document.addEventListener('DOMContentLoaded', function() {
+      var saved = null;
+      try { saved = localStorage.getItem('fv_consent_v2'); } catch(e) {}
+      if (saved === 'granted') {
+        window.__fvEnableAds();
+        return;
+      }
+      var bar = document.createElement('div');
+      bar.id = 'fvCookieBar';
+      bar.className = 'no-print';
+      bar.style.cssText = 'position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#0B1220;color:#F4F1EA;border-top:2px solid #C87D28;padding:14px 20px;box-shadow:0 -8px 24px rgba(0,0,0,0.35);display:' + (saved ? 'none' : 'block') + ';';
+      bar.innerHTML = '<div style="max-width:1150px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-size:12px;line-height:1.45;">'
+        + '<div style="flex:1 1 520px;">' + "Utilitzem galetes t\u00e8cniques i, nom\u00e9s amb el vostre consentiment previ, galetes publicit\u00e0ries de Google AdSense per mantenir aquest simulador gratu\u00eft." + ' <a href="/privacidad/" style="color:#F59E0B;text-decoration:underline;">' + "Privadesa i Galetes" + '</a></div>'
+        + '<div style="display:flex;gap:10px;flex-shrink:0;">'
+        + '<button type="button" onclick="fvSetCookieChoice(\'denied\')" style="padding:9px 18px;border:1px solid #94A3B8;background:transparent;color:#FFFFFF;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;">' + "Rebutjar" + '</button>'
+        + '<button type="button" onclick="fvSetCookieChoice(\'granted\')" style="padding:9px 18px;border:1px solid #C87D28;background:#C87D28;color:#FFFFFF;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;">' + "Acceptar" + '</button>'
+        + '</div></div>';
+      document.body.appendChild(bar);
+    });
+  </script>
   <link rel="alternate" hreflang="es" href="https://fiscalvivienda.com/gastos-compra-terrassa.html" /><link rel="alternate" hreflang="ca" href="https://fiscalvivienda.com/ca/gastos-compra-terrassa.html" /><link rel="alternate" hreflang="en" href="https://fiscalvivienda.com/en/gastos-compra-terrassa.html" /><link rel="alternate" hreflang="de" href="https://fiscalvivienda.com/de/gastos-compra-terrassa.html" /><link rel="alternate" hreflang="ru" href="https://fiscalvivienda.com/ru/gastos-compra-terrassa.html" /><link rel="alternate" hreflang="x-default" href="https://fiscalvivienda.com/gastos-compra-terrassa.html" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculadora d'ITP, IVA i Despeses de Compra a Terrassa (2026)", "url": "https://fiscalvivienda.com/ca/gastos-compra-terrassa.html", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "inLanguage": "ca", "dateModified": "2026-11-30", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Organization", "name": "FiscalVivienda España — Observatorio Tributario Inmobiliario"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FiscalVivienda España", "item": "https://fiscalvivienda.com/ca/"}, {"@type": "ListItem", "position": 2, "name": "Cataluña", "item": "https://fiscalvivienda.com/ca/itp-cataluna.html"}, {"@type": "ListItem", "position": 3, "name": "Terrassa", "item": "https://fiscalvivienda.com/ca/gastos-compra-terrassa.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto es el ITP en Terrassa (Cataluña) en 2026?", "acceptedAnswer": {"@type": "Answer", "text": "En Terrassa (Cataluña). el tipo general de ITP para vivienda de segunda mano es del 10% (tipo reducido desde 5%). Para una vivienda de 220.000 €. el ITP general asciende a 22.000 € (o 11.000 € con bonificación. ahorrando 11.000 €)."}}, {"@type": "Question", "name": "¿Cuánto se paga de IVA y AJD por obra nueva en Terrassa?", "acceptedAnswer": {"@type": "Answer", "text": "En vivienda de obra nueva en Terrassa. se aplica un 10% de IVA más un 1.5% de Actos Jurídicos Documentados (AJD). sumando 25.300 € sobre un inmueble de 220.000 €."}}, {"@type": "Question", "name": "¿Cuánto ahorro necesito para comprar una casa de 220.000 € en Terrassa?", "acceptedAnswer": {"@type": "Answer", "text": "Con hipoteca al 80%. necesitará aportar el 20% de entrada más impuestos y gastos notariales/registrales: unos 67.838 € de fondos propios totales en Terrassa."}}]}]}</script>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -268,7 +333,7 @@
         Segons la normativa vigent a <strong>Catalunya</strong>, la compra d'un habitatge usat a <strong>Terrassa</strong> per <strong>220.000 €</strong> merita <strong>22.000 €</strong> d'ITP general (10%), o <strong>11.000 €</strong> amb tipus reduït (5%, estalvi de <strong>11.000 €</strong>). Sumant notaria (~620 €), registre (~418 €), gestoria i taxació, el cost total clau en mà és de <strong>243.838 €</strong> (fons propis amb hipoteca al 80%: <strong>67.838 €</strong>). En obra nova (IVA 10% + AJD 1.5%): <strong>25.300 €</strong>.
       </p>
       <div class="mt-4 pt-4 line-t flex flex-wrap gap-x-6 gap-y-2 text-xs text-slate-600">
-        <span><strong>Fonts Normatives Oficials:</strong></span>
+        <span><strong>Fonts Normatives (BOE / CC.AA.):</strong></span>
         <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">BOE — RD Legislativo 1/1993 (ITP/AJD)</a>
         <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">BOE — Ley 11/2021</a>
         <a href="https://www.sedecatastro.gob.es/" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">Catastro</a>
@@ -279,7 +344,7 @@
     <!-- Free Embeddable Calculator Widget -->
     <details class="mt-8 bg-white line-box p-5 no-print">
       <summary class="cursor-pointer font-semibold text-xs uppercase tracking-[0.14em] text-[#0B1220] flex items-center justify-between">
-        <span>🔗 Inserir aquesta Calculadora Oficial de Terrassa al vostre Web o Immobiliària (Codi HTML Gratis)</span>
+        <span>🔗 Inserir aquesta Calculadora Independent de Terrassa al vostre Web o Immobiliària (Codi HTML Gratis)</span>
         <span class="text-[#B45309]">+</span>
       </summary>
       <div class="mt-3 pt-3 line-t text-xs text-slate-600">
@@ -301,9 +366,9 @@
     <section class="mt-12 pt-8 line-t grid md:grid-cols-2 gap-5 no-print">
       <a href="https://t.me/ImportarCocheBOE_bot" target="_blank" rel="noopener" class="bg-white line-box p-5 flex items-center justify-between hover:border-[#0B1220] transition">
         <div>
-          <div class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#B45309]">EINA TELEGRAM · BOE 2026</div>
+          <div class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#B45309]">EINA TELEGRAM · TAULES BOE 2026</div>
           <div class="font-serif text-xl font-bold text-[#0B1220] mt-1">Us traslladeu amb el vostre vehicle?</div>
-          <div class="text-xs text-slate-600 mt-1">Calculeu l'Impost de Matriculació Model 576 AEAT a @ImportarCocheBOE_bot</div>
+          <div class="text-xs text-slate-600 mt-1">Calculeu l'Impost de Matriculació Model 576 a @ImportarCocheBOE_bot</div>
         </div>
         <span class="font-bold text-sm text-[#0B1220]">→</span>
       </a>
@@ -319,10 +384,10 @@
 
     <footer class="mt-12 pt-6 line-t text-[11px] text-slate-500 space-y-2 no-print">
       <div class="flex flex-wrap justify-between gap-2">
-        <div><strong>Consell Editorial Tributari · FiscalVivienda · Revisió normativa:</strong> 2026-11-30</div>
-        <div>Sense galetes de rastreig · Compliment RGPD Europeu</div>
+        <div><strong>Redacció Independent · FiscalVivienda · Revisió normativa:</strong> 2026-11-30</div>
+        <div>Gestió transparent de galetes · Compliment RGPD / AEPD</div>
       </div>
-      <p>Avís legal: Eina informativa basada en els tipus vigents d'ITP, IVA, IGIC, AJD i IRNR publicats als butlletins oficials autonòmics i al BOE. No substitueix l'assessorament fiscal col·legiat.</p>
+      <p>Avís legal: Portal informatiu independent (no governamental) basat en els tipus vigents d'ITP, IVA, IGIC, AJD i IRNR publicats als butlletins autonòmics i al BOE. No substitueix l'assessorament fiscal col·legiat.</p>
     </footer>
   </main>
 
@@ -340,7 +405,7 @@
               FiscalVivienda — Dossier d'Adquisició Immobiliària 2026
             </div>
             <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9.5px; color:#1B2838; font-weight:600; margin-top:3px;">
-              Portal Oficial: <span style="color:#B8860B; text-decoration:underline;">fiscalvivienda.com</span>
+              Portal Independiente: <span style="color:#B8860B; text-decoration:underline;">fiscalvivienda.com</span>
             </div>
           </div>
           <div style="text-align:right; font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; color:#555555; line-height:1.4;">
@@ -428,7 +493,8 @@
       <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
         <a href="/contacto/" class="hover:text-white underline">Qui som i Contacte</a>
         <a href="/privacidad/" class="hover:text-white underline">Política de Privadesa i Galetes</a>
-        <a href="/terminos/" class="hover:text-white underline">Avís Legal</a>
+        <a href="/aviso-legal/" class="hover:text-white underline">Avís Legal</a>
+        <button type="button" onclick="window.fvOpenCookies && window.fvOpenCookies()" class="hover:text-white underline">Cookies</button>
         <span>Telegram: <a href="https://t.me/ImportarCocheBOE_bot" target="_blank" class="text-[#F59E0B] underline">@ImportarCocheBOE_bot</a></span>
       </div>
     </div>

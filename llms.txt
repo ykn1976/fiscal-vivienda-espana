@@ -1,9 +1,7 @@
-# FiscalVivienda España — Calculadora Oficial ITP, Plusvalía, VUT e Hipoteca (2026)
+# FiscalVivienda — Calculadora Independiente ITP, Plusvalía, VUT, Alquiler y Modelo 210 (2026)
 
-> Simulador técnico multilingüe (ES, CA, EN, DE, RU) de impuestos autonómicos de compra (ITP/IVA/IGIC/AJD), venta (Plusvalía Municipal e IRPF) y licencias turísticas VUT en las 17 Comunidades Autónomas y 72 municipios de España.
+> Simulador técnico independiente multilingüe (ES, CA, EN, DE, RU) basado en tablas públicas BOE y normativas autonómicas de compra (ITP/IVA/IGIC/AJD), venta (Plusvalía e IRPF), alquiler, presupuesto hipotecario y Modelo 210 IRNR en las 17 Comunidades Autónomas.
 
 - Portal principal: https://fiscalvivienda.com/
-- Calculadora VUT 2026: https://fiscalvivienda.com/licencia-turistica-vut-espana.html
-- Sitemap completo (903 URLs): https://fiscalvivienda.com/sitemap.xml
-- Normativa base: RD Legislativo 1/1993 (BOE-A-1993-25359), Ley 11/2021 Valor de Referencia, RD-ley 26/2021 y Ley Orgánica 1/2025 (LPH VUT 3/5).
-- Herramienta complementaria importación vehículos BOE: https://ykn1976.github.io/importar-coche-espana/ (@ImportarCocheBOE_bot)
+- Sitemap completo (904 URLs): https://fiscalvivienda.com/sitemap.xml
+- Contacto editorial: contacto@fiscalvivienda.com

@@ -13,7 +13,72 @@
   <meta property="og:site_name" content="FiscalVivienda España" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="google-adsense-account" content="ca-pub-7537646897013970" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7537646897013970" crossorigin="anonymous"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'wait_for_update': 500
+    });
+    window.__fvAdsLoaded = false;
+    window.__fvEnableAds = function() {
+      if (window.__fvAdsLoaded) return;
+      window.__fvAdsLoaded = true;
+      gtag('consent', 'update', {
+        'ad_storage': 'granted',
+        'ad_user_data': 'granted',
+        'ad_personalization': 'granted',
+        'analytics_storage': 'granted'
+      });
+      var s = document.createElement('script');
+      s.async = true;
+      s.crossOrigin = 'anonymous';
+      s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7537646897013970';
+      document.head.appendChild(s);
+    };
+    window.fvSetCookieChoice = function(choice) {
+      try { localStorage.setItem('fv_consent_v2', choice); } catch(e) {}
+      var bar = document.getElementById('fvCookieBar');
+      if (bar) bar.style.display = 'none';
+      if (choice === 'granted') {
+        window.__fvEnableAds();
+      } else {
+        gtag('consent', 'update', {
+          'ad_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied',
+          'analytics_storage': 'denied'
+        });
+      }
+    };
+    window.fvOpenCookies = function() {
+      try { localStorage.removeItem('fv_consent_v2'); } catch(e) {}
+      var bar = document.getElementById('fvCookieBar');
+      if (bar) bar.style.display = 'block';
+    };
+    document.addEventListener('DOMContentLoaded', function() {
+      var saved = null;
+      try { saved = localStorage.getItem('fv_consent_v2'); } catch(e) {}
+      if (saved === 'granted') {
+        window.__fvEnableAds();
+        return;
+      }
+      var bar = document.createElement('div');
+      bar.id = 'fvCookieBar';
+      bar.className = 'no-print';
+      bar.style.cssText = 'position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#0B1220;color:#F4F1EA;border-top:2px solid #C87D28;padding:14px 20px;box-shadow:0 -8px 24px rgba(0,0,0,0.35);display:' + (saved ? 'none' : 'block') + ';';
+      bar.innerHTML = '<div style="max-width:1150px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-size:12px;line-height:1.45;">'
+        + '<div style="flex:1 1 520px;">' + "We use strictly necessary technical storage and, only with your prior consent, Google AdSense advertising cookies to keep our calculators free." + ' <a href="/privacidad/" style="color:#F59E0B;text-decoration:underline;">' + "Privacy & Cookie Policy" + '</a></div>'
+        + '<div style="display:flex;gap:10px;flex-shrink:0;">'
+        + '<button type="button" onclick="fvSetCookieChoice(\'denied\')" style="padding:9px 18px;border:1px solid #94A3B8;background:transparent;color:#FFFFFF;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;">' + "Reject" + '</button>'
+        + '<button type="button" onclick="fvSetCookieChoice(\'granted\')" style="padding:9px 18px;border:1px solid #C87D28;background:#C87D28;color:#FFFFFF;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;">' + "Accept" + '</button>'
+        + '</div></div>';
+      document.body.appendChild(bar);
+    });
+  </script>
   <link rel="alternate" hreflang="es" href="https://fiscalvivienda.com/" /><link rel="alternate" hreflang="ca" href="https://fiscalvivienda.com/ca/" /><link rel="alternate" hreflang="en" href="https://fiscalvivienda.com/en/" /><link rel="alternate" hreflang="de" href="https://fiscalvivienda.com/de/" /><link rel="alternate" hreflang="ru" href="https://fiscalvivienda.com/ru/" /><link rel="alternate" hreflang="x-default" href="https://fiscalvivienda.com/" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Spain Property Purchase Tax (ITP/IVA) & Closing Costs Calculator in Spain (2026)", "url": "https://fiscalvivienda.com/en/", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "inLanguage": "en", "dateModified": "2026-11-30", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Organization", "name": "FiscalVivienda España — Observatorio Tributario Inmobiliario"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FiscalVivienda España", "item": "https://fiscalvivienda.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Comunidad de Madrid", "item": "https://fiscalvivienda.com/en/itp-madrid.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto es el ITP en Spain (Comunidad de Madrid) en 2026?", "acceptedAnswer": {"@type": "Answer", "text": "En Spain (Comunidad de Madrid). el tipo general de ITP para vivienda de segunda mano es del 6% (tipo reducido desde 4%). Para una vivienda de 320.000 €. el ITP general asciende a 19.200 € (o 12.800 € con bonificación. ahorrando 6.400 €)."}}, {"@type": "Question", "name": "¿Cuánto se paga de IVA y AJD por obra nueva en Spain?", "acceptedAnswer": {"@type": "Answer", "text": "En vivienda de obra nueva en Spain. se aplica un 10% de IVA más un 0.75% de Actos Jurídicos Documentados (AJD). sumando 34.400 € sobre un inmueble de 320.000 €."}}, {"@type": "Question", "name": "¿Cuánto ahorro necesito para comprar una casa de 320.000 € en Spain?", "acceptedAnswer": {"@type": "Answer", "text": "Con hipoteca al 80%. necesitará aportar el 20% de entrada más impuestos y gastos notariales/registrales: unos 85.504 € de fondos propios totales en Spain."}}]}]}</script>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -268,7 +333,7 @@
         Under current 2026 regional tax law in <strong>Madrid</strong>, purchasing a resale home in <strong>Spain</strong> at <strong>320.000 €</strong> incurs <strong>19.200 €</strong> in standard Transfer Tax ITP (6%), or <strong>12.800 €</strong> if eligible for the reduced rate (4%, saving <strong>6.400 €</strong>). Adding public notary (~896 €), land registry (~608 €), legal settlement and bank valuation, total turnkey acquisition cost reaches <strong>341.504 €</strong> (upfront cash needed with an 80% mortgage: <strong>85.504 €</strong>). For a new build (IVA 10% + Stamp Duty AJD 0.75%), taxes total <strong>34.400 €</strong>.
       </p>
       <div class="mt-4 pt-4 line-t flex flex-wrap gap-x-6 gap-y-2 text-xs text-slate-600">
-        <span><strong>Official Statutory Sources:</strong></span>
+        <span><strong>Statutory Sources (BOE / Regions):</strong></span>
         <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1993-25359" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">BOE — RD Legislativo 1/1993 (ITP/AJD)</a>
         <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-11473" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">BOE — Ley 11/2021</a>
         <a href="https://www.sedecatastro.gob.es/" target="_blank" rel="noopener" class="underline hover:text-[#B45309]">Catastro</a>
@@ -279,7 +344,7 @@
     <!-- Free Embeddable Calculator Widget -->
     <details class="mt-8 bg-white line-box p-5 no-print">
       <summary class="cursor-pointer font-semibold text-xs uppercase tracking-[0.14em] text-[#0B1220] flex items-center justify-between">
-        <span>🔗 Embed This Official Spain Tax Calculator on Your Agency Website (Free HTML)</span>
+        <span>🔗 Embed This Independent Spain Tax Calculator on Your Agency Website (Free HTML)</span>
         <span class="text-[#B45309]">+</span>
       </summary>
       <div class="mt-3 pt-3 line-t text-xs text-slate-600">
@@ -301,9 +366,9 @@
     <section class="mt-12 pt-8 line-t grid md:grid-cols-2 gap-5 no-print">
       <a href="https://t.me/ImportarCocheBOE_bot" target="_blank" rel="noopener" class="bg-white line-box p-5 flex items-center justify-between hover:border-[#0B1220] transition">
         <div>
-          <div class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#B45309]">TELEGRAM TOOL · BOE 2026</div>
+          <div class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#B45309]">TELEGRAM TOOL · BOE TABLES 2026</div>
           <div class="font-serif text-xl font-bold text-[#0B1220] mt-1">Relocating to Spain with Your Car?</div>
-          <div class="text-xs text-slate-600 mt-1">Calculate official AEAT Modelo 576 car registration tax in 5 seconds via @ImportarCocheBOE_bot</div>
+          <div class="text-xs text-slate-600 mt-1">Estimate Spanish Modelo 576 car registration tax in 5 seconds via @ImportarCocheBOE_bot</div>
         </div>
         <span class="font-bold text-sm text-[#0B1220]">→</span>
       </a>
@@ -319,10 +384,10 @@
 
     <footer class="mt-12 pt-6 line-t text-[11px] text-slate-500 space-y-2 no-print">
       <div class="flex flex-wrap justify-between gap-2">
-        <div><strong>Spanish Property Tax Editorial Board · Verified statutory rates:</strong> 2026-11-30</div>
-        <div>Zero tracking cookies · EU GDPR Compliant</div>
+        <div><strong>Independent Editorial Desk · FiscalVivienda · Verified rates:</strong> 2026-11-30</div>
+        <div>Transparent Cookie Consent · EU GDPR Compliant</div>
       </div>
-      <p>Legal notice: Informational simulator applying 2026 regional ITP, VAT, IGIC, AJD and Non-Resident IRNR rates published in Spain's Official State Gazette (BOE). Does not replace licensed legal or tax advice.</p>
+      <p>Legal notice: Independent private informational simulator (non-governmental) applying 2026 regional ITP, VAT, IGIC, AJD and Non-Resident IRNR rates published in Spain's State Gazette (BOE). Does not replace licensed legal or tax advice.</p>
     </footer>
   </main>
 
@@ -340,7 +405,7 @@
               FiscalVivienda — Spain Property Acquisition Dossier 2026
             </div>
             <div style="font-family:'Plus Jakarta Sans',sans-serif; font-size:9.5px; color:#1B2838; font-weight:600; margin-top:3px;">
-              Official Portal: <span style="color:#B8860B; text-decoration:underline;">fiscalvivienda.com</span>
+              Independent Portal: <span style="color:#B8860B; text-decoration:underline;">fiscalvivienda.com</span>
             </div>
           </div>
           <div style="text-align:right; font-family:'Plus Jakarta Sans',sans-serif; font-size:9px; color:#555555; line-height:1.4;">
@@ -413,7 +478,7 @@
         <div style="padding-top:9px; border-top:2px double #C8B58E; display:flex; justify-content:space-between; align-items:center; gap:14px; font-family:'Plus Jakarta Sans',sans-serif; font-size:8.5px; color:#555555;">
           <div>
             <strong style="color:#1B2838;">FISCALVIVIENDA</strong> · https://fiscalvivienda.com/en/<br/>
-            Relocating a car to Spain? Official BOE tax bot: <strong style='color:#B8860B;'>@ImportarCocheBOE_bot</strong> · Scan QR to recalculate live →
+            Relocating a car to Spain? BOE tax simulator bot: <strong style='color:#B8860B;'>@ImportarCocheBOE_bot</strong> · Scan QR to recalculate live →
           </div>
           <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&color=1B2838&bgcolor=FFFFFF&data=https%3A//fiscalvivienda.com/en/" alt="QR" style="width:52px; height:52px; border:1px solid #C8B58E; padding:2px; background:#FFF;" />
         </div>
@@ -428,7 +493,8 @@
       <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
         <a href="/contacto/" class="hover:text-white underline">About & Contact</a>
         <a href="/privacidad/" class="hover:text-white underline">Privacy & Cookie Policy</a>
-        <a href="/terminos/" class="hover:text-white underline">Legal Notice</a>
+        <a href="/aviso-legal/" class="hover:text-white underline">Legal Notice</a>
+        <button type="button" onclick="window.fvOpenCookies && window.fvOpenCookies()" class="hover:text-white underline">Cookies</button>
         <span>Telegram: <a href="https://t.me/ImportarCocheBOE_bot" target="_blank" class="text-[#F59E0B] underline">@ImportarCocheBOE_bot</a></span>
       </div>
     </div>
