@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Widget Calculadora ITP e Hipoteca — FiscalVivienda</title>
+  <meta name="robots" content="noindex, follow" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>* { border-radius:0px !important; font-family:'Plus Jakarta Sans',sans-serif; }</style>
+</head>
+<body class="bg-white text-[#0B1220] p-4 border border-slate-300">
+  <div class="flex items-center justify-between border-b border-slate-200 pb-2.5 mb-3">
+    <div id="wBrand" class="font-extrabold text-xs uppercase tracking-wider text-[#0B1220]">FISCALVIVIENDA · ITP &amp; HIPOTECA 2026</div>
+    <span id="wRegTag" class="px-2 py-0.5 bg-amber-100 text-amber-900 text-[10px] font-bold">ITP 7%</span>
+  </div>
+  <div class="space-y-3 text-xs">
+    <div>
+      <div class="flex justify-between font-bold mb-1"><span id="lblPrice">Precio vivienda</span><span id="valPrice" class="text-[#C87D28] text-sm">320.000 €</span></div>
+      <input id="inPrice" type="range" min="60000" max="1500000" step="5000" value="320000" oninput="updW()" class="w-full accent-[#C87D28]" />
+    </div>
+    <div class="grid grid-cols-2 gap-2">
+      <div>
+        <label id="lblLtv" class="block text-[10px] uppercase text-slate-500 font-bold mb-0.5">Financiación</label>
+        <select id="inLtv" onchange="updW()" class="w-full p-2 bg-slate-100 border border-slate-300 font-bold text-xs">
+          <option value="0.80" selected>80% Residente</option>
+          <option value="0.70">70% No Residente</option>
+          <option value="0">0% Contado</option>
+        </select>
+      </div>
+      <div>
+        <label id="lblTin" class="block text-[10px] uppercase text-slate-500 font-bold mb-0.5">Interés (30 años)</label>
+        <input id="inTin" type="number" step="0.1" value="2.95" oninput="updW()" class="w-full p-2 bg-slate-100 border border-slate-300 font-bold text-xs" />
+      </div>
+    </div>
+    <div class="bg-[#0B1220] text-white p-3.5 grid grid-cols-2 gap-3">
+      <div><div id="lblCash" class="text-[10px] uppercase text-slate-400">Ahorro necesario</div><div id="outCash" class="text-lg font-extrabold text-amber-400">0 €</div></div>
+      <div><div id="lblMo" class="text-[10px] uppercase text-slate-400">Cuota mensual</div><div id="outMo" class="text-lg font-extrabold text-emerald-400">0 €/mes</div></div>
+    </div>
+    <a id="waLeadBtn" href="#" target="_blank" rel="noopener" style="display:none;" class="block w-full text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs uppercase py-2.5 px-3">
+      📲 Consultar esta vivienda por WhatsApp →
+    </a>
+    <div id="attrFoot" class="text-[10px] text-slate-500 flex justify-between pt-1">
+      <span>ITP + Notaría + Registro incluidos</span>
+      <a href="https://fiscalvivienda.com/" target="_blank" rel="noopener" class="underline font-bold text-[#0B1220]">FiscalVivienda.com ↗</a>
+    </div>
+  </div>
+  <script>
+    const qs = new URLSearchParams(window.location.search);
+    const ITP = parseFloat(qs.get('itp') || '7');
+    const REG = qs.get('reg') || 'España';
+    const LNG = qs.get('lang') || 'es';
+    const BRAND = qs.get('brand') || '';
+    const WA = (qs.get('wa') || '').replace(/[^0-9]/g, '');
+    const WL = qs.get('wl') === '1';
+
+    const L = {
+      es: ['Precio vivienda','Financiación','Interés (30a)','Ahorro propio (entrada+ITP)','Cuota hipoteca','📲 Consultar financiación / visita por WhatsApp →'],
+      ca: ['Preu habitatge','Finançament','Interès (30a)','Estalvi necessari','Quota mensual','📲 Consultar aquest immoble per WhatsApp →'],
+      en: ['Property Price','Mortgage LTV','Rate (30 yrs)','Cash Needed (Deposit+Tax)','Monthly Payment','📲 Enquire About This Property on WhatsApp →'],
+      de: ['Kaufpreis','Finanzierung','Zins (30 J.)','Eigenkapital inkl. Steuer','Monatsrate','📲 Objekt & Budget per WhatsApp anfragen →'],
+      ru: ['Цена объекта','Ипотека LTV','Ставка (30 лет)','Нужно своих средств','Платёж в месяц','📲 Запросить подбор в WhatsApp →']
+    }[LNG] || null;
+    if (L) {
+      document.getElementById('lblPrice').textContent = L[0];
+      document.getElementById('lblLtv').textContent = L[1];
+      document.getElementById('lblTin').textContent = L[2];
+      document.getElementById('lblCash').textContent = L[3];
+      document.getElementById('lblMo').textContent = L[4];
+      document.getElementById('waLeadBtn').textContent = L[5];
+    }
+    document.getElementById('wRegTag').textContent = REG + ' · ITP ' + ITP + '%';
+    if (BRAND) document.getElementById('wBrand').textContent = BRAND.toUpperCase();
+    if (WL) document.getElementById('attrFoot').style.display = 'none';
+
+    function fmt(n) { return Math.round(n).toLocaleString('es-ES') + ' €'; }
+    function updW() {
+      const p = parseInt(document.getElementById('inPrice').value, 10);
+      const ltv = parseFloat(document.getElementById('inLtv').value);
+      const tin = Math.max(0.1, parseFloat(document.getElementById('inTin').value || '2.95')) / 100 / 12;
+      document.getElementById('valPrice').textContent = fmt(p);
+      const taxes = p * (ITP / 100) + 2150;
+      const loan = p * ltv;
+      const cash = (p - loan) + taxes;
+      const mo = loan > 0 ? (loan * tin) / (1 - Math.pow(1 + tin, -360)) : 0;
+      document.getElementById('outCash').textContent = fmt(cash);
+      document.getElementById('outMo').textContent = Math.round(mo).toLocaleString('es-ES') + ' €/m';
+      if (WA) {
+        const btn = document.getElementById('waLeadBtn');
+        btn.style.display = 'block';
+        const msg = `Hola ${BRAND || ''}, he calculado presupuesto de ${fmt(p)} en ${REG} (ahorro disponible ~${fmt(cash)}, cuota ~${Math.round(mo)} €/mes).`;
+        btn.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+      }
+    }
+    updW();
+  </script>
+</body>
+</html>
