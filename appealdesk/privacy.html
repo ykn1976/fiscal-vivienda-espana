@@ -61,5 +61,106 @@
       </div>
     </div>
   </footer>
+
+  <div id="fvWaitlistModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+    <div class="bg-white text-[#0B1220] max-w-md w-full p-6 sm:p-7 border-2 border-[#0B1220] shadow-2xl space-y-4">
+      <div class="flex justify-between items-start gap-3">
+        <div>
+          <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#C87D28]">EARLY ACCESS · WAITLIST</div>
+          <h3 class="font-serif text-2xl font-bold mt-0.5">Get notified when licenses open</h3>
+        </div>
+        <button type="button" onclick="window.fvCloseWaitlist()" class="text-xs font-bold uppercase px-2 py-1 border border-slate-300 hover:bg-slate-100">Close</button>
+      </div>
+      <div id="fvWaitlistPlanBadge" class="p-2.5 bg-[#F4F1EA] border-l-4 border-[#C87D28] text-xs font-bold"></div>
+      <p class="text-xs text-slate-600 leading-relaxed">Paid self-serve licenses are currently in pre-release waitlist mode. Enter your email below to reserve priority access:</p>
+      <form onsubmit="return window.fvSubmitWaitlist(event)" class="space-y-3">
+        <input id="fvWaitlistEmail" type="email" required placeholder="you@example.com" class="w-full p-3 bg-[#F4F1EA] border border-slate-300 text-xs font-semibold" />
+        <button type="submit" class="w-full bg-[#0B1220] hover:bg-[#C87D28] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">Join Priority Waitlist →</button>
+      </form>
+      <div id="fvWaitlistConfirm" class="hidden p-3 bg-emerald-50 border border-emerald-300 text-emerald-900 text-xs leading-relaxed">✅ Request prepared in your mail client to contacto@fiscalvivienda.com (or email us directly mentioning this plan).</div>
+    </div>
+  </div>
+  <script>
+    (function() {
+      const FV_CFG = {"sandbox_token": "", "live_token": "", "contact": "contacto@fiscalvivienda.com", "skus": {"casa_calendario_49": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "casa_calendario_alquiler_89": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "widget_agencias_29": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "appeal_desk_diy_39": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "appeal_desk_pro_99": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}}};
+      let activeSku = '';
+      let activeLabel = '';
+      let paddleLoaded = false;
+
+      function ensurePaddle(env, token, cb) {
+        if (window.Paddle && paddleLoaded) { cb(); return; }
+        const s = document.createElement('script');
+        s.src = 'https://cdn.paddle.com/paddle/v2/paddle.js';
+        s.onload = function() {
+          if (env === 'sandbox') window.Paddle.Environment.set('sandbox');
+          window.Paddle.Initialize({ token: token });
+          paddleLoaded = true;
+          cb();
+        };
+        document.head.appendChild(s);
+      }
+
+      window.fvOpenSku = function(sku, label) {
+        activeSku = sku;
+        activeLabel = label;
+        const item = (FV_CFG.skus && FV_CFG.skus[sku]) || {};
+        const params = new URLSearchParams(window.location.search);
+        const isSandbox = params.get('paddle_sandbox') === '1';
+
+        try {
+          const u = new URL(window.location.href);
+          u.searchParams.set('intent_sku', sku);
+          window.history.replaceState(null, '', u.pathname + u.search);
+        } catch(e) {}
+
+        if (isSandbox) {
+          if (FV_CFG.sandbox_token && item.sandbox_price_id) {
+            ensurePaddle('sandbox', FV_CFG.sandbox_token, function() {
+              window.Paddle.Checkout.open({ items: [{ priceId: item.sandbox_price_id, quantity: 1 }] });
+            });
+            return;
+          }
+          if (item.sandbox_url) { window.location.href = item.sandbox_url; return; }
+        }
+
+        if (FV_CFG.live_token && item.live_price_id) {
+          ensurePaddle('live', FV_CFG.live_token, function() {
+            window.Paddle.Checkout.open({ items: [{ priceId: item.live_price_id, quantity: 1 }] });
+          });
+          return;
+        }
+        if (item.live_url) { window.location.href = item.live_url; return; }
+
+        document.getElementById('fvWaitlistPlanBadge').textContent = label;
+        document.getElementById('fvWaitlistConfirm').classList.add('hidden');
+        const m = document.getElementById('fvWaitlistModal');
+        m.classList.remove('hidden');
+        m.classList.add('flex');
+        setTimeout(function() { document.getElementById('fvWaitlistEmail').focus(); }, 50);
+      };
+
+      window.fvCloseWaitlist = function() {
+        const m = document.getElementById('fvWaitlistModal');
+        m.classList.add('hidden');
+        m.classList.remove('flex');
+      };
+
+      window.fvSubmitWaitlist = function(ev) {
+        ev.preventDefault();
+        const email = document.getElementById('fvWaitlistEmail').value.trim();
+        if (!email) return false;
+        try {
+          const u = new URL(window.location.href);
+          u.searchParams.set('waitlist_submitted', activeSku);
+          window.history.replaceState(null, '', u.pathname + u.search);
+        } catch(e) {}
+        document.getElementById('fvWaitlistConfirm').classList.remove('hidden');
+        const subj = encodeURIComponent('Waitlist Early Access: ' + activeLabel + ' [' + activeSku + ']');
+        const body = encodeURIComponent('Please notify me when this license opens.\n\nPlan: ' + activeLabel + '\nEmail: ' + email + '\nPage: ' + window.location.origin + window.location.pathname);
+        window.location.href = 'mailto:' + FV_CFG.contact + '?subject=' + subj + '&body=' + body;
+        return false;
+      };
+    })();
+  </script>
 </body>
 </html>
