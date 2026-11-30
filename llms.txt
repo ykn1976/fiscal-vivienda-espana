@@ -4,6 +4,6 @@
 
 - Portal principal: https://fiscalvivienda.com/
 - Calculadora VUT 2026: https://fiscalvivienda.com/licencia-turistica-vut-espana.html
-- Sitemap completo (723 URLs): https://fiscalvivienda.com/sitemap.xml
+- Sitemap completo (813 URLs): https://fiscalvivienda.com/sitemap.xml
 - Normativa base: RD Legislativo 1/1993 (BOE-A-1993-25359), Ley 11/2021 Valor de Referencia, RD-ley 26/2021 y Ley Orgánica 1/2025 (LPH VUT 3/5).
 - Herramienta complementaria importación vehículos BOE: https://ykn1976.github.io/importar-coche-espana/ (@ImportarCocheBOE_bot)
