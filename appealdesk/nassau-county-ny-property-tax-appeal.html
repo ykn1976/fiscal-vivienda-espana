@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nassau County, NY Property Tax Protest Calculator 2026 (ARC Application for Correction of Assessment)</title>
+  <meta name="description" content="Over-assessed by Nassau County Department of Assessment? Calculate 2026 Nassau County (Hempstead, Oyster Bay, North Hempstead, Garden City, Great Neck, Levittown, Massapequa, Syosset) protest savings, Nassau County AROW (Assessment Review On Web — $0 Free Homeowner Filing) deadlines, and download your comps worksheet." />
+  <link rel="canonical" href="https://fiscalvivienda.com/appealdesk/nassau-county-ny-property-tax-appeal.html" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    * { border-radius: 0px !important; }
+    body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; background: #F7F5F0; color: #0B192C; }
+    .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .line-box { border: 1px solid #CBD5E1; }
+    .line-b { border-bottom: 1px solid #CBD5E1; }
+    .line-t { border-top: 1px solid #CBD5E1; }
+    input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 3px; background: #0B192C; }
+    input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; background: #B45309; border: 2px solid #0B192C; cursor: ew-resize; }
+    .print-only { display: none; }
+    @media print {
+      @page { size: letter portrait; margin: 0.4in 0.45in; }
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      .no-print { display: none !important; }
+      .print-only { display: block !important; }
+      body { background: #FFFFFF !important; color: #0B192C !important; }
+    }
+  </style>
+
+</head>
+<body class="antialiased">
+  <header class="no-print bg-[#0B192C] text-white border-b border-white/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <a href="https://fiscalvivienda.com/appealdesk/" class="flex items-center gap-2.5">
+        <span class="px-2 py-0.5 bg-[#B45309] text-white text-[11px] font-extrabold tracking-widest">APPEAL·DESK</span>
+        <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight">AppealDesk<span class="text-amber-400">.US</span></span>
+      </a>
+      <nav class="flex flex-wrap items-center gap-4 text-xs uppercase tracking-wider font-semibold text-slate-300">
+        <a href="https://fiscalvivienda.com/appealdesk/" class="hover:text-amber-400">15 Priority Counties</a>
+        <a href="https://fiscalvivienda.com/appealdesk/harris-county-tx-property-tax-appeal.html" class="hover:text-amber-400">Harris TX</a>
+        <a href="https://fiscalvivienda.com/appealdesk/cook-county-il-property-tax-appeal.html" class="hover:text-amber-400">Cook IL</a>
+        <a href="https://fiscalvivienda.com/appealdesk/pricing.html" class="text-amber-400 font-bold hover:underline">Software Pricing</a>
+        <a href="https://fiscalvivienda.com/appealdesk/methodology.html" class="text-emerald-300 hover:underline">Methodology</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="no-print max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+    <div class="pb-5 line-b mb-7 flex flex-wrap items-end justify-between gap-4">
+      <div class="max-w-3xl">
+        <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#B45309]">
+          NASSAU COUNTY DEPARTMENT OF ASSESSMENT · ARC Application for Correction of Assessment ($0 Fee) · UPDATED 2026-11-30
+        </div>
+        <h1 class="font-serif text-3xl sm:text-5xl font-bold mt-1.5 leading-tight">Nassau County, New York Property Tax Appeal Desk (2026)</h1>
+        <p class="text-sm text-slate-600 mt-2">Over-assessed by Nassau County Department of Assessment? Calculate 2026 Nassau County (Hempstead, Oyster Bay, North Hempstead, Garden City, Great Neck, Levittown, Massapequa, Syosset) protest savings, Nassau County AROW (Assessment Review On Web — $0 Free Homeowner Filing) deadlines, and download your comps worksheet.</p>
+      </div>
+      <button type="button" onclick="window.print()" class="px-4 py-3 bg-[#0B192C] hover:bg-[#B45309] text-white text-xs font-extrabold uppercase tracking-wider transition">
+        ⎙ Print Free 1-Page Worksheet
+      </button>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-6 bg-white line-box p-6 sm:p-7 space-y-6">
+        <div>
+          <div class="flex justify-between items-baseline mb-1.5">
+            <label for="assIn" class="text-xs font-bold uppercase tracking-wider text-slate-600">1. Notice Appraised / Market Value ($)</label>
+            <span id="assDisp" class="font-serif text-3xl font-bold text-red-700">$825,000</span>
+          </div>
+          <input id="assIn" type="range" min="100000" max="2500000" step="5000" value="825000" oninput="recalcAD()" />
+        </div>
+
+        <div class="pt-4 line-t">
+          <div class="flex justify-between items-baseline mb-1.5">
+            <label for="compIn" class="text-xs font-bold uppercase tracking-wider text-slate-600">2. Fair Value Supported by 3–5 Comps ($)</label>
+            <span id="compDisp" class="font-serif text-3xl font-bold text-emerald-700">$725,000</span>
+          </div>
+          <input id="compIn" type="range" min="90000" max="2500000" step="5000" value="725000" oninput="recalcAD()" />
+        </div>
+
+        <div class="pt-4 line-t grid sm:grid-cols-2 gap-4">
+          <div>
+            <label for="rateIn" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">3. Effective Tax Rate (%)</label>
+            <input id="rateIn" type="number" step="0.01" value="2.18" oninput="recalcAD()" class="w-full p-2.5 bg-[#F7F5F0] line-box font-bold text-sm" />
+          </div>
+          <div>
+            <label for="hsIn" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">4. Homestead Exemption ($)</label>
+            <input id="hsIn" type="number" step="1000" value="30000" oninput="recalcAD()" class="w-full p-2.5 bg-[#F7F5F0] line-box font-bold text-sm" />
+          </div>
+        </div>
+
+        <!-- Deep County Filing Rules Card -->
+        <div class="p-4 bg-[#F7F5F0] line-box text-xs text-slate-800 space-y-2 leading-relaxed">
+          <div><strong>📍 Cities Covered:</strong> Hempstead, Oyster Bay, North Hempstead, Garden City, Great Neck, Levittown, Massapequa, Syosset</div>
+          <div><strong>📄 Official Protest Form:</strong> ARC Application for Correction of Assessment ($0 Fee)</div>
+          <div><strong>💻 Online Filing System:</strong> Nassau County AROW (Assessment Review On Web — $0 Free Homeowner Filing)</div>
+          <div><strong>⏰ Statutory Deadline:</strong> <span class="text-red-800 font-bold">January 2 – March 1 (often extended to mid-March; verify annual ARC notice)</span></div>
+          <div><strong>⚖️ Valuation Standard:</strong> Class 1 fractional Level of Assessment (LOA ~0.10%); zero downside risk — ARC cannot raise your assessment for grieving!</div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 space-y-5">
+        <div class="bg-[#0B192C] text-white p-6 sm:p-8 line-box shadow-xl">
+          <div class="flex justify-between items-center">
+            <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-amber-400">ESTIMATED PROTEST SAVINGS</span>
+            <span id="escrowTag" class="px-2.5 py-0.5 bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-[11px] font-bold">-$0/mo</span>
+          </div>
+          <div class="font-serif text-5xl sm:text-6xl font-bold text-emerald-400 mt-2" id="saveYrOut">$0 / yr</div>
+          <div class="text-xs text-slate-300 mt-1">5-Year Cumulative Tax Shield: <strong class="text-white" id="save5Out">$0</strong></div>
+
+          <div class="mt-5 pt-4 border-t border-white/15 space-y-2 text-xs">
+            <div class="flex justify-between"><span class="text-slate-400">Current Billed Property Tax:</span><span class="font-bold text-red-300" id="curTaxOut">$0</span></div>
+            <div class="flex justify-between"><span class="text-slate-400">Post-Appeal Target Tax:</span><span class="font-bold text-white" id="fairTaxOut">$0</span></div>
+          </div>
+
+          <!-- Pure Self-Serve Software Monetization (Contingency CPA hidden during MoR review) -->
+          <div class="mt-6 pt-5 border-t border-white/15 space-y-2.5">
+            <a href="https://fiscalvivienda.com/appealdesk/pricing.html" class="block w-full text-center bg-emerald-500 hover:bg-emerald-400 text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider py-4 px-5 transition">
+              📁 AppealDesk DIY Software Kit ($39) →
+            </a>
+            <a href="https://fiscalvivienda.com/appealdesk/pricing.html" class="block w-full text-center bg-white/10 hover:bg-white/20 border border-white/25 text-amber-300 font-bold text-xs uppercase py-3.5 px-4 transition">
+              💻 AppealDesk Pro Multi-Parcel License ($99/yr) →
+            </a>
+            <button type="button" onclick="window.print()" class="block w-full text-center text-[11px] text-slate-300 underline pt-1">
+              Or print free 1-page preview worksheet →
+            </button>
+          </div>
+        </div>
+
+        <!-- County-Specific Insider Hearing Playbook -->
+        <div class="bg-white line-box p-6 border-l-4 border-l-[#B45309]">
+          <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#B45309] mb-1">Local Insider Strategy · Nassau County</div>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">Nassau County&#x27;s AROW online tool lets any homeowner grieve in 10 minutes for $0 without paying a firm 50% of savings, and by law ARC cannot increase your taxes for filing. If ARC denies full relief, file a $30 SCAR petition within 30 days of final roll publication.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-12 pt-8 line-t">
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold mb-2">15 High-Priority US Property Tax Appeal Desks (2026)</h2>
+      <p class="text-xs text-slate-600 mb-4">We focus exclusively on the 15 US counties with the highest residential over-assessment volume and structured online settlement portals:</p>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-3"><a href="https://fiscalvivienda.com/appealdesk/harris-county-tx-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Harris County, TX</span><span class="text-[11px] font-bold text-[#B45309]">1.81% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Houston, Katy, Cypress, Humble, Spring, Pasadena</div></a><a href="https://fiscalvivienda.com/appealdesk/dallas-county-tx-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Dallas County, TX</span><span class="text-[11px] font-bold text-[#B45309]">1.79% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Dallas, Irving, Garland, Richardson, Mesquite, Grand Prairie, Carrollton</div></a><a href="https://fiscalvivienda.com/appealdesk/tarrant-county-tx-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Tarrant County, TX</span><span class="text-[11px] font-bold text-[#B45309]">1.82% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Fort Worth, Arlington, Mansfield, Keller, Southlake, Grapevine, Euless</div></a><a href="https://fiscalvivienda.com/appealdesk/travis-county-tx-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Travis County, TX</span><span class="text-[11px] font-bold text-[#B45309]">1.64% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Austin, Pflugerville, Lakeway, Bee Cave, Manor, Rollingwood</div></a><a href="https://fiscalvivienda.com/appealdesk/collin-county-tx-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Collin County, TX</span><span class="text-[11px] font-bold text-[#B45309]">1.69% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Plano, Frisco, McKinney, Allen, Wylie, Prosper, Celina</div></a><a href="https://fiscalvivienda.com/appealdesk/bexar-county-tx-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Bexar County, TX</span><span class="text-[11px] font-bold text-[#B45309]">1.84% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">San Antonio, New Braunfels (part), Converse, Schertz, Alamo Heights, Helotes</div></a><a href="https://fiscalvivienda.com/appealdesk/miami-dade-county-fl-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Miami-Dade County, FL</span><span class="text-[11px] font-bold text-[#B45309]">0.92% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Miami, Miami Beach, Coral Gables, Hialeah, Doral, Kendall, Aventura, Homestead</div></a><a href="https://fiscalvivienda.com/appealdesk/broward-county-fl-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Broward County, FL</span><span class="text-[11px] font-bold text-[#B45309]">1.01% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Fort Lauderdale, Hollywood, Pembroke Pines, Miramar, Coral Springs, Pompano Beach, Weston</div></a><a href="https://fiscalvivienda.com/appealdesk/palm-beach-county-fl-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Palm Beach County, FL</span><span class="text-[11px] font-bold text-[#B45309]">0.96% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">West Palm Beach, Boca Raton, Boynton Beach, Delray Beach, Jupiter, Wellington, Palm Beach Gardens</div></a><a href="https://fiscalvivienda.com/appealdesk/cook-county-il-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Cook County, IL</span><span class="text-[11px] font-bold text-[#B45309]">2.02% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Chicago, Evanston, Oak Park, Schaumburg, Orland Park, Arlington Heights, Skokie, Des Plaines</div></a><a href="https://fiscalvivienda.com/appealdesk/dupage-county-il-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">DuPage County, IL</span><span class="text-[11px] font-bold text-[#B45309]">2.14% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Naperville, Wheaton, Downers Grove, Elmhurst, Lombard, Glen Ellyn, Hinsdale, Oak Brook</div></a><a href="https://fiscalvivienda.com/appealdesk/bergen-county-nj-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Bergen County, NJ</span><span class="text-[11px] font-bold text-[#B45309]">2.12% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Hackensack, Paramus, Fort Lee, Ridgewood, Teaneck, Englewood, Fair Lawn, Mahwah, Wyckoff</div></a><a href="https://fiscalvivienda.com/appealdesk/nassau-county-ny-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Nassau County, NY</span><span class="text-[11px] font-bold text-[#B45309]">2.18% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Hempstead, Oyster Bay, North Hempstead, Garden City, Great Neck, Levittown, Massapequa, Syosset</div></a><a href="https://fiscalvivienda.com/appealdesk/fulton-county-ga-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Fulton County, GA</span><span class="text-[11px] font-bold text-[#B45309]">1.04% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Atlanta, Sandy Springs, Roswell, Johns Creek, Alpharetta, Milton, East Point</div></a><a href="https://fiscalvivienda.com/appealdesk/franklin-county-oh-property-tax-appeal.html" class="p-3.5 bg-white line-box hover:bg-[#0B192C] hover:text-white transition block"><div class="flex justify-between items-baseline"><span class="font-bold text-xs uppercase tracking-wider">Franklin County, OH</span><span class="text-[11px] font-bold text-[#B45309]">1.64% avg</span></div><div class="text-[11px] opacity-75 mt-1 truncate">Columbus, Dublin, Westerville, Upper Arlington, Hilliard, Grove City, Gahanna, Worthington</div></a></div>
+    </section>
+  </main>
+
+  <section id="printProtestPacket" class="print-only">
+    <div style="border:1.5px solid #0B192C; padding:4px;">
+      <div style="border:1px solid #B8A47E; padding:16px 20px; font-family:'Plus Jakarta Sans',sans-serif; color:#0B192C;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; border-bottom:3px double #B8A47E; padding-bottom:9px; margin-bottom:12px;">
+          <div>
+            <div style="font-size:8.5px; letter-spacing:0.16em; text-transform:uppercase; color:#B45309; font-weight:800;">APPEAL DESK PROTEST WORKSHEET · ARC APPLICATION FOR CORRECTION OF ASSESSMENT ($0 FEE)</div>
+            <div style="font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:700; margin-top:2px;">Nassau County, New York — Valuation &amp; Equity Evidence Brief</div>
+            <div style="font-size:9px; color:#475569; margin-top:2px;">Authority: <strong>Assessment Review Commission (ARC) &amp; Small Claims Assessment Review (SCAR)</strong> · Portal: Nassau County AROW (Assessment Review On Web — $0 Free Homeowner Filing)</div>
+          </div>
+          <div style="text-align:right; font-size:8.8px; color:#475569;">
+            <div><strong>PREPARED:</strong> 2026-11-30</div>
+            <div><strong>DEADLINE:</strong> January 2 – March 1 (often extende</div>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin-bottom:12px;">
+          <div style="background:#F7F5F0; border-left:3.5px solid #B91C1C; padding:8px 11px;"><div style="font-size:8px; text-transform:uppercase; color:#64748B; font-weight:700;">Current Notice Tax</div><div id="pCurTax" style="font-size:18px; font-weight:800; color:#B91C1C;">$0</div></div>
+          <div style="background:#F7F5F0; border-left:3.5px solid #0B192C; padding:8px 11px;"><div style="font-size:8px; text-transform:uppercase; color:#64748B; font-weight:700;">Target Fair Tax</div><div id="pFairTax" style="font-size:18px; font-weight:800; color:#0B192C;">$0</div></div>
+          <div style="background:#ECFDF5; border-left:3.5px solid #15803D; padding:8px 11px;"><div style="font-size:8px; text-transform:uppercase; color:#166534; font-weight:700;">Annual / 5-Yr Savings</div><div id="pSaveSummary" style="font-size:16px; font-weight:800; color:#15803D;">$0 / $0</div></div>
+        </div>
+        <div style="background:#F7F5F0; border:1px solid #CBD5E1; border-left:4px solid #B45309; padding:9px 12px; font-size:8.7px; line-height:1.45; margin-bottom:12px;">
+          <strong>Nassau County Hearing Playbook:</strong> Nassau County&#x27;s AROW online tool lets any homeowner grieve in 10 minutes for $0 without paying a firm 50% of savings, and by law ARC cannot increase your taxes for filing. If ARC denies full relief, file a $30 SCAR petition within 30 days of final roll publication.
+        </div>
+        <table style="width:100%; border-collapse:collapse; font-size:9px; margin-bottom:12px; border:1px solid #CBD5E1;">
+          <thead><tr style="background:#F1F5F9; text-transform:uppercase; font-size:8px;"><th style="padding:5px 7px; text-align:left; border-bottom:1px solid #CBD5E1;">Comparable Parcel / Address</th><th style="padding:5px 7px; text-align:left; border-bottom:1px solid #CBD5E1;">Sq.Ft.</th><th style="padding:5px 7px; text-align:left; border-bottom:1px solid #CBD5E1;">Sale / Equity Value</th><th style="padding:5px 7px; text-align:left; border-bottom:1px solid #CBD5E1;">$/Sq.Ft. &amp; Notes</th></tr></thead>
+          <tbody>
+            <tr><td style="padding:9px 7px; border-bottom:1px solid #E2E8F0;">1. ___________________________________</td><td style="border-bottom:1px solid #E2E8F0;">_______</td><td style="border-bottom:1px solid #E2E8F0;">$_____________</td><td style="border-bottom:1px solid #E2E8F0;">____________________</td></tr>
+            <tr><td style="padding:9px 7px; border-bottom:1px solid #E2E8F0;">2. ___________________________________</td><td style="border-bottom:1px solid #E2E8F0;">_______</td><td style="border-bottom:1px solid #E2E8F0;">$_____________</td><td style="border-bottom:1px solid #E2E8F0;">____________________</td></tr>
+            <tr><td style="padding:9px 7px;">3. ___________________________________</td><td>_______</td><td>$_____________</td><td>____________________</td></tr>
+          </tbody>
+        </table>
+        <div style="display:flex; justify-content:space-between; align-items:center; border-top:2px double #B8A47E; padding-top:7px; font-size:8px; color:#64748B;">
+          <div><strong>APPEALDESK.US</strong> · https://fiscalvivienda.com/appealdesk/nassau-county-ny-property-tax-appeal.html<br/>Informational homeowner preparation brief (not an official government form).</div>
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&color=0B192C&bgcolor=FFFFFF&data=https%3A//ykn1976.github.io/us-property-tax-appeal/nassau-county-ny-property-tax-appeal.html" alt="QR" style="width:48px; height:48px; border:1px solid #CBD5E1; padding:2px;" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="no-print bg-[#0B192C] text-slate-400 text-xs py-10 px-4 sm:px-6 mt-14 border-t border-white/10">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-6 items-start">
+      <div class="md:col-span-7 space-y-2 leading-relaxed">
+        <div class="text-white font-bold uppercase tracking-wider text-[11px]">AppealDesk — Automated Self-Serve Property Tax Worksheet Software</div>
+        <p>Operated under the independent software brand <strong>AppealDesk</strong> (support: contacto@fiscalvivienda.com). 100% automated self-serve software and digital spreadsheet/PDF templates. Not affiliated with any county appraisal district or tax board, and provides zero human consulting, zero legal representation, and zero certified appraisal services.</p>
+      </div>
+      <div class="md:col-span-5 flex flex-wrap md:justify-end gap-4 text-slate-200 font-semibold">
+        <a href="https://fiscalvivienda.com/appealdesk/pricing.html" class="underline">Pricing</a>
+        <a href="https://fiscalvivienda.com/appealdesk/refund-policy.html" class="underline">14-Day Refund Policy</a>
+        <a href="https://fiscalvivienda.com/appealdesk/methodology.html" class="underline">Methodology</a>
+        <a href="https://fiscalvivienda.com/appealdesk/terms.html" class="underline">Terms</a>
+        <a href="https://fiscalvivienda.com/appealdesk/privacy.html" class="underline">Privacy</a>
+        <a href="mailto:contacto@fiscalvivienda.com" class="underline">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function fmtU(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+    function recalcAD() {
+      const ass = parseInt(document.getElementById('assIn').value, 10);
+      const comp = Math.min(ass, parseInt(document.getElementById('compIn').value, 10));
+      const rate = Math.max(0.1, parseFloat(document.getElementById('rateIn').value || '1.5'));
+      const hs = Math.max(0, parseInt(document.getElementById('hsIn').value || '0', 10));
+
+      document.getElementById('assDisp').textContent = fmtU(ass);
+      document.getElementById('compDisp').textContent = fmtU(comp);
+
+      const curTax = Math.max(0, ass - hs) * (rate / 100);
+      const fairTax = Math.max(0, comp - hs) * (rate / 100);
+      const saveYr = Math.max(0, curTax - fairTax);
+
+      document.getElementById('saveYrOut').textContent = fmtU(saveYr) + ' / yr';
+      document.getElementById('save5Out').textContent = fmtU(saveYr * 5);
+      document.getElementById('escrowTag').textContent = '-' + fmtU(saveYr / 12) + '/mo Escrow';
+      document.getElementById('curTaxOut').textContent = fmtU(curTax);
+      document.getElementById('fairTaxOut').textContent = fmtU(fairTax);
+
+      document.getElementById('pCurTax').textContent = fmtU(curTax);
+      document.getElementById('pFairTax').textContent = fmtU(fairTax);
+      document.getElementById('pSaveSummary').textContent = fmtU(saveYr) + ' / ' + fmtU(saveYr * 5);
+    }
+    recalcAD();
+  </script>
+</body>
+</html>
