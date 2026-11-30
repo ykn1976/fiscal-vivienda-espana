@@ -61,6 +61,7 @@
           <a href="#calculadora" class="hover:text-[#F59E0B] transition">ITP / Compra</a>
           <a href="calculadora-plusvalia-irpf-venta.html" class="text-[#F59E0B] hover:underline">Plusvalía / Venta</a>
           <a href="licencia-turistica-vut-espana.html" class="text-slate-200 hover:text-[#F59E0B] transition">Licencias VUT</a>
+          <a href="calculadora-rentabilidad-alquiler-espana.html" class="text-slate-200 hover:text-[#F59E0B] transition">Alquiler / ROE</a>
           <a href="#comunidades" class="hover:text-[#F59E0B] transition">17 CC.AA.</a>
           <a href="https://ykn1976.github.io/importar-coche-espana/" target="_blank" class="hover:text-[#F59E0B]">BOE Auto ↗</a>
         </nav>
@@ -228,6 +229,14 @@
               <div class="text-[11px] text-slate-500 mt-0.5">Termini estàndard 30 anys</div>
             </div>
           </div>
+
+          <!-- HelpMyCash 30%-Savings Alert + 1-Click WhatsApp Share (UX Conversion Lifehack!) -->
+          <div class="mt-4 p-3.5 bg-amber-50 border-l-4 border-[#C87D28] text-xs text-slate-700 leading-relaxed no-print">
+            <strong>📌 Regla del ~30% de ahorro propio:</strong> Los bancos financian por defecto el 80%, exigiendo aportar de su bolsillo <strong id="alertCashPct" class="text-[#0B1220]">0 €</strong>. ¿Dispone de menos ahorro? Compare abajo hipotecas al <strong>90%–95%</strong>.
+          </div>
+          <a id="waShareMain" href="#" target="_blank" rel="noopener" class="mt-3 block w-full text-center bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs uppercase tracking-[0.1em] py-3 px-4 transition no-print">
+            📲 Enviar este cálculo exacto por WhatsApp
+          </a>
         </div>
 
         <div class="hero-grid-bg text-white p-6 line-box shadow-lg">
@@ -548,10 +557,16 @@
         document.getElementById('monthlyPaymentVal').textContent = Math.round(monthly).toLocaleString('es-ES') + ' €/mes';
         document.getElementById('pCashNeeded').textContent = fmt(downPayment);
         document.getElementById('pMonthly').textContent = Math.round(monthly).toLocaleString('es-ES') + ' €/mes';
+        document.getElementById('alertCashPct').textContent = fmt(downPayment) + ' (' + ((downPayment / currentPrice) * 100).toFixed(1) + '%)';
+        document.getElementById('stickyMainCash').textContent = fmt(downPayment) + ' entrada+gastos';
       } else {
         document.getElementById('pCashNeeded').textContent = fmt(grandTotal);
         document.getElementById('pMonthly').textContent = '100% Cash';
+        document.getElementById('alertCashPct').textContent = fmt(grandTotal);
+        document.getElementById('stickyMainCash').textContent = fmt(totalExpenses) + ' impuestos';
       }
+      const waMainTxt = `Cálculo compra vivienda en Benidorm (${fmt(currentPrice)}): ${taxLabel} = ${fmt(tax)} | Total llave en mano = ${fmt(grandTotal)} -> https://fiscalvivienda.com/ca/gastos-compra-benidorm.html`;
+      document.getElementById('waShareMain').href = 'https://wa.me/?text=' + encodeURIComponent(waMainTxt);
 
       document.getElementById('benchPriceLabel').textContent = fmt(currentPrice);
       const maxTax = currentPrice * 0.115;
@@ -564,5 +579,16 @@
     }
     syncPrice(290000);
   </script>
+
+  <!-- Sticky Mobile Bottom Action Bar (IberianTax / NeedCarHelp UX Lifehack!) -->
+  <div class="fixed bottom-0 inset-x-0 z-50 sm:hidden no-print bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
+    <div>
+      <div class="text-[10px] uppercase text-slate-400">Ahorro requerido</div>
+      <div id="stickyMainCash" class="font-bold text-xs text-[#F59E0B]">0 €</div>
+    </div>
+    <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="bg-[#C87D28] text-white font-bold text-[11px] uppercase tracking-wider px-3.5 py-2.5">
+      Simular Mejores Hipotecas Gratis →
+    </a>
+  </div>
 </body>
 </html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Rentabilidad de Alquiler e IRPF en Andalucía (2026)</title>
+  <meta name="description" content="Calcula la rentabilidad bruta, neta tras gastos e IRPF (reducciones Ley de Vivienda 50%, 60%, 70% y 90%) y el retorno sobre capital propio (ROE con hipoteca) en Andalucía." />
+  <link rel="canonical" href="https://fiscalvivienda.com/rentabilidad-alquiler-andalucia.html" />
+  <link rel="alternate" hreflang="es" href="https://fiscalvivienda.com/rentabilidad-alquiler-andalucia.html" /> <link rel="alternate" hreflang="ca" href="https://fiscalvivienda.com/ca/rentabilidad-alquiler-andalucia.html" /> <link rel="alternate" hreflang="en" href="https://fiscalvivienda.com/en/rentabilidad-alquiler-andalucia.html" /> <link rel="alternate" hreflang="de" href="https://fiscalvivienda.com/de/rentabilidad-alquiler-andalucia.html" /> <link rel="alternate" hreflang="ru" href="https://fiscalvivienda.com/ru/rentabilidad-alquiler-andalucia.html" /> <link rel="alternate" hreflang="x-default" href="https://fiscalvivienda.com/rentabilidad-alquiler-andalucia.html" />
+  <meta name="google-adsense-account" content="ca-pub-7537646897013970" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7537646897013970" crossorigin="anonymous"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calcula la rentabilidad neta de un piso en alquiler en Andalucía en 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Se divide el beneficio neto anual (rentas cobradas menos IBI, comunidad, seguro, amortización e IRPF tras aplicar la reducción del 50% al 90% de la Ley de Vivienda) entre la inversión total desembolsada (precio de compra más ITP del 7% en Andalucía, notaría y registro)."}}]}</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>* { border-radius: 0px !important; } body { font-family: 'Plus Jakarta Sans', sans-serif; background: #F4F1EA; color: #0B1220; padding-bottom: 72px; } .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }</style>
+</head>
+<body>
+  <header class="bg-[#0B1220] text-white py-5 px-6 border-b border-white/15">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <a href="https://fiscalvivienda.com/" class="flex items-center gap-3">
+        <span class="px-2 py-0.5 bg-[#C87D28] text-[#0B1220] text-[11px] font-extrabold tracking-widest">ES·26</span>
+        <span class="font-serif text-2xl font-bold">FiscalVivienda España</span>
+      </a>
+      <nav class="flex flex-wrap items-center gap-4 text-xs font-semibold uppercase tracking-wider text-slate-300">
+        <a href="https://fiscalvivienda.com/" class="hover:text-[#F59E0B]">ITP / Compra</a>
+        <a href="https://fiscalvivienda.com/calculadora-plusvalia-irpf-venta.html" class="hover:text-[#F59E0B]">Plusvalía / Venta</a>
+        <a href="https://fiscalvivienda.com/licencia-turistica-vut-espana.html" class="hover:text-[#F59E0B]">Licencias VUT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-10">
+    <section class="bg-white border border-slate-300 p-7 mb-8">
+      <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-[#C87D28]">SIMULADOR INVERSIÓN INMOBILIARIA · LEY DE VIVIENDA 2026</span>
+      <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Calculadora de Rentabilidad de Alquiler e IRPF en Andalucía (2026)</h1>
+      <p class="text-sm text-slate-600 mt-2 leading-relaxed">Calcula la rentabilidad bruta, neta tras gastos e IRPF (reducciones Ley de Vivienda 50%, 60%, 70% y 90%) y el retorno sobre capital propio (ROE con hipoteca) en Andalucía.</p>
+    </section>
+
+    <div class="grid lg:grid-cols-12 gap-8">
+      <!-- Left Inputs -->
+      <div class="lg:col-span-6 bg-white border border-slate-300 p-6 space-y-5">
+        <div>
+          <div class="flex justify-between text-xs font-bold uppercase mb-1.5">
+            <span>Precio de Compra de la Vivienda (+ ITP 7%)</span>
+            <span id="pVal" class="text-[#C87D28] text-sm"></span>
+          </div>
+          <input id="pIn" type="range" min="70000" max="1200000" step="5000" value="260000" oninput="calcYield()" class="w-full accent-[#0B1220]" />
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs font-bold uppercase mb-1.5">
+            <span>Renta Mensual de Alquiler Estimada</span>
+            <span id="rVal" class="text-[#C87D28] text-sm"></span>
+          </div>
+          <input id="rIn" type="range" min="400" max="5000" step="25" value="1200" oninput="calcYield()" class="w-full accent-[#0B1220]" />
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs font-bold uppercase mb-1.5">
+            <span>Gastos Anuales Propietario (IBI + Comunidad + Seguro + Impago)</span>
+            <span id="eVal" class="text-slate-700 text-sm"></span>
+          </div>
+          <input id="eIn" type="range" min="600" max="6000" step="100" value="1800" oninput="calcYield()" class="w-full accent-[#0B1220]" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase mb-1.5">Reducción Fiscal IRPF (Ley 12/2023 de Vivienda)</label>
+          <select id="dedIn" onchange="calcYield()" class="w-full border border-slate-300 bg-[#F4F1EA] p-3 text-xs font-semibold">
+            <option value="0.50" selected>50% — General contratos nuevos vivienda habitual (desde 2024)</option>
+            <option value="0.60">60% — Vivienda con rehabilitación finalizada en últimos 2 años</option>
+            <option value="0.70">70% — Alquiler a jóvenes (18–35 años) por 1ª vez en zona tensionada</option>
+            <option value="0.90">90% — Rebaja ≥5% sobre contrato anterior en zona tensionada</option>
+            <option value="0.00">0% — Alquiler de temporada / habitaciones / turístico (sin reducción)</option>
+          </select>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4 pt-3 border-t border-slate-200">
+          <div>
+            <div class="flex justify-between text-xs font-bold uppercase mb-1">
+              <span>Financiación Hipotecaria (% sobre compra)</span>
+              <span id="ltvVal">70%</span>
+            </div>
+            <input id="ltvIn" type="range" min="0" max="80" step="10" value="70" oninput="calcYield()" class="w-full accent-[#C87D28]" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs font-bold uppercase mb-1">
+              <span>Tipo de Interés Hipoteca (TIN anual)</span>
+              <span id="tinVal">3.1%</span>
+            </div>
+            <input id="tinIn" type="range" min="1.5" max="5.5" step="0.1" value="3.1" oninput="calcYield()" class="w-full accent-[#C87D28]" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Results + Visual Color Breakdown Bar + WhatsApp Share -->
+      <div class="lg:col-span-6 space-y-5">
+        <div class="bg-[#0B1220] text-white p-6 border border-slate-800">
+          <div class="grid grid-cols-2 gap-4 mb-5">
+            <div class="p-4 bg-white/5 border border-white/10">
+              <div class="text-[10px] uppercase tracking-wider text-slate-400">Rentabilidad Bruta</div>
+              <div id="outGross" class="font-serif text-3xl font-bold text-white mt-0.5">0%</div>
+            </div>
+            <div class="p-4 bg-white/5 border border-white/10">
+              <div class="text-[10px] uppercase tracking-wider text-slate-400">Rentabilidad Neta (Tras IRPF)</div>
+              <div id="outNet" class="font-serif text-3xl font-bold text-emerald-400 mt-0.5">0%</div>
+            </div>
+            <div class="p-4 bg-white/5 border border-white/10">
+              <div class="text-[10px] uppercase tracking-wider text-slate-400">Retorno Capital Propio (ROE)</div>
+              <div id="outRoe" class="font-serif text-3xl font-bold text-[#F59E0B] mt-0.5">0%</div>
+            </div>
+            <div class="p-4 bg-white/5 border border-white/10">
+              <div class="text-[10px] uppercase tracking-wider text-slate-400">Cashflow Neto Mensual</div>
+              <div id="outCf" class="font-serif text-3xl font-bold text-white mt-0.5">0 €</div>
+            </div>
+          </div>
+
+          <!-- Visual Color Breakdown Bar of Annual Gross Rent (HelpMyCash/Idealista UX Lifehack!) -->
+          <div class="mb-4">
+            <div class="flex justify-between text-[11px] text-slate-300 mb-1.5">
+              <span>Distribución Renta Anual (<strong id="outAnnualRent">0 €</strong>)</span>
+              <span id="outCashInvested" class="text-[#F59E0B]">Capital propio: 0 €</span>
+            </div>
+            <div class="w-full h-4 bg-slate-800 flex overflow-hidden border border-white/15">
+              <div id="barNet" class="bg-emerald-500 h-full" style="width:55%"></div>
+              <div id="barDebt" class="bg-blue-500 h-full" style="width:25%"></div>
+              <div id="barExp" class="bg-amber-500 h-full" style="width:12%"></div>
+              <div id="barTax" class="bg-rose-500 h-full" style="width:8%"></div>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-[10px] text-slate-300 mt-2">
+              <span>🟩 Neto bolsillo: <strong id="legNet">0 €</strong></span>
+              <span>🟦 Banco: <strong id="legDebt">0 €</strong></span>
+              <span>🟨 Gastos: <strong id="legExp">0 €</strong></span>
+              <span>🟥 IRPF: <strong id="legTax">0 €</strong></span>
+            </div>
+          </div>
+
+          <a id="waShareYield" href="#" target="_blank" rel="noopener" class="mt-3 block w-full text-center bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs uppercase tracking-wider py-3 px-4 transition">
+            📲 Compartir este cálculo por WhatsApp
+          </a>
+        </div>
+
+        <div class="bg-white border border-slate-300 p-6">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-[#C87D28]">APALANCAMIENTO HIPOTECARIO · ESPAÑA</span>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Reducir el TIN hipotecario en solo 0,40 puntos multiplica el retorno anual sobre capital propio (ROE). Compare ofertas vinculantes sin comisiones:</p>
+          <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="mt-3 block w-full text-center bg-[#0B1220] hover:bg-[#C87D28] text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 transition">
+            Comparar Hipotecas Inversión →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-12 bg-white border border-slate-300 p-6">
+      <h2 class="font-serif text-2xl font-bold mb-4">Rentabilidad por Comunidad Autónoma (ITP + Ley de Vivienda 2026)</h2>
+      <div class="flex flex-wrap gap-2"><a href="https://fiscalvivienda.com/calculadora-rentabilidad-alquiler-espana.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">España</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-madrid.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Comunidad de Madrid</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-cataluna.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Cataluña</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-comunidad-valenciana.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Comunidad Valenciana</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-andalucia.html" class="px-3 py-1.5 text-xs font-semibold border bg-[#0B1220] text-[#F59E0B] border-[#0B1220]">Andalucía</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-baleares.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Islas Baleares</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-canarias.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Canarias</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-pais-vasco.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">País Vasco</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-galicia.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Galicia</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-murcia.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Región de Murcia</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-aragon.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Aragón</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-asturias.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Principado de Asturias</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-cantabria.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Cantabria</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-castilla-y-leon.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Castilla y León</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-castilla-la-mancha.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Castilla-La Mancha</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-extremadura.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Extremadura</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-navarra.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Comunidad Foral de Navarra</a><a href="https://fiscalvivienda.com/rentabilidad-alquiler-la-rioja.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">La Rioja</a></div>
+    </section>
+  </main>
+
+  <!-- Sticky Mobile Bottom Action Bar (IberianTax / NeedCarHelp UX Lifehack!) -->
+  <div class="fixed bottom-0 inset-x-0 z-50 sm:hidden bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
+    <div>
+      <div class="text-[10px] uppercase text-slate-400">ROE / Neto</div>
+      <div id="stickyKpi" class="font-bold text-sm text-[#F59E0B]">0%</div>
+    </div>
+    <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="bg-[#C87D28] text-white font-bold text-[11px] uppercase tracking-wider px-4 py-2.5">
+      Comparar Hipotecas Inversión →
+    </a>
+  </div>
+
+  <script>
+    const ITP_RATE = 7.0 / 100.0;
+    const CANON_URL = "https://fiscalvivienda.com/rentabilidad-alquiler-andalucia.html";
+    const LOC_NAME = "Andaluc\u00eda";
+    function fmtE(n) { return Math.round(n).toLocaleString('es-ES') + ' €'; }
+
+    function calcYield() {
+      const price = parseInt(document.getElementById('pIn').value, 10);
+      const rentM = parseInt(document.getElementById('rIn').value, 10);
+      const expY = parseInt(document.getElementById('eIn').value, 10);
+      const ded = parseFloat(document.getElementById('dedIn').value);
+      const ltv = parseInt(document.getElementById('ltvIn').value, 10) / 100.0;
+      const tin = parseFloat(document.getElementById('tinIn').value) / 100.0;
+
+      document.getElementById('pVal').textContent = fmtE(price);
+      document.getElementById('rVal').textContent = fmtE(rentM) + '/mes';
+      document.getElementById('eVal').textContent = fmtE(expY) + '/año';
+      document.getElementById('ltvVal').textContent = Math.round(ltv * 100) + '%';
+      document.getElementById('tinVal').textContent = (tin * 100).toFixed(1) + '%';
+
+      const buyTaxesAndFees = price * ITP_RATE + 1850;
+      const totalInvested = price + buyTaxesAndFees;
+      const annualRent = rentM * 12;
+      const grossYield = (annualRent / price) * 100;
+
+      const loan = price * ltv;
+      const ownCash = Math.max(1000, (price - loan) + buyTaxesAndFees);
+      let annualDebt = 0;
+      let annualInterest = 0;
+      if (loan > 0) {
+        const mr = tin / 12.0;
+        annualDebt = ((loan * mr) / (1 - Math.pow(1 + mr, -300))) * 12;
+        annualInterest = loan * tin;
+      }
+
+      // Amortisation proxy (3% of construction value ~65% of price)
+      const amort = price * 0.65 * 0.03;
+      const netRendimiento = Math.max(0, annualRent - expY - annualInterest - amort);
+      const taxableBase = netRendimiento * (1.0 - ded);
+      const irpfTax = taxableBase * 0.24;
+
+      const netUnlevered = annualRent - expY - ((Math.max(0, annualRent - expY - amort) * (1.0 - ded)) * 0.24);
+      const netYield = (netUnlevered / totalInvested) * 100;
+      const annualCashflow = annualRent - expY - annualDebt - irpfTax;
+      const principalRepaidYr1 = Math.max(0, annualDebt - annualInterest);
+      const roe = ((annualCashflow + principalRepaidYr1) / ownCash) * 100;
+
+      document.getElementById('outGross').textContent = grossYield.toFixed(2) + '%';
+      document.getElementById('outNet').textContent = netYield.toFixed(2) + '%';
+      document.getElementById('outRoe').textContent = roe.toFixed(1) + '%';
+      document.getElementById('outCf').textContent = (annualCashflow >= 0 ? '+' : '') + fmtE(annualCashflow / 12);
+      document.getElementById('outAnnualRent').textContent = fmtE(annualRent);
+      document.getElementById('outCashInvested').textContent = 'Capital propio: ' + fmtE(ownCash);
+      document.getElementById('stickyKpi').textContent = netYield.toFixed(2) + '% Neto · ROE ' + roe.toFixed(1) + '%';
+
+      const posNet = Math.max(0, annualCashflow);
+      const totBar = Math.max(1, posNet + annualDebt + expY + irpfTax);
+      document.getElementById('barNet').style.width = ((posNet / totBar) * 100).toFixed(1) + '%';
+      document.getElementById('barDebt').style.width = ((annualDebt / totBar) * 100).toFixed(1) + '%';
+      document.getElementById('barExp').style.width = ((expY / totBar) * 100).toFixed(1) + '%';
+      document.getElementById('barTax').style.width = ((irpfTax / totBar) * 100).toFixed(1) + '%';
+
+      document.getElementById('legNet').textContent = fmtE(annualCashflow);
+      document.getElementById('legDebt').textContent = fmtE(annualDebt);
+      document.getElementById('legExp').textContent = fmtE(expY);
+      document.getElementById('legTax').textContent = fmtE(irpfTax);
+
+      const waTxt = `Rentabilidad alquiler en ${LOC_NAME} (${fmtE(price)} -> ${fmtE(rentM)}/mes): Bruta ${grossYield.toFixed(1)}% | Neta tras IRPF ${netYield.toFixed(2)}% | ROE ${roe.toFixed(1)}% -> ${CANON_URL}`;
+      document.getElementById('waShareYield').href = 'https://wa.me/?text=' + encodeURIComponent(waTxt);
+    }
+    calcYield();
+  </script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4bfa5fa1609e4c83b2df03f95f03c913"}'></script>
+</body>
+</html>
