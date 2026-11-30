@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora Model 210 IRNR No Residents a La Rioja (2026)</title>
+  <meta name="description" content="Calcula la quota exacta del Model 210 de l&#x27;Agència Tributària per a propietaris no residents a La Rioja: ús propi (1,1% / 2%) o lloguer (19% UE vs 24% extracomunitaris)." />
+  <link rel="canonical" href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-la-rioja.html" />
+  <link rel="alternate" hreflang="es" href="https://fiscalvivienda.com/modelo-210-no-residentes-la-rioja.html" /> <link rel="alternate" hreflang="ca" href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-la-rioja.html" /> <link rel="alternate" hreflang="en" href="https://fiscalvivienda.com/en/modelo-210-no-residentes-la-rioja.html" /> <link rel="alternate" hreflang="de" href="https://fiscalvivienda.com/de/modelo-210-no-residentes-la-rioja.html" /> <link rel="alternate" hreflang="ru" href="https://fiscalvivienda.com/ru/modelo-210-no-residentes-la-rioja.html" /> <link rel="alternate" hreflang="x-default" href="https://fiscalvivienda.com/modelo-210-no-residentes-la-rioja.html" />
+  <meta name="google-adsense-account" content="ca-pub-7537646897013970" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7537646897013970" crossorigin="anonymous"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Calculadora Model 210 IRNR No Residents a La Rioja (2026)", "acceptedAnswer": {"@type": "Answer", "text": "Todo propietario no residente fiscal en España debe presentar el Modelo 210 ante la Agencia Tributaria: hasta el 31 de diciembre del año siguiente por renta imputada (1,1% o 2% del valor catastral al 19% UE o 24% extracomunitarios), o anualmente del 1 al 20 de enero por rendimientos de alquiler."}}]}</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>* { border-radius: 0px !important; } body { font-family: 'Plus Jakarta Sans', sans-serif; background: #F4F1EA; color: #0B1220; padding-bottom: 72px; } .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }</style>
+</head>
+<body>
+  <header class="bg-[#0B1220] text-white py-5 px-6 border-b border-white/15">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <a href="https://fiscalvivienda.com/ca/" class="flex items-center gap-3">
+        <span class="px-2 py-0.5 bg-[#C87D28] text-[#0B1220] text-[11px] font-extrabold tracking-widest">ES·26</span>
+        <span class="font-serif text-2xl font-bold">FiscalVivienda España</span>
+      </a>
+      <nav class="flex flex-wrap items-center gap-4 text-xs font-semibold uppercase tracking-wider text-slate-300">
+        <a href="https://fiscalvivienda.com/ca/" class="hover:text-[#F59E0B]">ITP</a>
+        <a href="https://fiscalvivienda.com/ca/que-vivienda-puedo-comprar-sueldo-espana.html" class="hover:text-[#F59E0B]">Presupuesto</a>
+        <a href="https://fiscalvivienda.com/ca/calculadora-rentabilidad-alquiler-espana.html" class="hover:text-[#F59E0B]">Alquiler</a>
+        <a href="https://fiscalvivienda.com/ca/licencia-turistica-vut-espana.html" class="hover:text-[#F59E0B]">VUT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-10">
+    <section class="bg-white border border-slate-300 p-7 mb-8">
+      <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-red-700">IMPOST RENDA NO RESIDENTS (IRNR) · TERMINI 31 DE DESEMBRE</span>
+      <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Calculadora Model 210 IRNR No Residents a La Rioja (2026)</h1>
+      <p class="text-sm text-slate-600 mt-2 leading-relaxed">Calcula la quota exacta del Model 210 de l&#x27;Agència Tributària per a propietaris no residents a La Rioja: ús propi (1,1% / 2%) o lloguer (19% UE vs 24% extracomunitaris).</p>
+    </section>
+
+    <div class="grid lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-6 bg-white border border-slate-300 p-6 space-y-5">
+        <div>
+          <label class="block text-xs font-bold uppercase mb-1.5">Residència Fiscal del Propietari</label>
+          <select id="resIn" onchange="calc210()" class="w-full border border-slate-300 bg-[#F4F1EA] p-3 text-xs font-semibold">
+            <option value="0.19">Unió Europea / EEE (Tipus 19% + despeses deduïbles)</option>
+            <option value="0.24" >Extracomunitari: Regne Unit, EUA, Suïssa, altres (Tipus 24% brut)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase mb-1.5">Ús de l&#x27;Immoble durant l&#x27;Any</label>
+          <select id="useIn" onchange="calc210()" class="w-full border border-slate-300 bg-[#F4F1EA] p-3 text-xs font-semibold">
+            <option value="imp" selected>Ús propi / Segona residència buida (Renda Imputada — 31 desembre)</option>
+            <option value="rent">Llogat a tercers (Rendiments de Lloguer)</option>
+          </select>
+        </div>
+
+        <div id="impGroup" class="space-y-4">
+          <div>
+            <div class="flex justify-between text-xs font-bold uppercase mb-1.5">
+              <span>Valor Cadastral Total de l&#x27;Immoble (Rebut IBI)</span>
+              <span id="catDisp" class="text-[#C87D28] text-sm"></span>
+            </div>
+            <input id="catIn" type="range" min="25000" max="600000" step="5000" value="70000" oninput="calc210()" class="w-full accent-[#0B1220]" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase mb-1.5">Valor Cadastral revisat en els últims 10 anys?</label>
+            <select id="revIn" onchange="calc210()" class="w-full border border-slate-300 bg-[#F4F1EA] p-3 text-xs font-semibold">
+              <option value="0.011" selected>Sí — Ponència revisada (Coeficient 1,1%)</option>
+              <option value="0.020">No — Sense revisió recent (Coeficient 2,0%)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="rentGroup" class="space-y-4" style="display:none;">
+          <div>
+            <div class="flex justify-between text-xs font-bold uppercase mb-1.5">
+              <span>Ingressos Bruts Anuals de Lloguer</span>
+              <span id="rInDisp" class="text-[#C87D28] text-sm"></span>
+            </div>
+            <input id="rGrossIn" type="range" min="3000" max="60000" step="500" value="14000" oninput="calc210()" class="w-full accent-[#0B1220]" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs font-bold uppercase mb-1.5">
+              <span>Despeses Anuals Deduïbles (només residents UE)</span>
+              <span id="rExDisp" class="text-slate-700 text-sm"></span>
+            </div>
+            <input id="rExpIn" type="range" min="0" max="25000" step="250" value="4200" oninput="calc210()" class="w-full accent-[#0B1220]" />
+          </div>
+        </div>
+
+        <div class="pt-3 border-t border-slate-200">
+          <div class="flex justify-between text-xs font-bold uppercase mb-1">
+            <span>Percentatge de Propietat (%)</span>
+            <span id="ownDisp">100%</span>
+          </div>
+          <input id="ownIn" type="range" min="25" max="100" step="25" value="100" oninput="calc210()" class="w-full accent-[#C87D28]" />
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 space-y-5">
+        <div class="bg-[#0B1220] text-white p-6 border border-slate-800">
+          <div class="p-5 bg-white/5 border-l-4 border-[#F59E0B] mb-4">
+            <div class="text-[11px] uppercase tracking-wider text-slate-300">Quota a Pagar en el Model 210 AEAT</div>
+            <div id="tax210Out" class="font-serif text-4xl sm:text-5xl font-bold text-[#F59E0B] mt-1">0 €</div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 mb-4">
+            <div class="p-3.5 bg-white/5 border border-white/10">
+              <div class="text-[10px] uppercase text-slate-400">Base Imposable IRNR</div>
+              <div id="base210Out" class="font-serif text-2xl font-bold mt-0.5">0 €</div>
+            </div>
+            <div class="p-3.5 bg-white/5 border border-white/10">
+              <div class="text-[10px] uppercase text-slate-400">Tipus Impositiu</div>
+              <div id="rate210Out" class="font-serif text-2xl font-bold text-emerald-400 mt-0.5">19%</div>
+            </div>
+          </div>
+
+          <div class="p-3 bg-white/10 text-xs flex items-center justify-between">
+            <span class="text-slate-300">Data Límit Oficial:</span>
+            <strong id="due210Out" class="text-amber-300">31 / 12</strong>
+          </div>
+
+          <a id="wa210Btn" href="#" target="_blank" rel="noopener" class="mt-4 block w-full text-center bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs uppercase tracking-wider py-3 px-4 transition">
+            📲 Enviar càlcul Model 210 per WhatsApp
+          </a>
+        </div>
+
+        <div class="bg-white border border-slate-300 p-6">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-[#C87D28]">FINANCIACIÓN Y BANCA NO RESIDENTES · ESPAÑA</span>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Para domiciliar el cargo del Modelo 210 AEAT con NRC o financiar hasta el 70% de una segunda residencia en España siendo no residente, compare entidades sin comisiones:</p>
+          <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="mt-3 block w-full text-center bg-[#0B1220] hover:bg-[#C87D28] text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 transition">
+            Comparar Hipoteques i Comptes No Residents →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-12 bg-white border border-slate-300 p-6">
+      <h2 class="font-serif text-2xl font-bold mb-4">Calculadora Modelo 210 por Comunidad Autónoma (2026)</h2>
+      <div class="flex flex-wrap gap-2"><a href="https://fiscalvivienda.com/ca/calculadora-modelo-210-irnr-no-residentes.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">España</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-madrid.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Comunidad de Madrid</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-cataluna.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Cataluña</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-comunidad-valenciana.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Comunidad Valenciana</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-andalucia.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Andalucía</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-baleares.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Islas Baleares</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-canarias.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Canarias</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-pais-vasco.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">País Vasco</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-galicia.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Galicia</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-murcia.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Región de Murcia</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-aragon.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Aragón</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-asturias.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Principado de Asturias</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-cantabria.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Cantabria</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-castilla-y-leon.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Castilla y León</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-castilla-la-mancha.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Castilla-La Mancha</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-extremadura.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Extremadura</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-navarra.html" class="px-3 py-1.5 text-xs font-semibold border bg-white text-slate-700 border-slate-300 hover:border-[#C87D28]">Comunidad Foral de Navarra</a><a href="https://fiscalvivienda.com/ca/modelo-210-no-residentes-la-rioja.html" class="px-3 py-1.5 text-xs font-semibold border bg-[#0B1220] text-[#F59E0B] border-[#0B1220]">La Rioja</a></div>
+    </section>
+  </main>
+
+  <div class="fixed bottom-0 inset-x-0 z-50 sm:hidden bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
+    <div>
+      <div class="text-[10px] uppercase text-slate-400">Cuota Modelo 210</div>
+      <div id="sticky210" class="font-bold text-sm text-[#F59E0B]">0 €</div>
+    </div>
+    <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="bg-[#C87D28] text-white font-bold text-[11px] uppercase tracking-wider px-4 py-2.5">
+      Banca / Hipotecas →
+    </a>
+  </div>
+
+  <script>
+    const CANON_210 = "https://fiscalvivienda.com/ca/modelo-210-no-residentes-la-rioja.html";
+    const LOC_210 = "La Rioja";
+    function fmtE(n) { return Math.round(n).toLocaleString('es-ES') + ' €'; }
+
+    function calc210() {
+      const rate = parseFloat(document.getElementById('resIn').value);
+      const use = document.getElementById('useIn').value;
+      const own = parseInt(document.getElementById('ownIn').value, 10) / 100.0;
+
+      document.getElementById('impGroup').style.display = (use === 'imp') ? 'block' : 'none';
+      document.getElementById('rentGroup').style.display = (use === 'rent') ? 'block' : 'none';
+      document.getElementById('ownDisp').textContent = Math.round(own * 100) + '%';
+
+      let base = 0;
+      let due = '31 Diciembre';
+      if (use === 'imp') {
+        const cat = parseInt(document.getElementById('catIn').value, 10);
+        const coef = parseFloat(document.getElementById('revIn').value);
+        document.getElementById('catDisp').textContent = fmtE(cat);
+        base = cat * coef * own;
+        due = '31 Diciembre (anual)';
+      } else {
+        const rg = parseInt(document.getElementById('rGrossIn').value, 10);
+        const re = parseInt(document.getElementById('rExpIn').value, 10);
+        document.getElementById('rInDisp').textContent = fmtE(rg) + '/año';
+        document.getElementById('rExDisp').textContent = fmtE(re) + '/año';
+        const netBeforeOwn = (rate < 0.20) ? Math.max(0, rg - re) : rg;
+        base = netBeforeOwn * own;
+        due = '1 – 20 Enero (agrupación anual)';
+      }
+
+      const tax = base * rate;
+      document.getElementById('tax210Out').textContent = tax.toFixed(2).replace('.', ',') + ' €';
+      document.getElementById('base210Out').textContent = fmtE(base);
+      document.getElementById('rate210Out').textContent = Math.round(rate * 100) + '%';
+      document.getElementById('due210Out').textContent = due;
+      document.getElementById('sticky210').textContent = tax.toFixed(0) + ' € (' + Math.round(rate * 100) + '%)';
+
+      const wa = `Modelo 210 No Residentes en ${LOC_210}: Base ${fmtE(base)} x ${Math.round(rate*100)}% = ${tax.toFixed(2)} € (Plazo ${due}) -> ${CANON_210}`;
+      document.getElementById('wa210Btn').href = 'https://wa.me/?text=' + encodeURIComponent(wa);
+    }
+    calc210();
+  </script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4bfa5fa1609e4c83b2df03f95f03c913"}'></script>
+</body>
+</html>
