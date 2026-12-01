@@ -1,0 +1,22 @@
+# AppealDesk by FiscalVivienda — 15 US County Property Tax Protest Calculators (2026)
+
+- Main Hub: https://fiscalvivienda.com/appealdesk/
+- Sitemap (21 URLs): https://fiscalvivienda.com/appealdesk/sitemap.xml
+- Methodology & Statutory Sources: https://fiscalvivienda.com/appealdesk/methodology.html
+
+## Covered US Jurisdictions
+- Harris County, TX (Texas Comptroller Form 50-132 (Notice of Protest)): https://fiscalvivienda.com/appealdesk/harris-county-tx-property-tax-appeal.html
+- Dallas County, TX (Texas Comptroller Form 50-132 / DCAD uFile Online Protest): https://fiscalvivienda.com/appealdesk/dallas-county-tx-property-tax-appeal.html
+- Tarrant County, TX (Texas Comptroller Form 50-132): https://fiscalvivienda.com/appealdesk/tarrant-county-tx-property-tax-appeal.html
+- Travis County, TX (Texas Comptroller Form 50-132): https://fiscalvivienda.com/appealdesk/travis-county-tx-property-tax-appeal.html
+- Collin County, TX (Texas Comptroller Form 50-132): https://fiscalvivienda.com/appealdesk/collin-county-tx-property-tax-appeal.html
+- Bexar County, TX (Texas Comptroller Form 50-132): https://fiscalvivienda.com/appealdesk/bexar-county-tx-property-tax-appeal.html
+- Miami-Dade County, FL (Florida DOR Form DR-486 (Petition to the Value Adjustment Board)): https://fiscalvivienda.com/appealdesk/miami-dade-county-fl-property-tax-appeal.html
+- Broward County, FL (Florida DOR Form DR-486): https://fiscalvivienda.com/appealdesk/broward-county-fl-property-tax-appeal.html
+- Palm Beach County, FL (Florida DOR Form DR-486): https://fiscalvivienda.com/appealdesk/palm-beach-county-fl-property-tax-appeal.html
+- Cook County, IL (CCAO Online Residential Appeal / Cook County BOR Complaint): https://fiscalvivienda.com/appealdesk/cook-county-il-property-tax-appeal.html
+- DuPage County, IL (DuPage Residential Assessment Complaint (PTAX-230)): https://fiscalvivienda.com/appealdesk/dupage-county-il-property-tax-appeal.html
+- Bergen County, NJ (New Jersey Form A-1 (Petition of Appeal)): https://fiscalvivienda.com/appealdesk/bergen-county-nj-property-tax-appeal.html
+- Nassau County, NY (ARC Application for Correction of Assessment ($0 Fee)): https://fiscalvivienda.com/appealdesk/nassau-county-ny-property-tax-appeal.html
+- Fulton County, GA (Georgia DOR Form PT-311A (Notice of Appeal)): https://fiscalvivienda.com/appealdesk/fulton-county-ga-property-tax-appeal.html
+- Franklin County, OH (Ohio DTE Form 1 (Complaint Against the Valuation of Real Property)): https://fiscalvivienda.com/appealdesk/franklin-county-oh-property-tax-appeal.html
