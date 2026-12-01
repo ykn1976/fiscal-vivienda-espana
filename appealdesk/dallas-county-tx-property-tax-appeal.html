@@ -50,7 +50,7 @@
     <div class="pb-5 line-b mb-7 flex flex-wrap items-end justify-between gap-4">
       <div class="max-w-3xl">
         <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#B45309]">
-          DALLAS CENTRAL APPRAISAL DISTRICT (DCAD) · Texas Comptroller Form 50-132 / DCAD uFile Online Protest · UPDATED 2026-11-30
+          DALLAS CENTRAL APPRAISAL DISTRICT (DCAD) · Texas Comptroller Form 50-132 / DCAD uFile Online Protest · UPDATED 2026-12-01
         </div>
         <h1 class="font-serif text-3xl sm:text-5xl font-bold mt-1.5 leading-tight">Dallas County, Texas Property Tax Appeal Desk (2026)</h1>
         <p class="text-sm text-slate-600 mt-2">Over-assessed by Dallas Central Appraisal District (DCAD)? Calculate 2026 Dallas County (Dallas, Irving, Garland, Richardson, Mesquite, Grand Prairie, Carrollton) protest savings, DCAD uFile Online Protest &amp; Settlement System deadlines, and download your comps worksheet.</p>
@@ -148,7 +148,7 @@
             <div style="font-size:9px; color:#475569; margin-top:2px;">Authority: <strong>Dallas County Appraisal Review Board (ARB)</strong> · Portal: DCAD uFile Online Protest &amp; Settlement System</div>
           </div>
           <div style="text-align:right; font-size:8.8px; color:#475569;">
-            <div><strong>PREPARED:</strong> 2026-11-30</div>
+            <div><strong>PREPARED:</strong> 2026-12-01</div>
             <div><strong>DEADLINE:</strong> May 15 (or 30 days after DCAD Noti</div>
           </div>
         </div>
@@ -233,14 +233,19 @@
       <p class="text-xs text-slate-600 leading-relaxed">Enter your email below to receive priority access as soon as self-serve licenses open:</p>
       <form onsubmit="return window.fvSubmitWaitlist(event)" class="space-y-3">
         <input id="fvWaitlistEmail" type="email" required placeholder="you@example.com" class="w-full p-3 bg-[#F4F1EA] border border-slate-300 text-xs font-semibold" />
-        <button type="submit" class="w-full bg-[#0B1220] hover:bg-[#C87D28] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">Join Early-Access List →</button>
+        <button id="fvWaitlistSubmitBtn" type="submit" class="w-full bg-[#0B1220] hover:bg-[#C87D28] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">Join Early-Access List →</button>
       </form>
-      <div id="fvWaitlistConfirm" class="hidden p-3 bg-emerald-50 border border-emerald-300 text-emerald-900 text-xs leading-relaxed">✅ Request prepared in your mail client to contacto@fiscalvivienda.com.</div>
+      <p class="text-[11px] text-slate-500 leading-snug">Used solely to notify you when licenses open (GDPR, no spam).</p>
+      <div id="fvWaitlistConfirm" class="hidden p-3 bg-emerald-50 border border-emerald-300 text-emerald-900 text-xs leading-relaxed">✅ Request registered. We will email you as soon as self-serve licenses open.</div>
+      <div id="fvWaitlistError" class="hidden p-3 bg-amber-50 border border-amber-300 text-amber-900 text-xs leading-relaxed">
+        <span>Could not submit directly. Please retry or email:</span>
+        <a id="fvWaitlistMailFallback" href="mailto:contacto@fiscalvivienda.com" class="underline font-bold">contacto@fiscalvivienda.com</a>
+      </div>
     </div>
   </div>
   <script>
     (function() {
-      const FV_CFG = {"sandbox_token": "", "live_token": "", "contact": "contacto@fiscalvivienda.com", "skus": {"casa_calendario_49": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "casa_calendario_alquiler_89": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "widget_agencias_29": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "appeal_desk_diy_39": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "appeal_desk_pro_99": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}}};
+      const FV_CFG = {"lang": "en", "sandbox_token": "", "live_token": "", "contact": "contacto@fiscalvivienda.com", "waitlist_endpoint": "https://5.222.11.39/waitlist", "labels": {"submit": "Join Early-Access List →", "sending": "Submitting..."}, "skus": {"casa_calendario_49": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "casa_calendario_alquiler_89": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "widget_agencias_29": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "appeal_desk_diy_39": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "appeal_desk_pro_99": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}}};
       let activeSku = '';
       let activeLabel = '';
       let paddleLoaded = false;
@@ -291,6 +296,7 @@
 
         document.getElementById('fvWaitlistPlanBadge').textContent = label;
         document.getElementById('fvWaitlistConfirm').classList.add('hidden');
+        document.getElementById('fvWaitlistError').classList.add('hidden');
         const m = document.getElementById('fvWaitlistModal');
         m.classList.remove('hidden');
         m.classList.add('flex');
@@ -305,17 +311,51 @@
 
       window.fvSubmitWaitlist = function(ev) {
         ev.preventDefault();
-        const email = document.getElementById('fvWaitlistEmail').value.trim();
+        const emailEl = document.getElementById('fvWaitlistEmail');
+        const btn = document.getElementById('fvWaitlistSubmitBtn');
+        const confirmBox = document.getElementById('fvWaitlistConfirm');
+        const errBox = document.getElementById('fvWaitlistError');
+        const email = emailEl.value.trim();
         if (!email) return false;
-        try {
-          const u = new URL(window.location.href);
-          u.searchParams.set('waitlist_submitted', activeSku);
-          window.history.replaceState(null, '', u.pathname + u.search);
-        } catch(e) {}
-        document.getElementById('fvWaitlistConfirm').classList.remove('hidden');
+
+        confirmBox.classList.add('hidden');
+        errBox.classList.add('hidden');
+        btn.disabled = true;
+        btn.textContent = (FV_CFG.labels && FV_CFG.labels.sending) || '...';
+
         const subj = encodeURIComponent('Waitlist Early Access: ' + activeLabel + ' [' + activeSku + ']');
         const body = encodeURIComponent('Please notify me when this license opens.\n\nPlan: ' + activeLabel + '\nEmail: ' + email + '\nPage: ' + window.location.origin + window.location.pathname);
-        window.location.href = 'mailto:' + FV_CFG.contact + '?subject=' + subj + '&body=' + body;
+        const fb = document.getElementById('fvWaitlistMailFallback');
+        if (fb) fb.href = 'mailto:' + FV_CFG.contact + '?subject=' + subj + '&body=' + body;
+
+        fetch(FV_CFG.waitlist_endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            sku: activeSku,
+            email: email,
+            lang: FV_CFG.lang || 'es',
+            page: window.location.origin + window.location.pathname
+          })
+        })
+        .then(function(res) { return res.json().then(function(d) { return { ok: res.ok, data: d }; }); })
+        .then(function(r) {
+          if (!r.ok || !r.data || !r.data.ok) throw new Error('submit_failed');
+          try {
+            const u = new URL(window.location.href);
+            u.searchParams.set('waitlist_submitted', activeSku);
+            window.history.replaceState(null, '', u.pathname + u.search);
+          } catch(e) {}
+          emailEl.value = '';
+          confirmBox.classList.remove('hidden');
+        })
+        .catch(function() {
+          errBox.classList.remove('hidden');
+        })
+        .finally(function() {
+          btn.disabled = false;
+          btn.textContent = (FV_CFG.labels && FV_CFG.labels.submit) || 'Submit';
+        });
         return false;
       };
     })();
