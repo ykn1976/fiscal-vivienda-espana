@@ -3,21 +3,103 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidad — FiscalVivienda España & AutoIncomeYT</title>
+  <title>Política de Privacidad y Cookies (RGPD / AEPD) — FiscalVivienda</title>
   <link rel="canonical" href="https://fiscalvivienda.com/privacidad/" />
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="google-adsense-account" content="ca-pub-7537646897013970" />
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'wait_for_update': 500
+    });
+    window.__fvAdsLoaded = false;
+    window.__fvEnableAds = function() {
+      if (window.__fvAdsLoaded) return;
+      window.__fvAdsLoaded = true;
+      gtag('consent', 'update', {
+        'ad_storage': 'granted',
+        'ad_user_data': 'granted',
+        'ad_personalization': 'granted',
+        'analytics_storage': 'granted'
+      });
+      var s = document.createElement('script');
+      s.async = true;
+      s.crossOrigin = 'anonymous';
+      s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7537646897013970';
+      document.head.appendChild(s);
+    };
+    window.fvSetCookieChoice = function(choice) {
+      try { localStorage.setItem('fv_consent_v2', choice); } catch(e) {}
+      var bar = document.getElementById('fvCookieBar');
+      if (bar) bar.style.display = 'none';
+      if (choice === 'granted') {
+        window.__fvEnableAds();
+      } else {
+        gtag('consent', 'update', {
+          'ad_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied',
+          'analytics_storage': 'denied'
+        });
+      }
+    };
+    window.fvOpenCookies = function() {
+      try { localStorage.removeItem('fv_consent_v2'); } catch(e) {}
+      var bar = document.getElementById('fvCookieBar');
+      if (bar) bar.style.display = 'block';
+    };
+    document.addEventListener('DOMContentLoaded', function() {
+      var saved = null;
+      try { saved = localStorage.getItem('fv_consent_v2'); } catch(e) {}
+      if (saved === 'granted') {
+        window.__fvEnableAds();
+        return;
+      }
+      var bar = document.createElement('div');
+      bar.id = 'fvCookieBar';
+      bar.className = 'no-print';
+      bar.style.cssText = 'position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#0B1220;color:#F4F1EA;border-top:2px solid #C87D28;padding:14px 20px;box-shadow:0 -8px 24px rgba(0,0,0,0.35);display:' + (saved ? 'none' : 'block') + ';';
+      bar.innerHTML = '<div style="max-width:1150px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-size:12px;line-height:1.45;">'
+        + '<div style="flex:1 1 520px;">' + "Utilizamos cookies propias t\u00e9cnicas y, solo si usted lo acepta, cookies publicitarias de terceros (Google AdSense) para financiar gratuitamente estas calculadoras. Puede aceptar o rechazar en igualdad de condiciones." + ' <a href="/privacidad/" style="color:#F59E0B;text-decoration:underline;">' + "Pol\u00edtica de Privacidad y Cookies" + '</a></div>'
+        + '<div style="display:flex;gap:10px;flex-shrink:0;">'
+        + '<button type="button" onclick="fvSetCookieChoice(\'denied\')" style="padding:9px 18px;border:1px solid #94A3B8;background:transparent;color:#FFFFFF;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;">' + "Rechazar" + '</button>'
+        + '<button type="button" onclick="fvSetCookieChoice(\'granted\')" style="padding:9px 18px;border:1px solid #9A5B13;background:#9A5B13;color:#FFFFFF;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;">' + "Aceptar" + '</button>'
+        + '</div></div>';
+      document.body.appendChild(bar);
+    });
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/assets/tailwind.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=optional" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=optional" /></noscript>
 </head>
 <body class="bg-[#F4F1EA] text-[#0B1220] font-sans antialiased py-12 px-6">
   <main class="max-w-3xl mx-auto bg-white border border-slate-300 p-8 space-y-5 text-sm leading-relaxed">
-    <h1 class="text-2xl font-bold">Política de Privacidad (RGPD / LOPDGDD)</h1>
-    <p><strong>Última actualización:</strong> 29 de noviembre de 2026 · <strong>Portal:</strong> <a href="https://fiscalvivienda.com/" class="underline">https://fiscalvivienda.com/</a></p>
-    <h2 class="text-lg font-bold pt-2">1. Uso del Portal Web</h2>
-    <p>FiscalVivienda España ofrece calculadoras informativas de impuestos inmobiliarios (ITP, IVA, IGIC, AJD). Todos los cálculos se ejecutan localmente en el navegador del usuario sin almacenar datos personales ni utilizar cookies de rastreo publicitario.</p>
-    <h2 class="text-lg font-bold pt-2">2. Integración Interna con YouTube API Services (AutoIncomeYT)</h2>
-    <p>La herramienta interna de publicación automatizada (AutoIncomeYT) utiliza los Servicios API de YouTube exclusivamente para subir y gestionar contenido audiovisual propio en el canal oficial propiedad del titular. La aplicación <strong>no solicita acceso, no recopila, no almacena ni comparte datos personales ni credenciales de terceros usuarios</strong>.</p>
-    <p>Al interactuar con nuestro contenido en YouTube, resultan aplicables los <a href="https://www.youtube.com/t/terms" class="underline" target="_blank" rel="noopener">Términos del Servicio de YouTube</a> y la <a href="https://policies.google.com/privacy" class="underline" target="_blank" rel="noopener">Política de Privacidad de Google</a>.</p>
-    <h2 class="text-lg font-bold pt-2">3. Derechos del Usuario y Contacto</h2>
-    <p>Para cualquier consulta relativa a privacidad o protección de datos conforme al Reglamento (UE) 2016/679 (RGPD), puede dirigirse al responsable editorial a través del portal principal <a href="https://fiscalvivienda.com/" class="underline">fiscalvivienda.com</a>.</p>
+    <a href="/" class="text-xs font-bold uppercase tracking-widest text-[#B45309] underline">← Volver al Simulador Principal</a>
+    <h1 class="text-2xl font-bold pt-2">Política de Privacidad y Gestión de Cookies (RGPD / LOPDGDD)</h1>
+    <p><strong>Última actualización:</strong> 2026-12-02 · <strong>Marca editorial:</strong> <strong>FiscalVivienda</strong> (incluyendo el paquete de software <strong>AppealDesk</strong>, publicado y operado por FiscalVivienda · <em>AppealDesk is a software product published and operated by FiscalVivienda</em>) · <strong>Contacto responsable editorial:</strong> <a href="mailto:contacto@fiscalvivienda.com" class="underline">contacto@fiscalvivienda.com</a></p>
+    <h2 class="text-lg font-bold pt-2">1. Tratamiento Local de Cálculos</h2>
+    <p>Todas las simulaciones fiscales e hipotecarias se ejecutan localmente en el navegador del usuario. No almacenamos importes, salarios, valores catastrales ni datos identificativos introducidos en los formularios.</p>
+    <h2 class="text-lg font-bold pt-2">2. Política de Cookies y Consentimiento Previo (Google Consent Mode v2)</h2>
+    <ul class="list-disc pl-5 space-y-2">
+      <li><strong>Almacenamiento técnico necesario (<code>fv_consent_v2</code>):</strong> Guarda exclusivamente su elección («Aceptar» o «Rechazar») en su navegador para no mostrar el aviso en cada página.</li>
+      <li><strong>Analítica agregada sin cookies (Cloudflare Web Analytics):</strong> Medición anónima de rendimiento sin identificadores personales ni huella digital entre sitios.</li>
+      <li><strong>Cookies publicitarias de terceros (Google AdSense):</strong> Bloqueadas por defecto al entrar en el sitio (<code>ad_storage: denied</code>). El script publicitario de Google Ireland Limited solo se carga si el usuario pulsa expresamente <strong>«Aceptar»</strong> en el banner inferior. Puede revocar o cambiar su decisión en cualquier momento pulsando aquí: <button type="button" onclick="window.fvOpenCookies && window.fvOpenCookies()" class="px-2.5 py-1 bg-[#0B1220] text-white text-xs font-bold uppercase">Reconfigurar Cookies</button>.</li>
+    </ul>
+    <h2 class="text-lg font-bold pt-2">3. Enlaces de Afiliación y Comparadores</h2>
+    <p>Algunos botones hacia comparadores hipotecarios o servicios externos están identificados con <code>rel="sponsored"</code> y pueden generar una compensación sin sobrecoste alguno para el usuario.</p>
+    <h2 class="text-lg font-bold pt-2">4. Integración Interna con YouTube API Services (AutoIncomeYT)</h2>
+    <p>La herramienta interna AutoIncomeYT emplea YouTube API Services únicamente para publicar contenido audiovisual propio del proyecto, sin solicitar ni almacenar datos de terceros usuarios (<a href="https://www.youtube.com/t/terms" class="underline" target="_blank" rel="noopener">Términos de YouTube</a> · <a href="https://policies.google.com/privacy" class="underline" target="_blank" rel="noopener">Privacidad de Google</a>).</p>
+    <h2 class="text-lg font-bold pt-2">5. Ejercicio de Derechos RGPD</h2>
+    <p>Puede ejercer sus derechos de acceso, rectificación, supresión y oposición escribiendo a <a href="mailto:contacto@fiscalvivienda.com" class="underline font-semibold">contacto@fiscalvivienda.com</a>.</p>
   </main>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4bfa5fa1609e4c83b2df03f95f03c913"}'></script>
 </body>
 </html>

@@ -3,5 +3,5 @@
 > Simulador técnico independiente multilingüe (ES, CA, EN, DE, RU) basado en tablas públicas BOE y normativas autonómicas de compra (ITP/IVA/IGIC/AJD), venta (Plusvalía e IRPF), alquiler, presupuesto hipotecario y Modelo 210 IRNR en las 17 Comunidades Autónomas.
 
 - Portal principal: https://fiscalvivienda.com/
-- Sitemap completo (904 URLs): https://fiscalvivienda.com/sitemap.xml
+- Sitemap completo (921 URLs): https://fiscalvivienda.com/sitemap.xml
 - Contacto editorial: contacto@fiscalvivienda.com
