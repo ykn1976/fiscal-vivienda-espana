@@ -1,0 +1,346 @@
+# FiscalVivienda — Independent Property Tax & Mortgage Calculators (Spain & US)
+
+> Self-serve mathematical tax calculators, statutory deadline calendars (.ics), embeddable agency widgets, and remote Model Context Protocol (MCP) tools published by FiscalVivienda (https://fiscalvivienda.com). Covers all 17 Spanish Autonomous Communities in 5 languages (ES, CA, EN, DE, RU) plus 15 high-volume US property tax protest counties via AppealDesk. Independent software; not affiliated with any tax authority.
+
+## Remote Model Context Protocol (MCP) Endpoints (Streamable HTTP, Free, No API Key)
+- Spain Real Estate Purchase, Modelo 210 & Rental Yield MCP (`com.fiscalvivienda/spain-real-estate-tax-mcp`): `https://mcp.fiscalvivienda.com/spain-tax`
+- US County Property Tax Appeal Calculator MCP (`com.fiscalvivienda/appealdesk-property-tax-mcp`): `https://mcp.fiscalvivienda.com/mcp`
+
+## Core Calculators & Self-Serve Tools (Spain — 5 Languages)
+- [Spain Property Purchase Tax & Mortgage Calculator (ES)](https://fiscalvivienda.com/)
+- [English Portal — Buying Property & Non-Resident Taxes in Spain](https://fiscalvivienda.com/en/)
+- [German Portal — Grunderwerbsteuer (ITP) & Modelo 210 Spanien](https://fiscalvivienda.com/de/)
+- [Catalan Portal — Calculadora ITP i Impostos d'Habitatge](https://fiscalvivienda.com/ca/)
+- [Russian Portal — Налоги при покупке и владении недвижимостью в Испании](https://fiscalvivienda.com/ru/)
+- [Modelo 210 Non-Resident Property Tax Calculator (Imputed Dec 31 & Rental Jan 20)](https://fiscalvivienda.com/calculadora-modelo-210-irnr-no-residentes.html)
+- [Casa Calendario — Non-Resident & Landlord Tax Calendar (.ics Alerts & Co-Owner Split)](https://fiscalvivienda.com/casa-calendario.html)
+- [Plusvalía Municipal (IIVTNU) & Capital Gains IRPF Seller Calculator](https://fiscalvivienda.com/calculadora-plusvalia-municipal-irpf-venta-vivienda.html)
+- [Rental Yield (Gross / Net / Mortgage ROE) & Ley de Vivienda IRPF Reductions](https://fiscalvivienda.com/calculadora-rentabilidad-alquiler-vivienda.html)
+- [Tourist License (VUT 2026) Regional Rules & Short-Term vs Long-Term Yield](https://fiscalvivienda.com/calculadora-licencia-turistica-vut-espana.html)
+- [Home Affordability Reverse Calculator (35% Bank of Spain Debt Ratio)](https://fiscalvivienda.com/que-vivienda-me-puedo-permitir.html)
+- [Free Embeddable ITP & Mortgage Widget for Real Estate Agencies](https://fiscalvivienda.com/widget-inmobiliarias.html)
+- [Methodology & Statutory Reference Sources](https://fiscalvivienda.com/metodologia.html)
+
+## 17 Spanish Autonomous Communities (2026 ITP / IVA / IGIC / AJD)
+- [Comunidad de Madrid — ITP 6.0% / Reduced 4.0% / IVA 10.0% + AJD 0.75%](https://fiscalvivienda.com/calculadora-itp-madrid.html)
+- [Cataluña — ITP 10.0% / Reduced 5.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-cataluna.html)
+- [Comunidad Valenciana — ITP 9.0% / Reduced 6.0% / IVA 10.0% + AJD 1.4%](https://fiscalvivienda.com/calculadora-itp-comunidad-valenciana.html)
+- [Andalucía — ITP 7.0% / Reduced 3.5% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/calculadora-itp-andalucia.html)
+- [Islas Baleares — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/calculadora-itp-baleares.html)
+- [Canarias — ITP 6.5% / Reduced 5.0% / IGIC 7.0% + AJD 0.75%](https://fiscalvivienda.com/calculadora-itp-canarias.html)
+- [País Vasco — ITP 4.0% / Reduced 2.5% / IVA 10.0% + AJD 0.5%](https://fiscalvivienda.com/calculadora-itp-pais-vasco.html)
+- [Galicia — ITP 8.0% / Reduced 3.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-galicia.html)
+- [Región de Murcia — ITP 7.75% / Reduced 3.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-murcia.html)
+- [Aragón — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-aragon.html)
+- [Principado de Asturias — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/calculadora-itp-asturias.html)
+- [Cantabria — ITP 9.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-cantabria.html)
+- [Castilla y León — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-castilla-y-leon.html)
+- [Castilla-La Mancha — ITP 9.0% / Reduced 5.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-castilla-la-mancha.html)
+- [Extremadura — ITP 8.0% / Reduced 7.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-extremadura.html)
+- [Comunidad Foral de Navarra — ITP 6.0% / Reduced 5.0% / IVA 10.0% + AJD 0.5%](https://fiscalvivienda.com/calculadora-itp-navarra.html)
+- [La Rioja — ITP 7.0% / Reduced 5.0% / IVA 10.0% + AJD 1.0%](https://fiscalvivienda.com/calculadora-itp-la-rioja.html)
+
+## AppealDesk — 15 US County Property Tax Protest Calculators
+- [AppealDesk Hub](https://fiscalvivienda.com/appealdesk/)
+- [Harris County, TX — Rate 1.81%, Homestead $100,000, Texas Comptroller Form 50-132 (Notice of Protest)](https://fiscalvivienda.com/appealdesk/harris-county-tx-property-tax-appeal.html)
+- [Dallas County, TX — Rate 1.79%, Homestead $100,000, Texas Comptroller Form 50-132 / DCAD uFile Online Protest](https://fiscalvivienda.com/appealdesk/dallas-county-tx-property-tax-appeal.html)
+- [Tarrant County, TX — Rate 1.82%, Homestead $100,000, Texas Comptroller Form 50-132](https://fiscalvivienda.com/appealdesk/tarrant-county-tx-property-tax-appeal.html)
+- [Travis County, TX — Rate 1.64%, Homestead $100,000, Texas Comptroller Form 50-132](https://fiscalvivienda.com/appealdesk/travis-county-tx-property-tax-appeal.html)
+- [Collin County, TX — Rate 1.69%, Homestead $100,000, Texas Comptroller Form 50-132](https://fiscalvivienda.com/appealdesk/collin-county-tx-property-tax-appeal.html)
+- [Bexar County, TX — Rate 1.84%, Homestead $100,000, Texas Comptroller Form 50-132](https://fiscalvivienda.com/appealdesk/bexar-county-tx-property-tax-appeal.html)
+- [Miami-Dade County, FL — Rate 0.92%, Homestead $50,000, Florida DOR Form DR-486 (Petition to the Value Adjustment Board)](https://fiscalvivienda.com/appealdesk/miami-dade-county-fl-property-tax-appeal.html)
+- [Broward County, FL — Rate 1.01%, Homestead $50,000, Florida DOR Form DR-486](https://fiscalvivienda.com/appealdesk/broward-county-fl-property-tax-appeal.html)
+- [Palm Beach County, FL — Rate 0.96%, Homestead $50,000, Florida DOR Form DR-486](https://fiscalvivienda.com/appealdesk/palm-beach-county-fl-property-tax-appeal.html)
+- [Cook County, IL — Rate 2.02%, Homestead $10,000, CCAO Online Residential Appeal / Cook County BOR Complaint](https://fiscalvivienda.com/appealdesk/cook-county-il-property-tax-appeal.html)
+- [DuPage County, IL — Rate 2.14%, Homestead $8,000, DuPage Residential Assessment Complaint (PTAX-230)](https://fiscalvivienda.com/appealdesk/dupage-county-il-property-tax-appeal.html)
+- [Bergen County, NJ — Rate 2.12%, Homestead $0, New Jersey Form A-1 (Petition of Appeal)](https://fiscalvivienda.com/appealdesk/bergen-county-nj-property-tax-appeal.html)
+- [Nassau County, NY — Rate 2.18%, Homestead $30,000, ARC Application for Correction of Assessment ($0 Fee)](https://fiscalvivienda.com/appealdesk/nassau-county-ny-property-tax-appeal.html)
+- [Fulton County, GA — Rate 1.04%, Homestead $2,000, Georgia DOR Form PT-311A (Notice of Appeal)](https://fiscalvivienda.com/appealdesk/fulton-county-ga-property-tax-appeal.html)
+- [Franklin County, OH — Rate 1.64%, Homestead $26,200, Ohio DTE Form 1 (Complaint Against the Valuation of Real Property)](https://fiscalvivienda.com/appealdesk/franklin-county-oh-property-tax-appeal.html)
+
+## Full Reference Matrix
+- [Complete Statutory Rate Tables & Formulas (`llms-full.txt`)](https://fiscalvivienda.com/llms-full.txt)
+- [XML Sitemap](https://fiscalvivienda.com/sitemap.xml)
+
+---
+
+## Detailed 2026 Spanish Regional Property Tax Reference (Updated 2026-12-02)
+
+### Comunidad de Madrid (`madrid`)
+- General Resale ITP: 6.0% (Flat 6.0%)
+- Reduced ITP: 4.0% (Familia Numerosa (4%) / Bonificación habitual ≤250k€ (5,4%))
+- New Build Tax: IVA 10.0% + AJD 0.75%
+- Regional Note: Madrid aplica el ITP general más competitivo de régimen común (6%), con bonificación del 10% en cuota (5,4% efectivo) para viviendas habituales hasta 250.000 € y tipo superreducido del 4% para familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-madrid.html
+
+### Cataluña (`cataluna`)
+- General Resale ITP: 10.0% (up to €600,000: 10.0%, up to €900,000: 11.0%, up to €1,500,000: 12.0%, excess: 13.0%)
+- Reduced ITP: 5.0% (Jóvenes ≤32 años / Familia Numerosa o Monoparental (5%))
+- New Build Tax: IVA 10.0% + AJD 1.5%
+- Regional Note: Cataluña aplica una tarifa progresiva por tramos en ITP: 10% hasta 600.000 €, 11% de 600k a 900k €, 12% de 900k a 1,5M € y 13% a partir de 1,5M €. Tipo reducido del 5% para jóvenes y familias numerosas bajo límites de renta.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-cataluna.html
+
+### Comunidad Valenciana (`comunidad-valenciana`)
+- General Resale ITP: 9.0% (up to €1,000,000: 9.0%, excess: 11.0%)
+- Reduced ITP: 6.0% (Jóvenes <35 años / Familia Numerosa (6% – 4%))
+- New Build Tax: IVA 10.0% + AJD 1.4%
+- Regional Note: La Comunidad Valenciana redujo su tipo general de ITP al 9% (y AJD al 1,4%), manteniendo un tramo del 11% para viviendas superiores a 1.000.000 € y tipos reducidos para jóvenes y familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-comunidad-valenciana.html
+
+### Andalucía (`andalucia`)
+- General Resale ITP: 7.0% (Flat 7.0%)
+- Reduced ITP: 3.5% (Jóvenes <35 años / Familia Numerosa (3,5%))
+- New Build Tax: IVA 10.0% + AJD 1.2%
+- Regional Note: Andalucía aplica un tipo fijo muy competitivo del 7% en ITP para cualquier importe, y un tipo reducido del 3,5% para menores de 35 años y familias numerosas en vivienda habitual (según topes de valor).
+- Calculator: https://fiscalvivienda.com/calculadora-itp-andalucia.html
+
+### Islas Baleares (`baleares`)
+- General Resale ITP: 8.0% (up to €400,000: 8.0%, up to €600,000: 9.0%, up to €1,000,000: 10.0%, up to €2,000,000: 12.0%, excess: 13.0%)
+- Reduced ITP: 4.0% (Vivienda habitual ≤270k€ / Familia Numerosa (4% – 2%))
+- New Build Tax: IVA 10.0% + AJD 1.2%
+- Regional Note: Baleares aplica escala progresiva por tramos: 8% hasta 400k €, 9% de 400k a 600k €, 10% de 600k a 1M €, 12% hasta 2M € y 13% en exceso de 2M €, con exenciones para menores de 30 años en primera vivienda.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-baleares.html
+
+### Canarias (`canarias`)
+- General Resale ITP: 6.5% (Flat 6.5%)
+- Reduced ITP: 5.0% (Vivienda habitual (5%) / Familia Numerosa (1%))
+- New Build Tax: IGIC 7.0% + AJD 0.75%
+- Regional Note: Particularidad fiscal clave en Canarias: la vivienda de Obra Nueva NO tributa por IVA (10%), sino por IGIC al 7%, con AJD reducido al 0,75%. En segunda mano el ITP general es del 6,5%.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-canarias.html
+
+### País Vasco (`pais-vasco`)
+- General Resale ITP: 4.0% (Flat 4.0%)
+- Reduced ITP: 2.5% (Vivienda habitual / Familia Numerosa / Jóvenes (2,5%))
+- New Build Tax: IVA 10.0% + AJD 0.5%
+- Regional Note: Las Haciendas Forales del País Vasco (Bizkaia, Gipuzkoa, Álava) ofrecen el ITP más bajo de España: 4% general en segunda mano y 2,5% reducido para vivienda habitual y familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-pais-vasco.html
+
+### Galicia (`galicia`)
+- General Resale ITP: 8.0% (Flat 8.0%)
+- Reduced ITP: 3.0% (Menores de 36 años / Familia Numerosa (3%))
+- New Build Tax: IVA 10.0% + AJD 1.5%
+- Regional Note: Galicia aplica un tipo general del 8% en ITP y un tipo superreducido del 3% para menores de 36 años y familias numerosas en vivienda habitual.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-galicia.html
+
+### Región de Murcia (`murcia`)
+- General Resale ITP: 7.75% (Flat 7.75%)
+- Reduced ITP: 3.0% (Jóvenes ≤35 años / Familia Numerosa (3%))
+- New Build Tax: IVA 10.0% + AJD 1.5%
+- Regional Note: La Región de Murcia fija su ITP general en el 7,75%, con reducción al 3% para jóvenes de hasta 35 años y familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-murcia.html
+
+### Aragón (`aragon`)
+- General Resale ITP: 8.0% (up to €400,000: 8.0%, up to €700,000: 9.0%, excess: 10.0%)
+- Reduced ITP: 4.0% (Bonificación Familia Numerosa / Jóvenes <35 (~4%))
+- New Build Tax: IVA 10.0% + AJD 1.5%
+- Regional Note: Aragón aplica escala progresiva desde el 8% (primeros 400.000 €) hasta el 10%, con importantes bonificaciones en cuota para familias numerosas y menores de 35 años.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-aragon.html
+
+### Principado de Asturias (`asturias`)
+- General Resale ITP: 8.0% (up to €300,000: 8.0%, up to €500,000: 9.0%, excess: 10.0%)
+- Reduced ITP: 4.0% (Jóvenes ≤35 años / Familia Numerosa (4%))
+- New Build Tax: IVA 10.0% + AJD 1.2%
+- Regional Note: Asturias grava con el 8% hasta 300.000 €, 9% entre 300k y 500k € y 10% el exceso, ofreciendo tipo reducido del 4% a jóvenes y familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-asturias.html
+
+### Cantabria (`cantabria`)
+- General Resale ITP: 9.0% (Flat 9.0%)
+- Reduced ITP: 4.0% (Jóvenes <36 / Familia Numerosa (4%) · Habitual ≤300k (7%))
+- New Build Tax: IVA 10.0% + AJD 1.5%
+- Regional Note: Cantabria sitúa el tipo general en el 9% (7% para vivienda habitual hasta 300.000 €) y tipos reducidos del 4% para jóvenes y familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-cantabria.html
+
+### Castilla y León (`castilla-y-leon`)
+- General Resale ITP: 8.0% (Flat 8.0%)
+- Reduced ITP: 4.0% (Menores de 36 años / Familia Numerosa (4%))
+- New Build Tax: IVA 10.0% + AJD 1.5%
+- Regional Note: Castilla y León aplica un 8% general de ITP y un 4% reducido para menores de 36 años y familias numerosas en vivienda habitual.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-castilla-y-leon.html
+
+### Castilla-La Mancha (`castilla-la-mancha`)
+- General Resale ITP: 9.0% (Flat 9.0%)
+- Reduced ITP: 5.0% (Primera vivienda <36 años / Familia Numerosa (5% – 3%))
+- New Build Tax: IVA 10.0% + AJD 1.5%
+- Regional Note: Castilla-La Mancha aplica un 9% general, reduciéndose al 6% en primera vivienda habitual y hasta el 3%–5% para menores de 36 años y familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-castilla-la-mancha.html
+
+### Extremadura (`extremadura`)
+- General Resale ITP: 8.0% (up to €360,000: 8.0%, up to €600,000: 10.0%, excess: 11.0%)
+- Reduced ITP: 7.0% (Vivienda habitual / Jóvenes / Familia Numerosa (7% – 4%))
+- New Build Tax: IVA 10.0% + AJD 1.5%
+- Regional Note: Extremadura aplica un 8% hasta 360.000 € y tramos superiores del 10% y 11%, con reducciones para vivienda habitual de jóvenes y familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-extremadura.html
+
+### Comunidad Foral de Navarra (`navarra`)
+- General Resale ITP: 6.0% (Flat 6.0%)
+- Reduced ITP: 5.0% (Vivienda habitual / Familia Numerosa (5%))
+- New Build Tax: IVA 10.0% + AJD 0.5%
+- Regional Note: Navarra mantiene bajo su régimen foral un competitivo 6% general de ITP y 0,5% de AJD, con reducciones al 5% para familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-navarra.html
+
+### La Rioja (`la-rioja`)
+- General Resale ITP: 7.0% (Flat 7.0%)
+- Reduced ITP: 5.0% (Jóvenes <36 años / Familia Numerosa (5% – 3%))
+- New Build Tax: IVA 10.0% + AJD 1.0%
+- Regional Note: La Rioja grava las transmisiones de vivienda usada al 7% general, con tipos reducidos del 5% y 3% para jóvenes y familias numerosas.
+- Calculator: https://fiscalvivienda.com/calculadora-itp-la-rioja.html
+
+---
+
+## Modelo 210 Non-Resident Tax (IRNR) Quick Statutory Rules
+- **Imputed Income (Empty / Personal Use Days):** `Valor Catastral * (1.1% if revised within 10 yrs else 2.0%) * (Days / 365) * Ownership%`, taxed at **19%** (EU/EEA residents) or **24%** (non-EU residents: UK, USA, Switzerland, etc.). Deadline: **December 31** of the following calendar year.
+- **Rental Income (Rented Days):** Taxed at **19% on net income** (deducting proportional IBI, community fees, insurance, mortgage interest, repairs, and 3% building depreciation for EU/EEA residents) or **24% on gross rent without deductions** (non-EU residents). Annual grouping filing window: **January 1 – January 20**.
+
+---
+
+## Detailed 15 US County Property Tax Appeal Reference
+
+### Harris County, Texas (`TX`)
+- Cities: Houston, Katy, Cypress, Humble, Spring, Pasadena
+- Effective Tax Rate: 1.81% | Homestead Exemption: $100,000
+- Assessor / Board: Harris Central Appraisal District (HCAD) / Harris County Appraisal Review Board (ARB)
+- Protest Form & Portal: Texas Comptroller Form 50-132 (Notice of Protest) via HCAD Owners Portal — iFile & iSettle Automated Offer System
+- Filing Deadline: May 15 (or 30 days after HCAD Notice of Appraised Value postmark)
+- Ratio Rule: 100% Market Value as of January 1; 10% annual Homestead Cap under Texas Tax Code §23.23.
+- Evidence Strategy: Always check BOTH 'Incorrect Market Value' AND 'Value is Unequal Compared with Other Properties' (§41.43(b)(3)) on Form 50-132. In Harris County, unequal-appraisal median equity grids frequently win reductions even when recent neighborhood sales are high. Submit iSettle first; if HCAD's automated counter-offer falls short, reject it to proceed to an informal appraiser zoom/phone review.
+- Worksheet: https://fiscalvivienda.com/appealdesk/harris-county-tx-property-tax-appeal.html
+
+### Dallas County, Texas (`TX`)
+- Cities: Dallas, Irving, Garland, Richardson, Mesquite, Grand Prairie, Carrollton
+- Effective Tax Rate: 1.79% | Homestead Exemption: $100,000
+- Assessor / Board: Dallas Central Appraisal District (DCAD) / Dallas County Appraisal Review Board (ARB)
+- Protest Form & Portal: Texas Comptroller Form 50-132 / DCAD uFile Online Protest via DCAD uFile Online Protest & Settlement System
+- Filing Deadline: May 15 (or 30 days after DCAD Notice date)
+- Ratio Rule: 100% Jan 1 Market Value; $100,000 ISD Homestead Exemption + 20% optional local homestead exemption in select cities.
+- Evidence Strategy: DCAD grades residential condition using CDU ratings (Unsound to Excellent). Uploading dated contractor estimates for foundation piering, cast-iron plumbing, hail roof damage, or original 1970s–1990s interiors via uFile regularly unlocks immediate informal settlements without attending a formal 15-minute ARB panel.
+- Worksheet: https://fiscalvivienda.com/appealdesk/dallas-county-tx-property-tax-appeal.html
+
+### Tarrant County, Texas (`TX`)
+- Cities: Fort Worth, Arlington, Mansfield, Keller, Southlake, Grapevine, Euless
+- Effective Tax Rate: 1.82% | Homestead Exemption: $100,000
+- Assessor / Board: Tarrant Appraisal District (TAD) / Tarrant Appraisal Review Board (TARB)
+- Protest Form & Portal: Texas Comptroller Form 50-132 via TAD Online Value Negotiation Tool
+- Filing Deadline: May 15 (or within 30 days after TAD valuation notice)
+- Ratio Rule: 100% Market Value benchmark; TAD transitioned to reappraisal cycle updates with strong online value-negotiation settlements.
+- Evidence Strategy: Run TAD's automated online value negotiation tool before uploading formal packets — if your target is within TAD's algorithmic tolerance band, you receive an instant binding reduction letter in seconds. Request TAD's 'ARB Evidence Packet' at least 14 days prior to hearing so TAD cannot introduce surprise comps.
+- Worksheet: https://fiscalvivienda.com/appealdesk/tarrant-county-tx-property-tax-appeal.html
+
+### Travis County, Texas (`TX`)
+- Cities: Austin, Pflugerville, Lakeway, Bee Cave, Manor, Rollingwood
+- Effective Tax Rate: 1.64% | Homestead Exemption: $100,000
+- Assessor / Board: Travis Central Appraisal District (TCAD) / Travis Appraisal Review Board (TARB)
+- Protest Form & Portal: Texas Comptroller Form 50-132 via TCAD e-File Portal & Automated Settlement Offer
+- Filing Deadline: May 15 (or 30 days after TCAD notice mailing)
+- Ratio Rule: 100% Jan 1 Market Value; post-2022 Austin price corrections make market-sale comps especially powerful in Travis County.
+- Evidence Strategy: Because Austin neighborhoods experienced sharp price adjustments after the 2022 peak, closed MLS comps from Q4–Q1 adjusted for time and lot size frequently sit 8%–16% below TCAD mass-appraisal land tables. Always separate Land Value errors from Improvement depreciation.
+- Worksheet: https://fiscalvivienda.com/appealdesk/travis-county-tx-property-tax-appeal.html
+
+### Collin County, Texas (`TX`)
+- Cities: Plano, Frisco, McKinney, Allen, Wylie, Prosper, Celina
+- Effective Tax Rate: 1.69% | Homestead Exemption: $100,000
+- Assessor / Board: Collin Central Appraisal District (CCAD) / Collin County Appraisal Review Board
+- Protest Form & Portal: Texas Comptroller Form 50-132 via CCAD Online Protest Portal
+- Filing Deadline: May 15 (or 30 days from CCAD Notice postmark)
+- Ratio Rule: 100% Market Value; high tract-builder uniformity in Frisco/McKinney/Plano makes §41.43 unequal-appraisal grids ideal.
+- Evidence Strategy: Subdivisions in Frisco, Plano, and McKinney have dozens of identical builder floor plans. Pull 5–7 same-builder neighbors within 0.5 miles whose appraised $/sq.ft. (after adjusting for pools/3-car garages) is lower than yours — CCAD appraisers routinely match the median equity $/sq.ft.
+- Worksheet: https://fiscalvivienda.com/appealdesk/collin-county-tx-property-tax-appeal.html
+
+### Bexar County, Texas (`TX`)
+- Cities: San Antonio, New Braunfels (part), Converse, Schertz, Alamo Heights, Helotes
+- Effective Tax Rate: 1.84% | Homestead Exemption: $100,000
+- Assessor / Board: Bexar Appraisal District (BCAD) / Bexar Appraisal Review Board
+- Protest Form & Portal: Texas Comptroller Form 50-132 via BCAD Online Services Portal
+- Filing Deadline: May 15 (or 30 days after BCAD Notice mailing)
+- Ratio Rule: 100% Jan 1 Market Value; expansive foundation movement & clay-soil cracks across San Antonio are high-impact condition deductions.
+- Evidence Strategy: Document foundation settling, roof age, and greenbelt/drainage-easement lot restrictions with timestamped photos and itemized repair bids — BCAD deducts documented cure costs dollar-for-dollar from clean neighborhood comps.
+- Worksheet: https://fiscalvivienda.com/appealdesk/bexar-county-tx-property-tax-appeal.html
+
+### Miami-Dade County, Florida (`FL`)
+- Cities: Miami, Miami Beach, Coral Gables, Hialeah, Doral, Kendall, Aventura, Homestead
+- Effective Tax Rate: 0.92% | Homestead Exemption: $50,000
+- Assessor / Board: Miami-Dade Office of the Property Appraiser (MDPA) / Miami-Dade Value Adjustment Board (VAB)
+- Protest Form & Portal: Florida DOR Form DR-486 (Petition to the Value Adjustment Board) via Miami-Dade Clerk VAB Online Filing ($15 non-refundable petition fee)
+- Filing Deadline: Strict 25 calendar days after August TRIM Notice mailing (typically mid-September)
+- Ratio Rule: January 1 Just/Market Value less ~15% 'Eighth Criterion' cost-of-sale adjustment in Florida!
+- Evidence Strategy: Under Florida Statute §193.011(8), county appraisers generally deduct ~15% from gross closed sale prices for costs of sale to reach 'Just Value'. If your condo or single-family home faces special HOA structural reserve assessments (post-Surfside milestone inspections) or soaring flood/wind insurance, present closed unit sales in your exact building.
+- Worksheet: https://fiscalvivienda.com/appealdesk/miami-dade-county-fl-property-tax-appeal.html
+
+### Broward County, Florida (`FL`)
+- Cities: Fort Lauderdale, Hollywood, Pembroke Pines, Miramar, Coral Springs, Pompano Beach, Weston
+- Effective Tax Rate: 1.01% | Homestead Exemption: $50,000
+- Assessor / Board: Broward County Property Appraiser (BCPA) / Broward County Value Adjustment Board (VAB)
+- Protest Form & Portal: Florida DOR Form DR-486 via Broward VAB Axia Online Petition Portal
+- Filing Deadline: 25 days after August TRIM Notice mailing (typically September 16–19)
+- Ratio Rule: January 1 Just Value; 3% annual Save Our Homes (SOH) cap on Homestead + SOH Portability up to $500,000!
+- Evidence Strategy: New Broward buyers hit by 'uncapping' in Year 1 after purchase see massive TRIM jumps. Verify both (1) that you filed Homestead Portability (Form DR-501T) if moving from another Florida homestead, and (2) whether Jan 1 closed comps less 15% §193.011(8) adjustment sit below BCPA's Market Value.
+- Worksheet: https://fiscalvivienda.com/appealdesk/broward-county-fl-property-tax-appeal.html
+
+### Palm Beach County, Florida (`FL`)
+- Cities: West Palm Beach, Boca Raton, Boynton Beach, Delray Beach, Jupiter, Wellington, Palm Beach Gardens
+- Effective Tax Rate: 0.96% | Homestead Exemption: $50,000
+- Assessor / Board: Palm Beach County Property Appraiser (PBCPA) / Palm Beach County Value Adjustment Board (Clerk of the Circuit Court)
+- Protest Form & Portal: Florida DOR Form DR-486 via Palm Beach Clerk VAB e-Filing System
+- Filing Deadline: 25 days from August TRIM Notice mailing (mid-September)
+- Ratio Rule: January 1 Just Value standard; 3% Homestead SOH cap vs 10% non-homestead school-excluded cap.
+- Evidence Strategy: In gated country-club and HOA communities across Boca Raton, Delray, and Wellington, mandatory equity membership buy-ins distort raw sale prices — isolate pure real-property comparables within your exact subdivision and request an informal PBCPA conference immediately upon receiving your TRIM notice.
+- Worksheet: https://fiscalvivienda.com/appealdesk/palm-beach-county-fl-property-tax-appeal.html
+
+### Cook County, Illinois (`IL`)
+- Cities: Chicago, Evanston, Oak Park, Schaumburg, Orland Park, Arlington Heights, Skokie, Des Plaines
+- Effective Tax Rate: 2.02% | Homestead Exemption: $10,000
+- Assessor / Board: Cook County Assessor's Office (CCAO) / Cook County Board of Review (BOR) & Illinois PTAB
+- Protest Form & Portal: CCAO Online Residential Appeal / Cook County BOR Complaint via cookcountyassessor.com & cookcountyboardofreview.com (Free Online Filing)
+- Filing Deadline: Rolling 30-day windows by Township (38 townships across North, South & City triennials)
+- Ratio Rule: Class 2 residential assessed at 10% of Fair Cash Value before ~3.0163 State Equalization Multiplier; $10,000 EAV Homeowner Exemption.
+- Evidence Strategy: Cook County gives you TWO free shots every year even outside your triennial reassessment: first at the Assessor's Office (CCAO), and second at the Board of Review (BOR)! Winning on 'Lack of Uniformity' (finding 4–6 same-class PINs in your neighborhood code with lower Building Assessed Value per sq.ft.) requires zero appraisal fee.
+- Worksheet: https://fiscalvivienda.com/appealdesk/cook-county-il-property-tax-appeal.html
+
+### DuPage County, Illinois (`IL`)
+- Cities: Naperville, Wheaton, Downers Grove, Elmhurst, Lombard, Glen Ellyn, Hinsdale, Oak Brook
+- Effective Tax Rate: 2.14% | Homestead Exemption: $8,000
+- Assessor / Board: Township Assessor (York, Downers Grove, Naperville, Milton, Lisle, etc.) / DuPage County Board of Review
+- Protest Form & Portal: DuPage Residential Assessment Complaint (PTAX-230) via DuPage County Assessment Appeal Portal
+- Filing Deadline: Strict 30 calendar days after your Township's assessment list is published in local newspaper (Aug–Oct)
+- Ratio Rule: Statutory 33.33% (one-third) of Fair Cash Value based on prior 3-year median sales ratio.
+- Evidence Strategy: Call your Township Assessor's office as soon as assessments publish — township deputies frequently correct finished-basement, bath-count, or equity discrepancies by stipulation before formal DuPage Board of Review hearings.
+- Worksheet: https://fiscalvivienda.com/appealdesk/dupage-county-il-property-tax-appeal.html
+
+### Bergen County, New Jersey (`NJ`)
+- Cities: Hackensack, Paramus, Fort Lee, Ridgewood, Teaneck, Englewood, Fair Lawn, Mahwah, Wyckoff
+- Effective Tax Rate: 2.12% | Homestead Exemption: $0
+- Assessor / Board: Municipal Tax Assessor (70 Bergen Municipalities) / Bergen County Board of Taxation
+- Protest Form & Portal: New Jersey Form A-1 (Petition of Appeal) via NJ County Tax Board Online Appeal Filing System (njappealonline.com)
+- Filing Deadline: April 1 (or May 1 in municipalities undergoing a municipal-wide revaluation/reassessment)
+- Ratio Rule: NJ Chapter 123 Ratio Test: divide your Assessed Value by your town's Director's Average Ratio to find your 'Implied Market Value' as of October 1 of the pretax year!
+- Evidence Strategy: Never compare your raw assessment directly to market value in non-100% Bergen towns! First divide your assessment by your municipality's Chapter 123 ratio — if your assessed-to-true-value ratio exceeds the upper 15% Chapter 123 corridor limit, the Tax Board MUST reduce your assessment to the common level.
+- Worksheet: https://fiscalvivienda.com/appealdesk/bergen-county-nj-property-tax-appeal.html
+
+### Nassau County, New York (`NY`)
+- Cities: Hempstead, Oyster Bay, North Hempstead, Garden City, Great Neck, Levittown, Massapequa, Syosset
+- Effective Tax Rate: 2.18% | Homestead Exemption: $30,000
+- Assessor / Board: Nassau County Department of Assessment / Assessment Review Commission (ARC) & Small Claims Assessment Review (SCAR)
+- Protest Form & Portal: ARC Application for Correction of Assessment ($0 Fee) via Nassau County AROW (Assessment Review On Web — $0 Free Homeowner Filing)
+- Filing Deadline: January 2 – March 1 (often extended to mid-March; verify annual ARC notice)
+- Ratio Rule: Class 1 fractional Level of Assessment (LOA ~0.10%); zero downside risk — ARC cannot raise your assessment for grieving!
+- Evidence Strategy: Nassau County's AROW online tool lets any homeowner grieve in 10 minutes for $0 without paying a firm 50% of savings, and by law ARC cannot increase your taxes for filing. If ARC denies full relief, file a $30 SCAR petition within 30 days of final roll publication.
+- Worksheet: https://fiscalvivienda.com/appealdesk/nassau-county-ny-property-tax-appeal.html
+
+### Fulton County, Georgia (`GA`)
+- Cities: Atlanta, Sandy Springs, Roswell, Johns Creek, Alpharetta, Milton, East Point
+- Effective Tax Rate: 1.04% | Homestead Exemption: $2,000
+- Assessor / Board: Fulton County Board of Assessors / Fulton County Board of Equalization (BOE)
+- Protest Form & Portal: Georgia DOR Form PT-311A (Notice of Appeal) via Fulton County Assessors Online Appeal Portal
+- Filing Deadline: Strict 45 calendar days from the date printed on your Annual Notice of Assessment (typically May–July)
+- Ratio Rule: Assessed at 40% of Fair Market Value; O.C.G.A. §48-5-299(c) 3-YEAR FREEZE!
+- Evidence Strategy: Georgia has one of the best homeowner laws in America: under O.C.G.A. §48-5-299(c), if you appeal to the Fulton County Board of Equalization and attend/participate in your hearing, the resulting value is FROZEN for the current year PLUS the next TWO tax years (even if you only get a $0 'no change' confirmation, blocking hikes for 2 years!).
+- Worksheet: https://fiscalvivienda.com/appealdesk/fulton-county-ga-property-tax-appeal.html
+
+### Franklin County, Ohio (`OH`)
+- Cities: Columbus, Dublin, Westerville, Upper Arlington, Hilliard, Grove City, Gahanna, Worthington
+- Effective Tax Rate: 1.64% | Homestead Exemption: $26,200
+- Assessor / Board: Franklin County Auditor / Franklin County Board of Revision (BOR)
+- Protest Form & Portal: Ohio DTE Form 1 (Complaint Against the Valuation of Real Property) via Franklin County BOR SmartFile Portal
+- Filing Deadline: January 1 – March 31 (strict postmark/e-file deadline for prior tax year)
+- Ratio Rule: Taxed on 35% of Auditor's appraised True Value; recent sexennial/triennial reappraisals jumped Columbus values 25%–40%!
+- Evidence Strategy: Under Ohio law, homeowners get ONE primary BOR filing per 3-year interim period (unless specific exceptions apply), so make your DTE Form 1 count: attach a recent refinance appraisal, recent arm's-length HUD-1/Closing Disclosure, or 3–5 Columbus MLS closed comps adjusted for square footage and finished lower levels.
+- Worksheet: https://fiscalvivienda.com/appealdesk/franklin-county-oh-property-tax-appeal.html
