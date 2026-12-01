@@ -50,7 +50,7 @@
     <div class="pb-5 line-b mb-7 flex flex-wrap items-end justify-between gap-4">
       <div class="max-w-3xl">
         <div class="text-[11px] font-extrabold uppercase tracking-wider text-[#B45309]">
-          MIAMI-DADE OFFICE OF THE PROPERTY APPRAISER (MDPA) · Florida DOR Form DR-486 (Petition to the Value Adjustment Board) · UPDATED 2026-12-01
+          MIAMI-DADE OFFICE OF THE PROPERTY APPRAISER (MDPA) · Florida DOR Form DR-486 (Petition to the Value Adjustment Board) · UPDATED 2026-12-02
         </div>
         <h1 class="font-serif text-3xl sm:text-5xl font-bold mt-1.5 leading-tight">Miami-Dade County, Florida Property Tax Appeal Desk (2026)</h1>
         <p class="text-sm text-slate-600 mt-2">Over-assessed by Miami-Dade Office of the Property Appraiser (MDPA)? Calculate 2026 Miami-Dade County (Miami, Miami Beach, Coral Gables, Hialeah, Doral, Kendall, Aventura, Homestead) protest savings, Miami-Dade Clerk VAB Online Filing ($15 non-refundable petition fee) deadlines, and download your comps worksheet.</p>
@@ -148,7 +148,7 @@
             <div style="font-size:9px; color:#475569; margin-top:2px;">Authority: <strong>Miami-Dade Value Adjustment Board (VAB)</strong> · Portal: Miami-Dade Clerk VAB Online Filing ($15 non-refundable petition fee)</div>
           </div>
           <div style="text-align:right; font-size:8.8px; color:#475569;">
-            <div><strong>PREPARED:</strong> 2026-12-01</div>
+            <div><strong>PREPARED:</strong> 2026-12-02</div>
             <div><strong>DEADLINE:</strong> Strict 25 calendar days after Augu</div>
           </div>
         </div>
@@ -250,6 +250,22 @@
       let activeLabel = '';
       let paddleLoaded = false;
 
+      try {
+        const initParams = new URLSearchParams(window.location.search);
+        if (initParams.get('utm_source') === 'mcp_tool' && window.sessionStorage && !window.sessionStorage.getItem('fv_mcp_hit')) {
+          window.sessionStorage.setItem('fv_mcp_hit', '1');
+          const hitUrl = String(FV_CFG.waitlist_endpoint || '').replace(/\/waitlist$/, '/ref-hit');
+          if (hitUrl) {
+            fetch(hitUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ source: 'mcp_tool', page: window.location.pathname }),
+              keepalive: true
+            }).catch(function() {});
+          }
+        }
+      } catch(e) {}
+
       function ensurePaddle(env, token, cb) {
         if (window.Paddle && paddleLoaded) { cb(); return; }
         const s = document.createElement('script');
@@ -335,7 +351,7 @@
             sku: activeSku,
             email: email,
             lang: FV_CFG.lang || 'es',
-            page: window.location.origin + window.location.pathname
+            page: window.location.origin + window.location.pathname + window.location.search
           })
         })
         .then(function(res) { return res.json().then(function(d) { return { ok: res.ok, data: d }; }); })

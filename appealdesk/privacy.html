@@ -43,7 +43,7 @@
     </div>
   </header>
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
-    <article class="bg-white line-box p-7 sm:p-10 space-y-4 text-sm leading-relaxed text-slate-700"><h1 class='font-serif text-3xl font-bold'>Privacy Policy</h1><p><strong>Updated:</strong> 2026-12-01 · <strong>Publisher:</strong> FiscalVivienda (<a href='https://fiscalvivienda.com/privacidad/' class='underline'>fiscalvivienda.com/privacidad/</a>) · <strong>Contact:</strong> <a href='mailto:contacto@fiscalvivienda.com' class='underline'>contacto@fiscalvivienda.com</a></p><p>AppealDesk is a software suite of FiscalVivienda. All property tax calculations execute 100% locally in your browser without storing parcel addresses or personal financial inputs. Digital checkout and invoicing are processed by our authorized Merchant of Record.</p></article>
+    <article class="bg-white line-box p-7 sm:p-10 space-y-4 text-sm leading-relaxed text-slate-700"><h1 class='font-serif text-3xl font-bold'>Privacy Policy</h1><p><strong>Updated:</strong> 2026-12-02 · <strong>Publisher:</strong> FiscalVivienda (<a href='https://fiscalvivienda.com/privacidad/' class='underline'>fiscalvivienda.com/privacidad/</a>) · <strong>Contact:</strong> <a href='mailto:contacto@fiscalvivienda.com' class='underline'>contacto@fiscalvivienda.com</a></p><p>AppealDesk is a software suite of FiscalVivienda. All property tax calculations execute 100% locally in your browser without storing parcel addresses or personal financial inputs. Digital checkout and invoicing are processed by our authorized Merchant of Record.</p></article>
   </main>
   <footer class="no-print bg-[#0B192C] text-slate-400 text-xs py-10 px-4 sm:px-6 mt-14 border-t border-white/10">
     <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-6 items-start">
@@ -91,6 +91,22 @@
       let activeSku = '';
       let activeLabel = '';
       let paddleLoaded = false;
+
+      try {
+        const initParams = new URLSearchParams(window.location.search);
+        if (initParams.get('utm_source') === 'mcp_tool' && window.sessionStorage && !window.sessionStorage.getItem('fv_mcp_hit')) {
+          window.sessionStorage.setItem('fv_mcp_hit', '1');
+          const hitUrl = String(FV_CFG.waitlist_endpoint || '').replace(/\/waitlist$/, '/ref-hit');
+          if (hitUrl) {
+            fetch(hitUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ source: 'mcp_tool', page: window.location.pathname }),
+              keepalive: true
+            }).catch(function() {});
+          }
+        }
+      } catch(e) {}
 
       function ensurePaddle(env, token, cb) {
         if (window.Paddle && paddleLoaded) { cb(); return; }
@@ -177,7 +193,7 @@
             sku: activeSku,
             email: email,
             lang: FV_CFG.lang || 'es',
-            page: window.location.origin + window.location.pathname
+            page: window.location.origin + window.location.pathname + window.location.search
           })
         })
         .then(function(res) { return res.json().then(function(d) { return { ok: res.ok, data: d }; }); })

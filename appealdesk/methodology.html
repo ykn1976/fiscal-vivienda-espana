@@ -44,7 +44,7 @@
   </header>
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
     <article class="bg-white line-box p-7 sm:p-10 space-y-4 text-sm leading-relaxed text-slate-700"><h1 class="font-serif text-3xl font-bold text-[#0B192C]">Calculation Methodology &amp; County Statutory Sources</h1>
-            <p><strong>Updated:</strong> 2026-12-01 · <strong>Publisher:</strong> FiscalVivienda (<a href="https://fiscalvivienda.com" class="underline">fiscalvivienda.com</a>) · <strong>Contact:</strong> <a href="mailto:contacto@fiscalvivienda.com" class="underline">contacto@fiscalvivienda.com</a></p>
+            <p><strong>Updated:</strong> 2026-12-02 · <strong>Publisher:</strong> FiscalVivienda (<a href="https://fiscalvivienda.com" class="underline">fiscalvivienda.com</a>) · <strong>Contact:</strong> <a href="mailto:contacto@fiscalvivienda.com" class="underline">contacto@fiscalvivienda.com</a></p>
             <p><strong>AppealDesk</strong> (a software product of <strong>FiscalVivienda</strong>) maintains deterministic mathematical profiles exclusively for <strong>15 major US assessment jurisdictions</strong>: Harris, Dallas, Tarrant, Travis, Collin, and Bexar Counties (Texas Tax Code §23.23 &amp; §41.43, Comptroller Form 50-132); Miami-Dade, Broward, and Palm Beach Counties (Florida Stat. §193.011 &amp; DOR Form DR-486); Cook and DuPage Counties (35 ILCS 200/); Bergen County NJ (N.J.S.A. 54:3-21 &amp; Chapter 123 Ratio); Nassau County NY (RPTL §524 &amp; ARC); Fulton County GA (O.C.G.A. §48-5-299(c) 3-year freeze); and Franklin County OH (ORC §5715.19 &amp; DTE Form 1).</p>
             <p>Effective tax rates benchmark US Census Bureau ACS 5-Year median real estate tax ratios and can be overridden with the exact combined millage rate printed on your parcel bill.</p></article>
   </main>
@@ -94,6 +94,22 @@
       let activeSku = '';
       let activeLabel = '';
       let paddleLoaded = false;
+
+      try {
+        const initParams = new URLSearchParams(window.location.search);
+        if (initParams.get('utm_source') === 'mcp_tool' && window.sessionStorage && !window.sessionStorage.getItem('fv_mcp_hit')) {
+          window.sessionStorage.setItem('fv_mcp_hit', '1');
+          const hitUrl = String(FV_CFG.waitlist_endpoint || '').replace(/\/waitlist$/, '/ref-hit');
+          if (hitUrl) {
+            fetch(hitUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ source: 'mcp_tool', page: window.location.pathname }),
+              keepalive: true
+            }).catch(function() {});
+          }
+        }
+      } catch(e) {}
 
       function ensurePaddle(env, token, cb) {
         if (window.Paddle && paddleLoaded) { cb(); return; }
@@ -180,7 +196,7 @@
             sku: activeSku,
             email: email,
             lang: FV_CFG.lang || 'es',
-            page: window.location.origin + window.location.pathname
+            page: window.location.origin + window.location.pathname + window.location.search
           })
         })
         .then(function(res) { return res.json().then(function(d) { return { ok: res.ok, data: d }; }); })

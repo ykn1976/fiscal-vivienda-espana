@@ -44,7 +44,7 @@
   </header>
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
     <article class="bg-white line-box p-7 sm:p-10 space-y-4 text-sm leading-relaxed text-slate-700"><h1 class="font-serif text-3xl font-bold text-[#0B192C]">14-Day Refund &amp; Cancellation Policy</h1>
-            <p><strong>Updated:</strong> 2026-12-01 · <strong>Publisher:</strong> FiscalVivienda (<a href="https://fiscalvivienda.com" class="underline">fiscalvivienda.com</a>) · <strong>Billing Support:</strong> <a href="mailto:contacto@fiscalvivienda.com" class="underline font-semibold">contacto@fiscalvivienda.com</a></p>
+            <p><strong>Updated:</strong> 2026-12-02 · <strong>Publisher:</strong> FiscalVivienda (<a href="https://fiscalvivienda.com" class="underline">fiscalvivienda.com</a>) · <strong>Billing Support:</strong> <a href="mailto:contacto@fiscalvivienda.com" class="underline font-semibold">contacto@fiscalvivienda.com</a></p>
             <p><strong>14-Day Full Refund Guarantee:</strong> Every digital template kit or annual software license purchased on <strong>fiscalvivienda.com</strong> (including <em>AppealDesk</em> at <code>fiscalvivienda.com/appealdesk/</code>, <em>Casa Calendario</em>, and <em>Widget Marca Blanca</em>) is covered by an unconditional <strong>14-calendar-day money-back guarantee</strong> from the date of purchase, no questions asked.</p>
             <p><strong>Subscription Cancellation:</strong> Annual or monthly software licenses may be cancelled anytime in 1 click via the receipt link issued by our Merchant of Record or by emailing <a href="mailto:contacto@fiscalvivienda.com" class="underline">contacto@fiscalvivienda.com</a>.</p></article>
   </main>
@@ -94,6 +94,22 @@
       let activeSku = '';
       let activeLabel = '';
       let paddleLoaded = false;
+
+      try {
+        const initParams = new URLSearchParams(window.location.search);
+        if (initParams.get('utm_source') === 'mcp_tool' && window.sessionStorage && !window.sessionStorage.getItem('fv_mcp_hit')) {
+          window.sessionStorage.setItem('fv_mcp_hit', '1');
+          const hitUrl = String(FV_CFG.waitlist_endpoint || '').replace(/\/waitlist$/, '/ref-hit');
+          if (hitUrl) {
+            fetch(hitUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ source: 'mcp_tool', page: window.location.pathname }),
+              keepalive: true
+            }).catch(function() {});
+          }
+        }
+      } catch(e) {}
 
       function ensurePaddle(env, token, cb) {
         if (window.Paddle && paddleLoaded) { cb(); return; }
@@ -180,7 +196,7 @@
             sku: activeSku,
             email: email,
             lang: FV_CFG.lang || 'es',
-            page: window.location.origin + window.location.pathname
+            page: window.location.origin + window.location.pathname + window.location.search
           })
         })
         .then(function(res) { return res.json().then(function(d) { return { ok: res.ok, data: d }; }); })
