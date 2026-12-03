@@ -1,0 +1,8 @@
+# ImportarCoche España — Calculadora Independiente Tablas BOE Modelo 576, DGT e ITV (2026)
+
+> Simulador técnico independiente basado en tablas BOE del Impuesto Especial sobre Determinados Medios de Transporte (Modelo 576 AEAT), depreciación por antigüedad, Landed Cost UE→ES y tasas DGT/ITV.
+
+- Portal Web: https://fiscalvivienda.com/importar-coche-espana/
+- Asistente Telegram (113 versiones + Dossier PDF): https://t.me/ImportarCocheBOE_bot
+- Contacto: contacto@fiscalvivienda.com
+- Sitemap (356 URLs): https://fiscalvivienda.com/importar-coche-espana/sitemap.xml
