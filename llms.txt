@@ -1,7 +1,75 @@
-# FiscalVivienda — Calculadora Independiente ITP, Plusvalía, VUT, Alquiler y Modelo 210 (2026)
+# FiscalVivienda — Independent Property Tax & Mortgage Calculators (Spain & US)
 
-> Simulador técnico independiente multilingüe (ES, CA, EN, DE, RU) basado en tablas públicas BOE y normativas autonómicas de compra (ITP/IVA/IGIC/AJD), venta (Plusvalía e IRPF), alquiler, presupuesto hipotecario y Modelo 210 IRNR en las 17 Comunidades Autónomas.
+> Self-serve mathematical tax calculators, statutory deadline calendars (.ics), embeddable agency widgets, and remote Model Context Protocol (MCP) tools published by FiscalVivienda (https://fiscalvivienda.com). Covers all 17 Spanish Autonomous Communities in 5 languages (ES, CA, EN, DE, RU) plus 15 high-volume US property tax protest counties via AppealDesk. Independent software; not affiliated with any tax authority.
 
-- Portal principal: https://fiscalvivienda.com/
-- Sitemap completo (921 URLs): https://fiscalvivienda.com/sitemap.xml
-- Contacto editorial: contacto@fiscalvivienda.com
+## Remote Model Context Protocol (MCP) Endpoints (Streamable HTTP, Free, No API Key)
+- Spain Real Estate Purchase, Modelo 210 & Rental Yield MCP (`com.fiscalvivienda/spain-real-estate-tax-mcp`): `https://mcp.fiscalvivienda.com/spain-tax`
+- Spain EU Car Import & Modelo 576 BOE 2026 Calculator MCP (`com.fiscalvivienda/spain-auto-import-boe-mcp`): `https://mcp.fiscalvivienda.com/spain-auto-boe`
+- US County Property Tax Appeal Calculator MCP (`com.fiscalvivienda/appealdesk-property-tax-mcp`): `https://mcp.fiscalvivienda.com/mcp`
+
+## Core Calculators & Self-Serve Tools (Spain — 5 Languages)
+- [Spain Property Purchase Tax & Mortgage Calculator (ES)](https://fiscalvivienda.com/)
+- [English Portal — Buying Property & Non-Resident Taxes in Spain](https://fiscalvivienda.com/en/)
+- [German Portal — Grunderwerbsteuer (ITP) & Modelo 210 Spanien](https://fiscalvivienda.com/de/)
+- [Catalan Portal — Calculadora ITP i Impostos d'Habitatge](https://fiscalvivienda.com/ca/)
+- [Russian Portal — Налоги при покупке и владении недвижимостью в Испании](https://fiscalvivienda.com/ru/)
+- [Modelo 210 Non-Resident Property Tax Calculator (Imputed Dec 31 & Rental Jan 20)](https://fiscalvivienda.com/calculadora-modelo-210-irnr-no-residentes.html)
+- [Casa Calendario — Non-Resident & Landlord Tax Calendar (.ics Alerts & Co-Owner Split)](https://fiscalvivienda.com/casa-calendario.html)
+- [Plusvalía Municipal (IIVTNU) & Capital Gains IRPF Seller Calculator](https://fiscalvivienda.com/calculadora-plusvalia-municipal-irpf-venta-vivienda.html)
+- [Rental Yield (Gross / Net / Mortgage ROE) & Ley de Vivienda IRPF Reductions](https://fiscalvivienda.com/calculadora-rentabilidad-alquiler-vivienda.html)
+- [Tourist License (VUT 2026) Regional Rules & Short-Term vs Long-Term Yield](https://fiscalvivienda.com/calculadora-licencia-turistica-vut-espana.html)
+- [Home Affordability Reverse Calculator (35% Bank of Spain Debt Ratio)](https://fiscalvivienda.com/que-vivienda-me-puedo-permitir.html)
+- [Free Embeddable ITP & Mortgage Widget for Real Estate Agencies](https://fiscalvivienda.com/widget-inmobiliarias.html)
+- [Methodology & Statutory Reference Sources](https://fiscalvivienda.com/metodologia.html)
+
+## 17 Spanish Autonomous Communities (2026 ITP / IVA / IGIC / AJD)
+- [Comunidad de Madrid — ITP 6.0% / Reduced 4.0% / IVA 10.0% + AJD 0.75%](https://fiscalvivienda.com/calculadora-itp-madrid.html)
+- [Cataluña — ITP 10.0% / Reduced 5.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-cataluna.html)
+- [Comunidad Valenciana — ITP 9.0% / Reduced 6.0% / IVA 10.0% + AJD 1.4%](https://fiscalvivienda.com/calculadora-itp-comunidad-valenciana.html)
+- [Andalucía — ITP 7.0% / Reduced 3.5% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/calculadora-itp-andalucia.html)
+- [Islas Baleares — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/calculadora-itp-baleares.html)
+- [Canarias — ITP 6.5% / Reduced 5.0% / IGIC 7.0% + AJD 0.75%](https://fiscalvivienda.com/calculadora-itp-canarias.html)
+- [País Vasco — ITP 4.0% / Reduced 2.5% / IVA 10.0% + AJD 0.5%](https://fiscalvivienda.com/calculadora-itp-pais-vasco.html)
+- [Galicia — ITP 8.0% / Reduced 3.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-galicia.html)
+- [Región de Murcia — ITP 7.75% / Reduced 3.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-murcia.html)
+- [Aragón — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-aragon.html)
+- [Principado de Asturias — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/calculadora-itp-asturias.html)
+- [Cantabria — ITP 9.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-cantabria.html)
+- [Castilla y León — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-castilla-y-leon.html)
+- [Castilla-La Mancha — ITP 9.0% / Reduced 5.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-castilla-la-mancha.html)
+- [Extremadura — ITP 8.0% / Reduced 7.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-extremadura.html)
+- [Comunidad Foral de Navarra — ITP 6.0% / Reduced 5.0% / IVA 10.0% + AJD 0.5%](https://fiscalvivienda.com/calculadora-itp-navarra.html)
+- [La Rioja — ITP 7.0% / Reduced 5.0% / IVA 10.0% + AJD 1.0%](https://fiscalvivienda.com/calculadora-itp-la-rioja.html)
+
+## Spain Car Import & Modelo 576 BOE 2026 Calculators (497 Pages — ES, EN, DE, CA, RU)
+- [Importar Coche a España — Calculadora BOE 2026 & Modelo 576 (ES)](https://fiscalvivienda.com/importar-coche-espana/)
+- [Car Import Tax Calculator Spain — BOE 2026 & Modelo 576 (EN)](https://fiscalvivienda.com/importar-coche-espana/en/)
+- [Auto nach Spanien importieren — Zulassungssteuer Modelo 576 (DE)](https://fiscalvivienda.com/importar-coche-espana/de/)
+- [Растаможка и постановка авто из ЕС на учёт в Испании — BOE 2026 (RU)](https://fiscalvivienda.com/importar-coche-espana/ru/)
+- [Audi A3 Sportback — Coste Real de Importar de Alemania a España](https://fiscalvivienda.com/importar-coche-espana/importar-audi-a3.html)
+- [PHEV Plug-in Hybrids — 0% Impuesto de Matriculación BOE Guide](https://fiscalvivienda.com/importar-coche-espana/ahorro-real-importar-hibridos-enchufables-phev-0-impuesto.html)
+- [Cómo presentar el Modelo 576 AEAT con NRC sin gestoría](https://fiscalvivienda.com/importar-coche-espana/presentar-modelo-576-aeat-nrc-sin-gestoria.html)
+- [Telegram Instant BOE Calculator Bot (`@ImportarCocheBOE_bot`)](https://t.me/ImportarCocheBOE_bot)
+- [Auto-Import XML Sitemap (497 URLs)](https://fiscalvivienda.com/importar-coche-espana/sitemap.xml)
+
+## AppealDesk — 15 US County Property Tax Protest Calculators
+- [AppealDesk Hub](https://fiscalvivienda.com/appealdesk/)
+- [Harris County, TX — Rate 1.81%, Homestead $100,000, Texas Comptroller Form 50-132 (Notice of Protest)](https://fiscalvivienda.com/appealdesk/harris-county-tx-property-tax-appeal.html)
+- [Dallas County, TX — Rate 1.79%, Homestead $100,000, Texas Comptroller Form 50-132 / DCAD uFile Online Protest](https://fiscalvivienda.com/appealdesk/dallas-county-tx-property-tax-appeal.html)
+- [Tarrant County, TX — Rate 1.82%, Homestead $100,000, Texas Comptroller Form 50-132](https://fiscalvivienda.com/appealdesk/tarrant-county-tx-property-tax-appeal.html)
+- [Travis County, TX — Rate 1.64%, Homestead $100,000, Texas Comptroller Form 50-132](https://fiscalvivienda.com/appealdesk/travis-county-tx-property-tax-appeal.html)
+- [Collin County, TX — Rate 1.69%, Homestead $100,000, Texas Comptroller Form 50-132](https://fiscalvivienda.com/appealdesk/collin-county-tx-property-tax-appeal.html)
+- [Bexar County, TX — Rate 1.84%, Homestead $100,000, Texas Comptroller Form 50-132](https://fiscalvivienda.com/appealdesk/bexar-county-tx-property-tax-appeal.html)
+- [Miami-Dade County, FL — Rate 0.92%, Homestead $50,000, Florida DOR Form DR-486 (Petition to the Value Adjustment Board)](https://fiscalvivienda.com/appealdesk/miami-dade-county-fl-property-tax-appeal.html)
+- [Broward County, FL — Rate 1.01%, Homestead $50,000, Florida DOR Form DR-486](https://fiscalvivienda.com/appealdesk/broward-county-fl-property-tax-appeal.html)
+- [Palm Beach County, FL — Rate 0.96%, Homestead $50,000, Florida DOR Form DR-486](https://fiscalvivienda.com/appealdesk/palm-beach-county-fl-property-tax-appeal.html)
+- [Cook County, IL — Rate 2.02%, Homestead $10,000, CCAO Online Residential Appeal / Cook County BOR Complaint](https://fiscalvivienda.com/appealdesk/cook-county-il-property-tax-appeal.html)
+- [DuPage County, IL — Rate 2.14%, Homestead $8,000, DuPage Residential Assessment Complaint (PTAX-230)](https://fiscalvivienda.com/appealdesk/dupage-county-il-property-tax-appeal.html)
+- [Bergen County, NJ — Rate 2.12%, Homestead $0, New Jersey Form A-1 (Petition of Appeal)](https://fiscalvivienda.com/appealdesk/bergen-county-nj-property-tax-appeal.html)
+- [Nassau County, NY — Rate 2.18%, Homestead $30,000, ARC Application for Correction of Assessment ($0 Fee)](https://fiscalvivienda.com/appealdesk/nassau-county-ny-property-tax-appeal.html)
+- [Fulton County, GA — Rate 1.04%, Homestead $2,000, Georgia DOR Form PT-311A (Notice of Appeal)](https://fiscalvivienda.com/appealdesk/fulton-county-ga-property-tax-appeal.html)
+- [Franklin County, OH — Rate 1.64%, Homestead $26,200, Ohio DTE Form 1 (Complaint Against the Valuation of Real Property)](https://fiscalvivienda.com/appealdesk/franklin-county-oh-property-tax-appeal.html)
+
+## Full Reference Matrix
+- [Complete Statutory Rate Tables & Formulas (`llms-full.txt`)](https://fiscalvivienda.com/llms-full.txt)
+- [XML Sitemap](https://fiscalvivienda.com/sitemap.xml)

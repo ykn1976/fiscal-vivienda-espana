@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://fiscalvivienda.com/sitemap.xml
+Sitemap: https://fiscalvivienda.com/importar-coche-espana/sitemap.xml

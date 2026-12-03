@@ -4,6 +4,7 @@
 
 ## Remote Model Context Protocol (MCP) Endpoints (Streamable HTTP, Free, No API Key)
 - Spain Real Estate Purchase, Modelo 210 & Rental Yield MCP (`com.fiscalvivienda/spain-real-estate-tax-mcp`): `https://mcp.fiscalvivienda.com/spain-tax`
+- Spain EU Car Import & Modelo 576 BOE 2026 Calculator MCP (`com.fiscalvivienda/spain-auto-import-boe-mcp`): `https://mcp.fiscalvivienda.com/spain-auto-boe`
 - US County Property Tax Appeal Calculator MCP (`com.fiscalvivienda/appealdesk-property-tax-mcp`): `https://mcp.fiscalvivienda.com/mcp`
 
 ## Core Calculators & Self-Serve Tools (Spain — 5 Languages)
@@ -40,6 +41,17 @@
 - [Comunidad Foral de Navarra — ITP 6.0% / Reduced 5.0% / IVA 10.0% + AJD 0.5%](https://fiscalvivienda.com/calculadora-itp-navarra.html)
 - [La Rioja — ITP 7.0% / Reduced 5.0% / IVA 10.0% + AJD 1.0%](https://fiscalvivienda.com/calculadora-itp-la-rioja.html)
 
+## Spain Car Import & Modelo 576 BOE 2026 Calculators (497 Pages — ES, EN, DE, CA, RU)
+- [Importar Coche a España — Calculadora BOE 2026 & Modelo 576 (ES)](https://fiscalvivienda.com/importar-coche-espana/)
+- [Car Import Tax Calculator Spain — BOE 2026 & Modelo 576 (EN)](https://fiscalvivienda.com/importar-coche-espana/en/)
+- [Auto nach Spanien importieren — Zulassungssteuer Modelo 576 (DE)](https://fiscalvivienda.com/importar-coche-espana/de/)
+- [Растаможка и постановка авто из ЕС на учёт в Испании — BOE 2026 (RU)](https://fiscalvivienda.com/importar-coche-espana/ru/)
+- [Audi A3 Sportback — Coste Real de Importar de Alemania a España](https://fiscalvivienda.com/importar-coche-espana/importar-audi-a3.html)
+- [PHEV Plug-in Hybrids — 0% Impuesto de Matriculación BOE Guide](https://fiscalvivienda.com/importar-coche-espana/ahorro-real-importar-hibridos-enchufables-phev-0-impuesto.html)
+- [Cómo presentar el Modelo 576 AEAT con NRC sin gestoría](https://fiscalvivienda.com/importar-coche-espana/presentar-modelo-576-aeat-nrc-sin-gestoria.html)
+- [Telegram Instant BOE Calculator Bot (`@ImportarCocheBOE_bot`)](https://t.me/ImportarCocheBOE_bot)
+- [Auto-Import XML Sitemap (497 URLs)](https://fiscalvivienda.com/importar-coche-espana/sitemap.xml)
+
 ## AppealDesk — 15 US County Property Tax Protest Calculators
 - [AppealDesk Hub](https://fiscalvivienda.com/appealdesk/)
 - [Harris County, TX — Rate 1.81%, Homestead $100,000, Texas Comptroller Form 50-132 (Notice of Protest)](https://fiscalvivienda.com/appealdesk/harris-county-tx-property-tax-appeal.html)
@@ -64,7 +76,7 @@
 
 ---
 
-## Detailed 2026 Spanish Regional Property Tax Reference (Updated 2026-12-02)
+## Detailed 2026 Spanish Regional Property Tax Reference (Updated 2026-12-03)
 
 ### Comunidad de Madrid (`madrid`)
 - General Resale ITP: 6.0% (Flat 6.0%)
