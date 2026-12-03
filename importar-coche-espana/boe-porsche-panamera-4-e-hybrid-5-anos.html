@@ -34,7 +34,7 @@
     }
   </style>
 </head>
-<body class="antialiased">
+<body class="antialiased pb-16 md:pb-0">
 
   <header class="no-print bg-[#0C1829] text-white border-b border-white/15">
     <div class="max-w-6xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
@@ -176,7 +176,7 @@
             <div class="text-xs text-amber-300 font-semibold mb-2">
               ⚡ ¿Quiere el Dossier PDF A4 (2 págs) + Guía NRC para ahorrarse 450 € de gestoría?
             </div>
-            <a id="tgDeepLink" href="https://t.me/ImportarCocheBOE_bot?start=calc_112000_5_49" target="_blank" rel="noopener" class="block w-full text-center bg-[#D97706] hover:bg-amber-500 text-[#0C1829] font-extrabold text-xs sm:text-sm uppercase tracking-[0.1em] py-4 px-5 transition">
+            <a id="tgDeepLink" href="https://t.me/ImportarCocheBOE_bot?start=web_boe-porsche-panamera-4-e-hybrid-5-an" target="_blank" rel="noopener" class="block w-full text-center bg-[#D97706] hover:bg-amber-500 text-[#0C1829] font-extrabold text-xs sm:text-sm uppercase tracking-[0.1em] py-4 px-5 transition">
               📲 Descargar Expediente en Telegram (@ImportarCocheBOE_bot) →
             </a>
             <p class="text-[11px] text-slate-400 mt-2 text-center">
@@ -186,6 +186,38 @@
         </div>
       </div>
     </div>
+
+    
+    <!-- AGY_PILLAR_VIDEO_START -->
+    <section class="no-print mt-10 bg-white line-box p-6 sm:p-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#D97706]">GUÍA EN VÍDEO PASO A PASO · TABLAS BOE 2026</span>
+          <h2 id="agyPillarTitle" class="font-serif text-2xl sm:text-3xl font-bold text-[#0C1829] mt-1">BMW 330e de Alemania a España: cómo pagar 0 € en Hacienda (30.445 €)</h2>
+        </div>
+        <a href="https://t.me/ImportarCocheBOE_bot?start=web_boe-porsche-panamera-4-e-hybrid-5-an" target="_blank" rel="noopener" class="px-4 py-2.5 bg-[#0C1829] hover:bg-[#D97706] hover:text-[#0C1829] text-white text-xs font-extrabold uppercase tracking-wider transition">
+          📲 Calcular Tu Coche en Telegram (Gratis) →
+        </a>
+      </div>
+      
+      <div class="relative w-full overflow-hidden bg-[#0C1829] border border-slate-300" style="padding-top: 56.25%;">
+        <iframe
+          id="agyPillarIframe"
+          src="https://www.youtube-nocookie.com/embed/crqP7_NOUb8?rel=0"
+          title="BMW 330e de Alemania a España: cómo pagar 0 € en Hacienda (30.445 €)"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          class="absolute inset-0 w-full h-full border-0"
+        ></iframe>
+      </div>
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+        <span>Desglose matemático real: Modelo 576 AEAT, depreciación por antigüedad, ITV, DGT y transporte asegurado.</span>
+        <a href="https://www.youtube.com/@MotorChollosES" target="_blank" rel="noopener" class="font-bold text-[#0C1829] underline hover:text-[#D97706]">Ver más análisis en @MotorChollosES ↗</a>
+      </div>
+      
+    </section>
+    <!-- AGY_PILLAR_VIDEO_END -->
 
     <!-- VIN AUDIT & HISTORY CHECK CARD -->
     <section class="mt-10 bg-white line-box p-6 sm:p-7">
@@ -406,7 +438,7 @@
       document.getElementById('sc1Out').textContent = fmt(price + tot + 700);
       document.getElementById('sc2Out').textContent = fmt(price + tot + 950);
       document.getElementById('sc3Out').textContent = fmt(price + tot + 1700);
-      document.getElementById('tgDeepLink').href = `https://t.me/ImportarCocheBOE_bot?start=calc_${boe}_${age}_${co2}_${price}`;
+      const _wUrl = `https://t.me/ImportarCocheBOE_bot?start=webcalc_${boe}_${age}_${co2}_${price}_boe-porsche-panamera-4-e-hybrid-5-an`; document.getElementById('tgDeepLink').href = _wUrl; if(document.getElementById('tgStickyMobileLink')) document.getElementById('tgStickyMobileLink').href = _wUrl;
 
       const pBoe = document.getElementById('pCarBoe');
       if (pBoe) {
@@ -421,5 +453,13 @@
     }
     recalc();
   </script>
+
+  <!-- AGY_MOBILE_STICKY_START -->
+  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-4 py-2.5 shadow-2xl">
+    <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_boe-porsche-panamera-4-e-hybrid-5-an" target="_blank" rel="noopener" class="block w-full text-center bg-[#D97706] text-[#0C1829] font-extrabold text-xs uppercase tracking-wider py-3 px-4">
+      📲 Abrir este cálculo en Telegram (Gratis) →
+    </a>
+  </div>
+  <!-- AGY_MOBILE_STICKY_END -->
 </body>
 </html>

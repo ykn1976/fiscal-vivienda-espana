@@ -30,7 +30,7 @@
   </style>
 
 </head>
-<body class="antialiased">
+<body class="antialiased pb-16 md:pb-0">
   <header class="no-print bg-[#0C1829] text-white border-b border-white/15">
     <div class="max-w-6xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
       <a href="https://fiscalvivienda.com/importar-coche-espana/ru/" class="flex items-center gap-3">
@@ -162,7 +162,7 @@
 
           <div class="mt-6 pt-5 border-t border-white/15 space-y-2.5">
             <div class="text-xs text-amber-300 font-semibold">⚡ Нужна пошаговая инструкция без хестории (-450 €) + двуязычный договор и шпаргалка торга?</div>
-            <a id="tgDeepLink" href="https://t.me/ImportarCocheBOE_bot" target="_blank" rel="noopener" class="block w-full text-center bg-[#D97706] hover:bg-amber-500 text-[#0C1829] font-extrabold text-xs uppercase tracking-[0.08em] py-4 px-5 transition">
+            <a id="tgDeepLink" href="https://t.me/ImportarCocheBOE_bot?start=web_audi-q5" target="_blank" rel="noopener" class="block w-full text-center bg-[#D97706] hover:bg-amber-500 text-[#0C1829] font-extrabold text-xs uppercase tracking-[0.08em] py-4 px-5 transition">
               📲 Открыть готовый расчёт в @ImportarCocheBOE_bot →
             </a>
             <button type="button" onclick="window.print()" class="block w-full text-center bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-xs uppercase tracking-wider py-3 px-4 transition">
@@ -271,7 +271,39 @@
       </div>
     </div>
   </section>
-  <footer class="no-print bg-[#0C1829] text-slate-400 text-xs py-8 px-6 mt-12 border-t border-white/10">
+  
+    <!-- AGY_PILLAR_VIDEO_START -->
+    <section class="no-print mt-10 bg-white line-box p-6 sm:p-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-[#D97706]">GUÍA EN VÍDEO PASO A PASO · TABLAS BOE 2026</span>
+          <h2 id="agyPillarTitle" class="font-serif text-2xl sm:text-3xl font-bold text-[#0C1829] mt-1">Mercedes GLC 220d vs 300de de Alemania a España: coste real y trampa de llantas (38.749 €)</h2>
+        </div>
+        <a href="https://t.me/ImportarCocheBOE_bot?start=web_audi-q5" target="_blank" rel="noopener" class="px-4 py-2.5 bg-[#0C1829] hover:bg-[#D97706] hover:text-[#0C1829] text-white text-xs font-extrabold uppercase tracking-wider transition">
+          📲 Calcular Tu Coche en Telegram (Gratis) →
+        </a>
+      </div>
+      
+      <div class="relative w-full overflow-hidden bg-[#0C1829] border border-slate-300" style="padding-top: 56.25%;">
+        <iframe
+          id="agyPillarIframe"
+          src="https://www.youtube-nocookie.com/embed/Lw3DOUAvEh0?rel=0"
+          title="Mercedes GLC 220d vs 300de de Alemania a España: coste real y trampa de llantas (38.749 €)"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          class="absolute inset-0 w-full h-full border-0"
+        ></iframe>
+      </div>
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+        <span>Desglose matemático real: Modelo 576 AEAT, depreciación por antigüedad, ITV, DGT y transporte asegurado.</span>
+        <a href="https://www.youtube.com/@MotorChollosES" target="_blank" rel="noopener" class="font-bold text-[#0C1829] underline hover:text-[#D97706]">Ver más análisis en @MotorChollosES ↗</a>
+      </div>
+      
+    </section>
+    <!-- AGY_PILLAR_VIDEO_END -->
+
+    <footer class="no-print bg-[#0C1829] text-slate-400 text-xs py-8 px-6 mt-12 border-t border-white/10">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between gap-3">
       <div>Прозрачность: независимый информационный симулятор (не является госорганом AEAT или DGT). Внешние ссылки проверки VIN и кредитов могут быть партнёрскими без доплаты для вас.</div>
       <div class="flex flex-wrap gap-4 shrink-0">
@@ -347,7 +379,7 @@
       document.getElementById('sc1Out').textContent = fmt(price + tot + 700);
       document.getElementById('sc2Out').textContent = fmt(price + tot + 950);
       document.getElementById('sc3Out').textContent = fmt(price + tot + 1700);
-      document.getElementById('tgDeepLink').href = `https://t.me/ImportarCocheBOE_bot?start=calc_${boe}_${age}_${co2}_${price}`;
+      const _wUrl = `https://t.me/ImportarCocheBOE_bot?start=webcalc_${boe}_${age}_${co2}_${price}_audi-q5`; document.getElementById('tgDeepLink').href = _wUrl; if(document.getElementById('tgStickyMobileLink')) document.getElementById('tgStickyMobileLink').href = _wUrl;
 
       // Populate Localized A4 Print Memorandum
       document.getElementById('pCarBoe').textContent = fmt(boe);
@@ -363,5 +395,13 @@
     }
     recalc();
   </script>
+
+  <!-- AGY_MOBILE_STICKY_START -->
+  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-4 py-2.5 shadow-2xl">
+    <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_audi-q5" target="_blank" rel="noopener" class="block w-full text-center bg-[#D97706] text-[#0C1829] font-extrabold text-xs uppercase tracking-wider py-3 px-4">
+      📲 Abrir este cálculo en Telegram (Gratis) →
+    </a>
+  </div>
+  <!-- AGY_MOBILE_STICKY_END -->
 </body>
 </html>
