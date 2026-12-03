@@ -107,10 +107,13 @@
   </header>
 
   <main class="max-w-6xl mx-auto px-6 py-10">
-    <section class="bg-white border border-slate-300 p-7 mb-8">
-      <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-red-700">IMPOST RENDA NO RESIDENTS (IRNR) · TERMINI 31 DE DESEMBRE</span>
-      <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Calculadora Model 210 IRNR No Residents a Extremadura (2026)</h1>
-      <p class="text-sm text-slate-600 mt-2 leading-relaxed">Calcula la quota exacta del Model 210 de l&#x27;Agència Tributària per a propietaris no residents a Extremadura: ús propi (1,1% / 2%) o lloguer (19% UE vs 24% extracomunitaris).</p>
+    <section class="bg-white border border-slate-300 p-7 mb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-red-700">IMPOST RENDA NO RESIDENTS (IRNR) · TERMINI 31 DE DESEMBRE</span>
+        <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Calculadora Model 210 IRNR No Residents a Extremadura (2026)</h1>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">Calcula la quota exacta del Model 210 de l&#x27;Agència Tributària per a propietaris no residents a Extremadura: ús propi (1,1% / 2%) o lloguer (19% UE vs 24% extracomunitaris).</p>
+      </div>
+      <div class="shrink-0"><button type="button" data-sku="casa_calendario_49" onclick="window.fvOpenSku('casa_calendario_49', 'Casa Calendari Model 210 (49 €/any)')" class="bg-[#0B1220] hover:bg-[#C87D28] text-white font-extrabold text-xs uppercase tracking-wider py-2.5 px-4 transition">Accés Anticipat (Email) · Casa Calendari Model 210 (49 €/any)</button></div>
     </section>
 
     <div class="grid lg:grid-cols-12 gap-8">
@@ -197,6 +200,7 @@
             <span class="text-slate-300">Data Límit Oficial:</span>
             <strong id="due210Out" class="text-amber-300">31 / 12</strong>
           </div>
+          <button type="button" data-sku="casa_calendario_49" onclick="window.fvOpenSku('casa_calendario_49', 'Casa Calendari Model 210 (49 €/any)')" class="mt-3 block w-full text-center bg-[#F59E0B] hover:bg-amber-400 text-[#0B1220] font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">Accés Anticipat (Email) · Casa Calendari Model 210 (49 €/any)</button>
           <a href="https://fiscalvivienda.com/ca/casa-calendario.html" class="mt-2.5 block w-full text-center bg-white/10 hover:bg-white/20 border border-amber-400/50 text-amber-300 font-bold text-xs py-2.5 px-3 transition">
             📅 Exportar avisos 31/12 i 20/01 al meu calendari (.ics gratis) →
           </a>
@@ -260,15 +264,170 @@
     </div>
   </footer>
 
-  <div class="fixed bottom-0 inset-x-0 z-50 sm:hidden bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
+  <div class="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
     <div>
       <div class="text-[10px] uppercase text-slate-400">Quota Model 210</div>
       <div id="sticky210" class="font-bold text-sm text-[#F59E0B]">0 €</div>
     </div>
-    <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="bg-[#C87D28] text-white font-bold text-[11px] uppercase tracking-wider px-4 py-2.5">
-      Hipoteques 0€ →
-    </a>
+    <button type="button" data-sku="casa_calendario_49" onclick="window.fvOpenSku('casa_calendario_49', '🔔 Avís Llicència 210')" class="bg-[#F59E0B] text-[#0B1220] font-extrabold text-[11px] uppercase tracking-wider px-3.5 py-2.5">Accés Anticipat (Email) · 🔔 Avís Llicència 210</button>
   </div>
+  
+  <div id="fvWaitlistModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+    <div class="bg-white text-[#0B1220] max-w-md w-full p-6 sm:p-7 border-2 border-[#0B1220] shadow-2xl space-y-4">
+      <div class="flex justify-between items-start gap-3">
+        <div>
+          <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#C87D28]">ACCÉS ANTICIPAT · LLISTA D&#x27;ESPERA</div>
+          <h3 class="font-serif text-2xl font-bold mt-0.5">Rebre avís d&#x27;obertura</h3>
+        </div>
+        <button type="button" onclick="window.fvCloseWaitlist()" class="text-xs font-bold uppercase px-2 py-1 border border-slate-300 hover:bg-slate-100">Tancar</button>
+      </div>
+      <div id="fvWaitlistPlanBadge" class="p-2.5 bg-[#F4F1EA] border-l-4 border-[#C87D28] text-xs font-bold"></div>
+      <p class="text-xs text-slate-600 leading-relaxed">Deixeu el vostre correu per rebre avís tan bon punt s&#x27;obrin les llicències:</p>
+      <form onsubmit="return window.fvSubmitWaitlist(event)" class="space-y-3">
+        <input id="fvWaitlistEmail" type="email" required placeholder="vostre@email.com" class="w-full p-3 bg-[#F4F1EA] border border-slate-300 text-xs font-semibold" />
+        <button id="fvWaitlistSubmitBtn" type="submit" class="w-full bg-[#0B1220] hover:bg-[#C87D28] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">Apuntar-me a la Llista d&#x27;Espera →</button>
+      </form>
+      <p class="text-[11px] text-slate-500 leading-snug">Farem servir el vostre email només per avisar-vos de l&#x27;obertura (RGPD, sense spam).</p>
+      <div id="fvWaitlistConfirm" class="hidden p-3 bg-emerald-50 border border-emerald-300 text-emerald-900 text-xs leading-relaxed">✅ Sol·licitud registrada. Us avisarem per correu tan bon punt s&#x27;obrin les llicències.</div>
+      <div id="fvWaitlistError" class="hidden p-3 bg-amber-50 border border-amber-300 text-amber-900 text-xs leading-relaxed">
+        <span>No s&#x27;ha pogut completar l&#x27;enviament directe. Torneu-ho a provar o escriviu a:</span>
+        <a id="fvWaitlistMailFallback" href="mailto:contacto@fiscalvivienda.com" class="underline font-bold">contacto@fiscalvivienda.com</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function() {
+      const FV_CFG = {"lang": "ca", "sandbox_token": "", "live_token": "", "contact": "contacto@fiscalvivienda.com", "waitlist_endpoint": "https://5.222.11.39/waitlist", "labels": {"submit": "Apuntar-me a la Llista d'Espera →", "sending": "Registrant..."}, "skus": {"casa_calendario_49": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "casa_calendario_alquiler_89": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "widget_agencias_29": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "appeal_desk_diy_39": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}, "appeal_desk_pro_99": {"sandbox_price_id": "", "live_price_id": "", "sandbox_url": "", "live_url": ""}}};
+      let activeSku = '';
+      let activeLabel = '';
+      let paddleLoaded = false;
+
+      try {
+        const initParams = new URLSearchParams(window.location.search);
+        if (initParams.get('utm_source') === 'mcp_tool' && window.sessionStorage && !window.sessionStorage.getItem('fv_mcp_hit')) {
+          window.sessionStorage.setItem('fv_mcp_hit', '1');
+          const hitUrl = String(FV_CFG.waitlist_endpoint || '').replace(/\/waitlist$/, '/ref-hit');
+          if (hitUrl) {
+            fetch(hitUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ source: 'mcp_tool', page: window.location.pathname }),
+              keepalive: true
+            }).catch(function() {});
+          }
+        }
+      } catch(e) {}
+
+      function ensurePaddle(env, token, cb) {
+        if (window.Paddle && paddleLoaded) { cb(); return; }
+        const s = document.createElement('script');
+        s.src = 'https://cdn.paddle.com/paddle/v2/paddle.js';
+        s.onload = function() {
+          if (env === 'sandbox') window.Paddle.Environment.set('sandbox');
+          window.Paddle.Initialize({ token: token });
+          paddleLoaded = true;
+          cb();
+        };
+        document.head.appendChild(s);
+      }
+
+      window.fvOpenSku = function(sku, label) {
+        activeSku = sku;
+        activeLabel = label;
+        const item = (FV_CFG.skus && FV_CFG.skus[sku]) || {};
+        const params = new URLSearchParams(window.location.search);
+        const isSandbox = params.get('paddle_sandbox') === '1';
+
+        try {
+          const u = new URL(window.location.href);
+          u.searchParams.set('intent_sku', sku);
+          window.history.replaceState(null, '', u.pathname + u.search);
+        } catch(e) {}
+
+        if (isSandbox) {
+          if (FV_CFG.sandbox_token && item.sandbox_price_id) {
+            ensurePaddle('sandbox', FV_CFG.sandbox_token, function() {
+              window.Paddle.Checkout.open({ items: [{ priceId: item.sandbox_price_id, quantity: 1 }] });
+            });
+            return;
+          }
+          if (item.sandbox_url) { window.location.href = item.sandbox_url; return; }
+        }
+
+        if (FV_CFG.live_token && item.live_price_id) {
+          ensurePaddle('live', FV_CFG.live_token, function() {
+            window.Paddle.Checkout.open({ items: [{ priceId: item.live_price_id, quantity: 1 }] });
+          });
+          return;
+        }
+        if (item.live_url) { window.location.href = item.live_url; return; }
+
+        document.getElementById('fvWaitlistPlanBadge').textContent = label;
+        document.getElementById('fvWaitlistConfirm').classList.add('hidden');
+        document.getElementById('fvWaitlistError').classList.add('hidden');
+        const m = document.getElementById('fvWaitlistModal');
+        m.classList.remove('hidden');
+        m.classList.add('flex');
+        setTimeout(function() { document.getElementById('fvWaitlistEmail').focus(); }, 50);
+      };
+
+      window.fvCloseWaitlist = function() {
+        const m = document.getElementById('fvWaitlistModal');
+        m.classList.add('hidden');
+        m.classList.remove('flex');
+      };
+
+      window.fvSubmitWaitlist = function(ev) {
+        ev.preventDefault();
+        const emailEl = document.getElementById('fvWaitlistEmail');
+        const btn = document.getElementById('fvWaitlistSubmitBtn');
+        const confirmBox = document.getElementById('fvWaitlistConfirm');
+        const errBox = document.getElementById('fvWaitlistError');
+        const email = emailEl.value.trim();
+        if (!email) return false;
+
+        confirmBox.classList.add('hidden');
+        errBox.classList.add('hidden');
+        btn.disabled = true;
+        btn.textContent = (FV_CFG.labels && FV_CFG.labels.sending) || '...';
+
+        const subj = encodeURIComponent('Waitlist Early Access: ' + activeLabel + ' [' + activeSku + ']');
+        const body = encodeURIComponent('Please notify me when this license opens.\n\nPlan: ' + activeLabel + '\nEmail: ' + email + '\nPage: ' + window.location.origin + window.location.pathname);
+        const fb = document.getElementById('fvWaitlistMailFallback');
+        if (fb) fb.href = 'mailto:' + FV_CFG.contact + '?subject=' + subj + '&body=' + body;
+
+        fetch(FV_CFG.waitlist_endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            sku: activeSku,
+            email: email,
+            lang: FV_CFG.lang || 'es',
+            page: window.location.origin + window.location.pathname + window.location.search
+          })
+        })
+        .then(function(res) { return res.json().then(function(d) { return { ok: res.ok, data: d }; }); })
+        .then(function(r) {
+          if (!r.ok || !r.data || !r.data.ok) throw new Error('submit_failed');
+          try {
+            const u = new URL(window.location.href);
+            u.searchParams.set('waitlist_submitted', activeSku);
+            window.history.replaceState(null, '', u.pathname + u.search);
+          } catch(e) {}
+          emailEl.value = '';
+          confirmBox.classList.remove('hidden');
+        })
+        .catch(function() {
+          errBox.classList.remove('hidden');
+        })
+        .finally(function() {
+          btn.disabled = false;
+          btn.textContent = (FV_CFG.labels && FV_CFG.labels.submit) || 'Submit';
+        });
+        return false;
+      };
+    })();
+  </script>
 
   <script>
     const CANON_210 = "https://fiscalvivienda.com/ca/modelo-210-no-residentes-extremadura.html";
