@@ -117,7 +117,27 @@
         </section>
         
   </main>
-  
+    <!-- AGY_CAR_WAITLIST_START -->
+    <section class="no-print mt-8 bg-white line-box p-6 sm:p-7 border-l-4 border-[#D97706]">
+      <div class="grid md:grid-cols-12 gap-5 items-center">
+        <div class="md:col-span-7 space-y-1.5">
+          <span class="text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#B45309]">ALTERNATIVA SIN TELEGRAM · CHECKLIST BOE 2026 POR EMAIL</span>
+          <h2 class="font-serif text-xl sm:text-2xl font-bold text-[#0C1829]">¿No usas Telegram? Recibe el Checklist de Importación y Factura §25a en tu correo</h2>
+          <p class="text-xs text-slate-600 leading-relaxed">Te avisamos al abrir el Dossier PDF Web directo y reservamos tu guía de los 4 puntos críticos (casillas K y V.7 del COC + cláusula alemana §25a UStG para evitar pagar un 4%–8% extra de ITP).</p>
+        </div>
+        <div class="md:col-span-5">
+          <form onsubmit="return window.agySubmitCarWaitlist(event, 'es')" class="flex flex-col sm:flex-row gap-2">
+            <input id="agyCarWaitlistEmail" type="email" required placeholder="tu@email.com" class="flex-1 p-3 bg-[#F5F4F0] border border-slate-300 text-xs font-semibold text-[#0C1829]" />
+            <button id="agyCarWaitlistBtn" type="submit" class="bg-[#0C1829] hover:bg-[#D97706] hover:text-[#0C1829] text-white font-extrabold text-xs uppercase tracking-wider px-4 py-3 transition whitespace-nowrap">Recibir por Email Gratis →</button>
+          </form>
+          <p class="text-[11px] text-slate-500 mt-1.5">Sin spam · Solo aviso de herramienta fiscal · Baja en 1 clic.</p>
+          <div id="agyCarWaitlistOk" class="hidden mt-2 p-2.5 bg-emerald-50 border border-emerald-300 text-emerald-900 text-xs font-semibold">✅ Registrado correctamente. Recibirás el aviso y acceso prioritario en tu correo.</div>
+          <div id="agyCarWaitlistErr" class="hidden mt-2 p-2.5 bg-amber-50 border border-amber-300 text-amber-900 text-xs">No se pudo conectar. Escríbenos a contacto@fiscalvivienda.com.</div>
+        </div>
+      </div>
+    </section>
+    <!-- AGY_CAR_WAITLIST_END -->
+
     <!-- AGY_PILLAR_VIDEO_START -->
     <section class="no-print mt-10 bg-white line-box p-6 sm:p-8">
       <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
@@ -155,13 +175,64 @@
       <div class="flex flex-wrap gap-3"><a href="aviso-legal.html" class="underline text-slate-200">Aviso Legal</a> · <a href="privacidad.html" class="underline text-slate-200">Privacidad</a> · <a href="mailto:contacto@fiscalvivienda.com" class="underline text-slate-300">Contacto</a></div>
     </div>
   </footer>
-
   <!-- AGY_MOBILE_STICKY_START -->
   <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-4 py-2.5 shadow-2xl">
     <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_zbe-barcelona-2026-coches-importados" target="_blank" rel="noopener" class="block w-full text-center bg-[#D97706] text-[#0C1829] font-extrabold text-xs uppercase tracking-wider py-3 px-4">
       📲 Abrir este cálculo en Telegram (Gratis) →
     </a>
   </div>
+  <script>
+    (function() {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var src = (p.get('utm_source') || '').toLowerCase();
+        var allowed = ['yt_short', 'yt_long', 'yt_m210', 'yt_bio', 'tg_feed', 'mcp_tool'];
+        if (allowed.indexOf(src) !== -1 && window.sessionStorage && !window.sessionStorage.getItem('fv_ref_' + src)) {
+          window.sessionStorage.setItem('fv_ref_' + src, '1');
+          fetch('https://5.222.11.39/ref-hit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ source: src, page: window.location.pathname }),
+            keepalive: true
+          }).catch(function() {});
+        }
+      } catch (e) {}
+
+      window.agySubmitCarWaitlist = function(ev, lang) {
+        ev.preventDefault();
+        var inp = document.getElementById('agyCarWaitlistEmail');
+        var btn = document.getElementById('agyCarWaitlistBtn');
+        var okBox = document.getElementById('agyCarWaitlistOk');
+        var errBox = document.getElementById('agyCarWaitlistErr');
+        var email = inp ? inp.value.trim() : '';
+        if (!email) return false;
+        if (okBox) okBox.classList.add('hidden');
+        if (errBox) errBox.classList.add('hidden');
+        if (btn) btn.disabled = true;
+        fetch('https://5.222.11.39/waitlist', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email: email,
+            sku: 'car_boe_checklist_waitlist',
+            lang: lang || 'es',
+            page: window.location.pathname + window.location.search
+          })
+        }).then(function(r) {
+          if (!r.ok) throw new Error('bad_status');
+          return r.json();
+        }).then(function() {
+          if (okBox) okBox.classList.remove('hidden');
+          if (inp) inp.value = '';
+          if (btn) btn.disabled = false;
+        }).catch(function() {
+          if (errBox) errBox.classList.remove('hidden');
+          if (btn) btn.disabled = false;
+        });
+        return false;
+      };
+    })();
+  </script>
   <!-- AGY_MOBILE_STICKY_END -->
 </body>
 </html>

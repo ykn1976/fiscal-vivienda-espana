@@ -252,14 +252,16 @@
 
       try {
         const initParams = new URLSearchParams(window.location.search);
-        if (initParams.get('utm_source') === 'mcp_tool' && window.sessionStorage && !window.sessionStorage.getItem('fv_mcp_hit')) {
-          window.sessionStorage.setItem('fv_mcp_hit', '1');
+        const refSrc = (initParams.get('utm_source') || '').toLowerCase();
+        const allowedRefs = ['mcp_tool', 'yt_short', 'yt_long', 'yt_m210', 'yt_bio', 'tg_feed'];
+        if (allowedRefs.indexOf(refSrc) !== -1 && window.sessionStorage && !window.sessionStorage.getItem('fv_ref_' + refSrc)) {
+          window.sessionStorage.setItem('fv_ref_' + refSrc, '1');
           const hitUrl = String(FV_CFG.waitlist_endpoint || '').replace(/\/waitlist$/, '/ref-hit');
           if (hitUrl) {
             fetch(hitUrl, {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ source: 'mcp_tool', page: window.location.pathname }),
+              body: JSON.stringify({ source: refSrc, page: window.location.pathname }),
               keepalive: true
             }).catch(function() {});
           }
