@@ -180,6 +180,11 @@
             <div class="text-xs text-amber-300 font-semibold mb-2">
               ⚡ ¿Quiere el Dossier PDF A4 (2 págs) + Guía NRC para ahorrarse 450 € de gestoría?
             </div>
+            <!-- AGY_CAR_WA_CARD_START -->
+            <a id="waCarShareBtn" href="#" onclick="return window.agyShareCarWa(event, 'es')" class="mb-2.5 block w-full text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs sm:text-sm uppercase tracking-[0.08em] py-3.5 px-4 transition">
+              💬 Enviar este desglose por WhatsApp (pareja / gestoría / guardar) →
+            </a>
+            <!-- AGY_CAR_WA_CARD_END -->
             <a id="tgDeepLink" href="https://t.me/ImportarCocheBOE_bot?start=web_mercedes-glc-2-anos" target="_blank" rel="noopener" class="block w-full text-center bg-[#D97706] hover:bg-amber-500 text-[#0C1829] font-extrabold text-xs sm:text-sm uppercase tracking-[0.1em] py-4 px-5 transition">
               📲 Descargar Expediente en Telegram (@ImportarCocheBOE_bot) →
             </a>
@@ -477,27 +482,75 @@
     recalc();
   </script>
   <!-- AGY_MOBILE_STICKY_START -->
-  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-4 py-2.5 shadow-2xl">
-    <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_mercedes-glc-2-anos" target="_blank" rel="noopener" class="block w-full text-center bg-[#D97706] text-[#0C1829] font-extrabold text-xs uppercase tracking-wider py-3 px-4">
-      📲 Abrir este cálculo en Telegram (Gratis) →
+  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-3 py-2 shadow-2xl grid grid-cols-2 gap-2">
+    <a id="waCarStickyBtn" href="#" onclick="return window.agyShareCarWa(event, 'es')" class="block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
+      💬 WhatsApp · Guardar
+    </a>
+    <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_mercedes-glc-2-anos" target="_blank" rel="noopener" class="block text-center bg-[#D97706] text-[#0C1829] font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
+      📲 Telegram · PDF
     </a>
   </div>
   <script>
     (function() {
-      try {
-        var p = new URLSearchParams(window.location.search);
-        var src = (p.get('utm_source') || '').toLowerCase();
-        var allowed = ['yt_short', 'yt_long', 'yt_m210', 'yt_bio', 'tg_feed', 'mcp_tool'];
-        if (allowed.indexOf(src) !== -1 && window.sessionStorage && !window.sessionStorage.getItem('fv_ref_' + src)) {
-          window.sessionStorage.setItem('fv_ref_' + src, '1');
+      function pingRef(srcName) {
+        try {
           fetch('https://mcp.fiscalvivienda.com/ref-hit', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ source: src, page: window.location.pathname }),
+            body: JSON.stringify({ source: srcName, page: window.location.pathname }),
             keepalive: true
           }).catch(function() {});
+        } catch (e) {}
+      }
+
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var src = (p.get('utm_source') || '').toLowerCase();
+        var allowed = ['yt_short', 'yt_long', 'yt_m210', 'yt_bio', 'tg_feed', 'mcp_tool', 'wa_share'];
+        if (allowed.indexOf(src) !== -1 && window.sessionStorage && !window.sessionStorage.getItem('fv_ref_' + src)) {
+          window.sessionStorage.setItem('fv_ref_' + src, '1');
+          pingRef(src);
         }
+        document.addEventListener('click', function(ev) {
+          var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me/"]') : null;
+          if (a) pingRef('wa_share_out');
+        });
       } catch (e) {}
+
+      function txtOf(id) {
+        var el = document.getElementById(id);
+        return el ? el.textContent.replace(/\s+/g, ' ').trim() : '';
+      }
+
+      window.agyShareCarWa = function(ev, lg) {
+        if (ev) ev.preventDefault();
+        pingRef('wa_share_out');
+        var h1El = document.querySelector('h1');
+        var titleStr = (h1El ? h1El.textContent : document.title).replace(/\s+/g, ' ').trim();
+        var shareUrl = 'https://fiscalvivienda.com' + window.location.pathname + '?utm_source=wa_share';
+        var lines = ["🚗 Cálculo Importación España (BOE 2026)", '📌 ' + titleStr];
+        if (document.getElementById('totalOut')) {
+          var age = txtOf('ageDisp');
+          var dep = txtOf('depOut');
+          var co2 = txtOf('co2Disp');
+          var rate = txtOf('rateOut');
+          var mod = txtOf('modOut');
+          var tot = txtOf('totalOut');
+          var sc2 = txtOf('sc2Out');
+          var dgt = txtOf('dgtBadgeOut');
+          if (age || co2) lines.push('• Antigüedad: ' + age + 'a (' + dep + ' BOE) | CO₂: ' + co2 + ' g/km');
+          if (mod) lines.push('• Modelo 576 AEAT (' + rate + '): ' + mod);
+          if (tot) lines.push('👉 Total matriculación España (impuesto + ITV + DGT): ' + tot);
+          if (sc2) lines.push('🚚 Puesto en casa en camión (+950 €): ' + sc2);
+          if (dgt) lines.push('• ' + dgt);
+        } else if (document.getElementById('totTransferOut')) {
+          lines.push('• ITP Modelo 620: ' + txtOf('itpOut') + ' | Total Cambio Nombre: ' + txtOf('totTransferOut'));
+        }
+        lines.push("🔗 Ver / ajustar cálculo:" + ' ' + shareUrl);
+        var waHref = 'https://wa.me/?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(waHref, '_blank', 'noopener');
+        return false;
+      };
 
       window.agySubmitCarWaitlist = function(ev, lang) {
         ev.preventDefault();

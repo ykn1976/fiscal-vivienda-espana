@@ -659,7 +659,7 @@
         document.getElementById('alertCashPct').textContent = fmt(grandTotal);
         if (stickyEl) stickyEl.textContent = fmt(totalExpenses) + ' (налоги сделки)';
       }
-      const waMainTxt = `Расчёт покупки жилья в Испании — Torrevieja (${fmt(currentPrice)}): ${taxLabel} = ${fmt(tax)} | Total = ${fmt(grandTotal)} -> https://fiscalvivienda.com/ru/gastos-compra-torrevieja.html`;
+      const waMainTxt = `Расчёт покупки жилья в Испании — Torrevieja (${fmt(currentPrice)}): ${taxLabel} = ${fmt(tax)} | Total = ${fmt(grandTotal)} -> ${window.location.origin}${window.location.pathname}?utm_source=wa_share`;
       const waEl = document.getElementById('waShareMain');
       if (waEl) waEl.href = 'https://wa.me/?text=' + encodeURIComponent(waMainTxt);
 
@@ -680,5 +680,35 @@
       syncPrice(185000);
     }
   </script>
+
+  <!-- AGY_GLOBAL_WA_TRACK_START -->
+  <script>
+    (function() {
+      function pingWa(s) {
+        try {
+          fetch('https://mcp.fiscalvivienda.com/ref-hit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ source: s, page: window.location.pathname }),
+            keepalive: true
+          }).catch(function() {});
+        } catch(e) {}
+      }
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var src = (p.get('utm_source') || '').toLowerCase();
+        var allowed = ['yt_short', 'yt_long', 'yt_m210', 'yt_bio', 'tg_feed', 'mcp_tool', 'wa_share'];
+        if (allowed.indexOf(src) !== -1 && window.sessionStorage && !window.sessionStorage.getItem('fv_ref_' + src)) {
+          window.sessionStorage.setItem('fv_ref_' + src, '1');
+          pingWa(src);
+        }
+        document.addEventListener('click', function(ev) {
+          var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me/"]') : null;
+          if (a) pingWa('wa_share_out');
+        });
+      } catch(e) {}
+    })();
+  </script>
+  <!-- AGY_GLOBAL_WA_TRACK_END -->
 </body>
 </html>
