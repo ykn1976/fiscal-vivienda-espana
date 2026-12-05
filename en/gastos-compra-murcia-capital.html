@@ -263,7 +263,7 @@
               <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-[#9A5B13]">OFFICIAL CLOSING COST SHEET 2026</span>
               <h2 class="font-serif text-3xl font-bold text-[#0B1220]">Murcia Capital</h2>
             </div>
-            <button type="button" onclick="window.print()" class="px-4 py-2.5 bg-[#0B1220] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#9A5B13] transition">
+            <button type="button" onclick="return window.agyOpenPdfGate(event)" class="px-4 py-2.5 bg-[#0B1220] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#9A5B13] transition">
               ⎙ Download Advisory PDF
             </button>
           </div>
@@ -710,5 +710,6 @@
     })();
   </script>
   <!-- AGY_GLOBAL_WA_TRACK_END -->
+  <script src="/assets/fv-ux-2026.js" defer></script>
 </body>
 </html>

@@ -176,14 +176,21 @@
     </div>
   </footer>
   <!-- AGY_MOBILE_STICKY_START -->
-  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-3 py-2 shadow-2xl grid grid-cols-2 gap-2">
-    <a id="waCarStickyBtn" href="#" onclick="return window.agyShareCarWa(event, 'es')" class="block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
-      💬 WhatsApp · Guardar
-    </a>
-    <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_zbe-valladolid-2026-coches-importado" target="_blank" rel="noopener" class="block text-center bg-[#D97706] text-[#0C1829] font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
-      📲 Telegram · PDF
-    </a>
+  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-3 py-2 shadow-2xl">
+    <div id="agyMobileLiveRow" class="hidden flex items-center justify-between text-[11px] text-slate-200 pb-1.5 mb-1.5 border-b border-white/15">
+      <span>Matriculación: <strong id="agyStickyTot" class="text-[#F59E0B] text-xs font-extrabold">—</strong></span>
+      <span>Con camión: <strong id="agyStickySc2" class="text-emerald-300 text-xs font-extrabold">—</strong></span>
+    </div>
+    <div class="grid grid-cols-2 gap-2">
+      <a id="waCarStickyBtn" href="#" onclick="return window.agyShareCarWa(event, 'es')" class="block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
+        💬 WhatsApp · Guardar
+      </a>
+      <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_zbe-valladolid-2026-coches-importado" target="_blank" rel="noopener" class="block text-center bg-[#D97706] text-[#0C1829] font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
+        📲 Telegram · PDF
+      </a>
+    </div>
   </div>
+  <script src="/assets/fv-ux-2026.js" defer></script>
   <script>
     (function() {
       function pingRef(srcName) {

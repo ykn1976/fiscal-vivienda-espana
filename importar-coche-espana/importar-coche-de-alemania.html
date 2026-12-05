@@ -66,7 +66,7 @@
         <h1 class="font-serif text-4xl sm:text-5xl font-bold mt-2 leading-tight">Importar Coche de Alemania a España: Calculadora BOE 2026</h1>
         <p class="text-sm text-slate-600 mt-2 max-w-3xl">Documentación exigida en ITV (Teil I + Teil II (Zulassungsbescheinigung)), portales habituales (Mobile.de / AutoScout24) y liquidación exacta del Modelo 576.</p>
       </div>
-      <button type="button" onclick="window.print()" class="px-4 py-3 bg-[#0C1829] hover:bg-[#D97706] hover:text-[#0C1829] text-white text-xs font-extrabold uppercase tracking-wider transition">
+      <button type="button" onclick="return window.agyOpenPdfGate(event)" class="px-4 py-3 bg-[#0C1829] hover:bg-[#D97706] hover:text-[#0C1829] text-white text-xs font-extrabold uppercase tracking-wider transition">
         ⎙ Descargar Dossier PDF
       </button>
     </div>
@@ -74,6 +74,14 @@
     <div class="grid lg:grid-cols-12 gap-8 items-start">
       <!-- Interactive Web Preview -->
       <div class="lg:col-span-6 bg-white line-box p-6 sm:p-8 space-y-6">
+        <!-- AGY_BOE_PICKER_START -->
+        <div class="p-4 bg-amber-50/80 border-2 border-[#D97706] space-y-2">
+          <label for="agyBoeSearch" class="block text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#B45309]">⚡ ¿NO SABES EL VALOR BOE? BUSCA TU MODELO (113 COCHES)</label>
+          <input id="agyBoeSearch" type="search" autocomplete="off" placeholder="🔍 Escribe marca o modelo: ej. Golf GTI, BMW 320d, GLC, A3, Macan..." class="w-full p-2.5 bg-white border border-slate-300 text-xs font-semibold text-[#0C1829]" />
+          <select id="agyBoeSelect" aria-label="⚡ ¿NO SABES EL VALOR BOE? BUSCA TU MODELO (113 COCHES)" class="w-full p-2.5 bg-[#0C1829] text-white text-xs font-bold border border-[#0C1829] cursor-pointer"></select>
+          <div id="agyBoePickedNote" class="hidden text-[11px] font-bold text-emerald-800 bg-emerald-50 border border-emerald-300 px-2.5 py-1.5"></div>
+        </div>
+        <!-- AGY_BOE_PICKER_END -->
         <div>
           <div class="flex justify-between items-baseline mb-2">
             <label class="text-xs font-bold uppercase tracking-wider text-slate-500">1. Valor Oficial Nuevo en Tablas BOE (€)</label>
@@ -179,8 +187,7 @@
           <div class="mt-6 pt-5 border-t border-white/15">
             <div class="text-xs text-amber-300 font-semibold mb-2">
               ⚡ ¿Quiere el Dossier PDF A4 (2 págs) + Guía NRC para ahorrarse 450 € de gestoría?
-            </div>
-            <!-- AGY_CAR_WA_CARD_START -->
+            </div><!-- AGY_CAR_WA_CARD_START -->
             <a id="waCarShareBtn" href="#" onclick="return window.agyShareCarWa(event, 'es')" class="mb-2.5 block w-full text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs sm:text-sm uppercase tracking-[0.08em] py-3.5 px-4 transition">
               💬 Enviar este desglose por WhatsApp (pareja / gestoría / guardar) →
             </a>
@@ -482,14 +489,21 @@
     recalc();
   </script>
   <!-- AGY_MOBILE_STICKY_START -->
-  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-3 py-2 shadow-2xl grid grid-cols-2 gap-2">
-    <a id="waCarStickyBtn" href="#" onclick="return window.agyShareCarWa(event, 'es')" class="block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
-      💬 WhatsApp · Guardar
-    </a>
-    <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_coche-de-alemania" target="_blank" rel="noopener" class="block text-center bg-[#D97706] text-[#0C1829] font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
-      📲 Telegram · PDF
-    </a>
+  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-3 py-2 shadow-2xl">
+    <div id="agyMobileLiveRow" class="hidden flex items-center justify-between text-[11px] text-slate-200 pb-1.5 mb-1.5 border-b border-white/15">
+      <span>Matriculación: <strong id="agyStickyTot" class="text-[#F59E0B] text-xs font-extrabold">—</strong></span>
+      <span>Con camión: <strong id="agyStickySc2" class="text-emerald-300 text-xs font-extrabold">—</strong></span>
+    </div>
+    <div class="grid grid-cols-2 gap-2">
+      <a id="waCarStickyBtn" href="#" onclick="return window.agyShareCarWa(event, 'es')" class="block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
+        💬 WhatsApp · Guardar
+      </a>
+      <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_coche-de-alemania" target="_blank" rel="noopener" class="block text-center bg-[#D97706] text-[#0C1829] font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
+        📲 Telegram · PDF
+      </a>
+    </div>
   </div>
+  <script src="/assets/fv-ux-2026.js" defer></script>
   <script>
     (function() {
       function pingRef(srcName) {

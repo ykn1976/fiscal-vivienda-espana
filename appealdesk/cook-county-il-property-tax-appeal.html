@@ -55,7 +55,7 @@
         <h1 class="font-serif text-3xl sm:text-5xl font-bold mt-1.5 leading-tight">Cook County, Illinois Property Tax Appeal Desk (2026)</h1>
         <p class="text-sm text-slate-600 mt-2">Over-assessed by Cook County Assessor&#x27;s Office (CCAO)? Calculate 2026 Cook County (Chicago, Evanston, Oak Park, Schaumburg, Orland Park, Arlington Heights, Skokie, Des Plaines) protest savings, cookcountyassessor.com &amp; cookcountyboardofreview.com (Free Online Filing) deadlines, and download your comps worksheet.</p>
       </div>
-      <button type="button" onclick="window.print()" class="px-4 py-3 bg-[#0B192C] hover:bg-[#B45309] text-white text-xs font-extrabold uppercase tracking-wider transition">
+      <button type="button" onclick="return window.agyOpenPdfGate(event)" class="px-4 py-3 bg-[#0B192C] hover:bg-[#B45309] text-white text-xs font-extrabold uppercase tracking-wider transition">
         ⎙ Print Free 1-Page Worksheet
       </button>
     </div>
@@ -117,7 +117,7 @@
           <div class="mt-6 pt-5 border-t border-white/15 space-y-2.5">
             <button type="button" data-sku="appeal_desk_diy_39" onclick="window.fvOpenSku('appeal_desk_diy_39', 'AppealDesk DIY Software Kit ($39 USD)')" class="block w-full text-center bg-emerald-500 hover:bg-emerald-400 text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider py-4 px-5 transition">Early Access (Leave Email) · AppealDesk DIY Software Kit ($39 USD)</button>
             <button type="button" data-sku="appeal_desk_pro_99" onclick="window.fvOpenSku('appeal_desk_pro_99', 'AppealDesk Pro Multi-Parcel License ($99 USD/yr)')" class="block w-full text-center bg-white/10 hover:bg-white/20 border border-white/25 text-amber-300 font-bold text-xs uppercase py-3.5 px-4 transition">Early Access (Leave Email) · AppealDesk Pro Multi-Parcel License ($99 USD/yr)</button>
-            <button type="button" onclick="window.print()" class="block w-full text-center text-[11px] text-slate-300 underline pt-1">
+            <button type="button" onclick="return window.agyOpenPdfGate(event)" class="block w-full text-center text-[11px] text-slate-300 underline pt-1">
               Or print free 1-page preview worksheet →
             </button>
           </div>
@@ -408,5 +408,6 @@
     })();
   </script>
   <!-- AGY_GLOBAL_WA_TRACK_END -->
+  <script src="/assets/fv-ux-2026.js" defer></script>
 </body>
 </html>

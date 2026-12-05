@@ -130,7 +130,7 @@
         <h1 class="font-serif text-3xl sm:text-5xl font-bold mt-1.5 leading-tight">Casa Calendari: Terminis i Quotes per a Propietaris No Residents</h1>
         <p class="text-sm text-slate-600 mt-2">Comproveu gratis els terminis obligatoris com a propietari no resident (Model 210 per titular, IBI, VUT) i baixeu l&#x27;arxiu .ics o PDF.</p>
       </div>
-      <button type="button" onclick="window.print()" class="px-4 py-3 bg-[#0B1220] hover:bg-[#C87D28] text-white text-xs font-extrabold uppercase tracking-wider transition">
+      <button type="button" onclick="return window.agyOpenPdfGate(event)" class="px-4 py-3 bg-[#0B1220] hover:bg-[#C87D28] text-white text-xs font-extrabold uppercase tracking-wider transition">
         ⎙ Imprimir Calendari PDF
       </button>
     </div>
@@ -199,7 +199,7 @@
           <button type="button" onclick="downloadICS()" class="block w-full text-center bg-emerald-500 hover:bg-emerald-400 text-[#0B1220] font-extrabold text-xs uppercase tracking-wider py-4 px-4 transition mb-2.5">
             📅 Afegir Terminis a iPhone / Google Calendar (.ics Gratis)
           </button>
-          <button type="button" onclick="window.print()" class="block w-full text-center bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-xs uppercase tracking-wider py-3 px-4 transition">
+          <button type="button" onclick="return window.agyOpenPdfGate(event)" class="block w-full text-center bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-xs uppercase tracking-wider py-3 px-4 transition">
             ⎙ Imprimir Calendari PDF
           </button>
         </div>
@@ -521,5 +521,6 @@
     })();
   </script>
   <!-- AGY_GLOBAL_WA_TRACK_END -->
+  <script src="/assets/fv-ux-2026.js" defer></script>
 </body>
 </html>

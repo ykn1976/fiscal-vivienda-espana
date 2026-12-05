@@ -61,7 +61,7 @@
         <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Покупка б/у авто в Испании с рук: налог ITP (Modelo 620) и спидометр цены</h1>
         <p class="text-sm text-slate-600 mt-2">Расчёт регионального налога переоформления авто с рук во всех 17 автономиях Испании (4%–8% Modelo 620/621), пошлины DGT 55,70 € и рыночной справедливости цены.</p>
       </div>
-      <button type="button" onclick="window.print()" class="px-4 py-3 bg-[#0C1829] hover:bg-[#D97706] hover:text-[#0C1829] text-white text-xs font-extrabold uppercase tracking-wider transition">
+      <button type="button" onclick="return window.agyOpenPdfGate(event)" class="px-4 py-3 bg-[#0C1829] hover:bg-[#D97706] hover:text-[#0C1829] text-white text-xs font-extrabold uppercase tracking-wider transition">
         ⎙ Скачать меморандум PDF
       </button>
     </section>
@@ -123,7 +123,7 @@
             <a href="https://www.carvertical.com/es" target="_blank" rel="sponsored nofollow noopener" class="block text-center bg-[#D97706] text-[#0C1829] font-extrabold text-xs uppercase py-3.5 px-3">🔎 Проверить историю авто по VIN в carVertical →</a>
             <a href="https://www.rastreator.com/prestamos/prestamos-coche.aspx" target="_blank" rel="sponsored nofollow noopener" class="block text-center bg-white/10 border border-white/25 text-white font-bold text-xs uppercase py-3.5 px-3">💳 Сравнить автокредиты банков Испании →</a>
           </div>
-          <button type="button" onclick="window.print()" class="block w-full text-center bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-xs uppercase py-3 px-4">⎙ Скачать меморандум PDF</button>
+          <button type="button" onclick="return window.agyOpenPdfGate(event)" class="block w-full text-center bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-xs uppercase py-3 px-4">⎙ Скачать меморандум PDF</button>
         </div>
       </div>
     </div>
@@ -283,14 +283,21 @@
     calc620();
   </script>
   <!-- AGY_MOBILE_STICKY_START -->
-  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-3 py-2 shadow-2xl grid grid-cols-2 gap-2">
-    <a id="waCarStickyBtn" href="#" onclick="return window.agyShareCarWa(event, 'ru')" class="block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
-      💬 В WhatsApp
-    </a>
-    <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_calculadora-itp-coche-segunda-mano-m" target="_blank" rel="noopener" class="block text-center bg-[#D97706] text-[#0C1829] font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
-      📲 Telegram · PDF
-    </a>
+  <div class="no-print md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0C1829] border-t-2 border-[#D97706] px-3 py-2 shadow-2xl">
+    <div id="agyMobileLiveRow" class="hidden flex items-center justify-between text-[11px] text-slate-200 pb-1.5 mb-1.5 border-b border-white/15">
+      <span>Растаможка: <strong id="agyStickyTot" class="text-[#F59E0B] text-xs font-extrabold">—</strong></span>
+      <span>С автовозом: <strong id="agyStickySc2" class="text-emerald-300 text-xs font-extrabold">—</strong></span>
+    </div>
+    <div class="grid grid-cols-2 gap-2">
+      <a id="waCarStickyBtn" href="#" onclick="return window.agyShareCarWa(event, 'ru')" class="block text-center bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
+        💬 В WhatsApp
+      </a>
+      <a id="tgStickyMobileLink" href="https://t.me/ImportarCocheBOE_bot?start=web_calculadora-itp-coche-segunda-mano-m" target="_blank" rel="noopener" class="block text-center bg-[#D97706] text-[#0C1829] font-extrabold text-[11px] uppercase tracking-wider py-2.5 px-2">
+        📲 Telegram · PDF
+      </a>
+    </div>
   </div>
+  <script src="/assets/fv-ux-2026.js" defer></script>
   <script>
     (function() {
       function pingRef(srcName) {
