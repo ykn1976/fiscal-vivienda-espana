@@ -19,7 +19,8 @@
       waBtn: '💬 Enviarme este cálculo a mi WhatsApp',
       skip: 'Imprimir borrador básico directamente sin checklist →',
       close: 'Cerrar',
-      priv: 'RGPD · Cero spam · Solo herramientas fiscales de autoservicio.'
+      priv: 'RGPD · Cero spam · Solo herramientas fiscales de autoservicio.',
+      icsToast: '✅ Archivo .ics descargado con tu cuota exacta para Apple / Google Calendar'
     },
     ca: {
       applied: '✅ Aplicat de taules BOE:',
@@ -35,7 +36,8 @@
       waBtn: '💬 Enviar-me aquest càlcul per WhatsApp',
       skip: 'Imprimir esborrany bàsic sense checklist →',
       close: 'Tancar',
-      priv: 'RGPD · Sense spam.'
+      priv: 'RGPD · Sense spam.',
+      icsToast: '✅ Arxiu .ics descarregat amb la teva quota exacta al calendari'
     },
     en: {
       applied: '✅ Applied from BOE tables:',
@@ -51,7 +53,8 @@
       waBtn: '💬 Save / Share this breakdown on WhatsApp',
       skip: 'Print basic draft directly without checklist →',
       close: 'Close',
-      priv: 'GDPR compliant · Zero spam · Self-serve software notice only.'
+      priv: 'GDPR compliant · Zero spam · Self-serve software notice only.',
+      icsToast: '✅ .ics reminder downloaded with your exact Modelo 210 tax figure'
     },
     de: {
       applied: '✅ Aus BOE-Tabelle übernommen:',
@@ -67,7 +70,8 @@
       waBtn: '💬 Berechnung per WhatsApp speichern / teilen',
       skip: 'Basis-Entwurf direkt ohne Checkliste drucken →',
       close: 'Schließen',
-      priv: 'DSGVO-konform · Kein Spam.'
+      priv: 'DSGVO-konform · Kein Spam.',
+      icsToast: '✅ .ics-Termin mit Ihrem exakten Modelo-210-Betrag heruntergeladen'
     },
     ru: {
       applied: '✅ Подставлено из таблиц BOE:',
@@ -83,7 +87,8 @@
       waBtn: '💬 Сохранить / отправить расчёт в WhatsApp',
       skip: 'Напечатать базовый черновик без чек-листа →',
       close: 'Закрыть',
-      priv: 'Без спама · Только уведомление по налоговому калькулятору.'
+      priv: 'Без спама · Только уведомление по налоговому калькулятору.',
+      icsToast: '✅ Файл .ics с вашей точной суммой налога Modelo 210 скачан в календарь'
     }
   };
 
@@ -356,9 +361,85 @@
     } catch (e) {}
   }
 
+  /* 4. Instant 1-Click .ics Calendar Generator on Modelo 210 Pages (embeds exact calculated € quota) */
+  function initM210InlineIcs() {
+    var taxEl = document.getElementById('tax210Out');
+    if (!taxEl) return;
+    var links = document.querySelectorAll('a[href*="casa-calendario.html"]');
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      var inResultCard = a.parentElement && a.parentElement.querySelector('#tax210Out');
+      if (!inResultCard) continue;
+      a.addEventListener('click', function(ev) {
+        ev.preventDefault();
+        pingEvent('ics_click');
+        var lg = detectLang();
+        var L = I18N[lg] || I18N.es;
+        var taxStr = (document.getElementById('tax210Out') || {}).textContent || '0 €';
+        var baseStr = (document.getElementById('base210Out') || {}).textContent || '0 €';
+        var rateStr = (document.getElementById('rate210Out') || {}).textContent || '19%';
+        var ownEl = document.getElementById('ownIn');
+        var ownStr = ownEl ? (ownEl.value + '%') : '100%';
+        var useEl = document.getElementById('useIn');
+        var isRent = useEl && useEl.value === 'rent';
+        var pageUrl = 'https://fiscalvivienda.com' + window.location.pathname;
+        var calUrl = 'https://fiscalvivienda.com/' + (lg === 'es' ? '' : (lg + '/')) + 'casa-calendario.html';
+        var dtStart = isRent ? '20270115' : '20261228';
+        var dtEnd = isRent ? '20270121' : '20270101';
+        var deadlineTxt = isRent ? '20/01/2027 (Alquiler anual IRNR)' : '31/12/2026 (Renta imputada IRNR)';
+        var summary = 'AEAT Modelo 210: ' + taxStr.trim() + ' — Plazo ' + (isRent ? '20/01' : '31/12');
+        var desc = (
+          'Cuota orientativa Modelo 210 (IRNR): ' + taxStr.trim() +
+          ' | Base: ' + baseStr.trim() +
+          ' | Tipo: ' + rateStr.trim() +
+          ' | Titularidad: ' + ownStr +
+          ' | Plazo: ' + deadlineTxt +
+          '\nRecalcular o descargar PDF A4: ' + pageUrl +
+          '\nGestionar varios titulares / inmuebles: ' + calUrl
+        );
+        var icsLines = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//FiscalVivienda//Modelo 210 Tax Reminder//ES',
+          'CALSCALE:GREGORIAN',
+          'METHOD:PUBLISH',
+          'BEGIN:VEVENT',
+          'UID:m210-' + (isRent ? '20270120' : '20261231') + '-' + Date.now() + '@fiscalvivienda.com',
+          'DTSTAMP:20261208T100000Z',
+          'DTSTART;VALUE=DATE:' + dtStart,
+          'DTEND;VALUE=DATE:' + dtEnd,
+          'SUMMARY:' + summary,
+          'DESCRIPTION:' + desc,
+          'URL:' + pageUrl,
+          'BEGIN:VALARM',
+          'TRIGGER:-P3D',
+          'ACTION:DISPLAY',
+          'DESCRIPTION:' + summary,
+          'END:VALARM',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ];
+        var blob = new Blob([icsLines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+        var dl = document.createElement('a');
+        dl.href = URL.createObjectURL(blob);
+        dl.download = isRent ? 'modelo-210-alquiler-20-enero.ics' : 'modelo-210-vivienda-31-diciembre.ics';
+        document.body.appendChild(dl);
+        dl.click();
+        setTimeout(function() {
+          URL.revokeObjectURL(dl.href);
+          dl.remove();
+        }, 500);
+        var prevTxt = a.textContent;
+        a.textContent = L.icsToast;
+        setTimeout(function() { a.textContent = prevTxt; }, 4500);
+      });
+    }
+  }
+
   function boot() {
     trackOrganicReferrer();
     initBoePicker();
+    initM210InlineIcs();
     syncMobileStickyNumbers();
     document.addEventListener('input', syncMobileStickyNumbers);
     document.addEventListener('change', syncMobileStickyNumbers);
