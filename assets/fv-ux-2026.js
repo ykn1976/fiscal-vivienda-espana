@@ -10,6 +10,7 @@
       pdfKicker: 'DOSSIER PDF A4 · TABLAS OFICIALES 2026',
       pdfTitle: 'Descargar Dossier PDF + Checklist Fiscal',
       pdfDescCar: 'Introduce tu correo para recibir gratis el Checklist de los 4 puntos críticos (casillas K y V.7 del COC + factura alemana §25a UStG contra ITP doble) y abrir al instante tu Dossier PDF A4:',
+      pdfDescM210: 'Introduce tu correo para recibir la Guía de los 4 controles del Modelo 210 (plazo 31 dic vs 20 ene, casilla 1,1% / 2% del recibo IBI, 19% UE vs 24% y división por cada NIE en parejas) + aviso de Casa Calendario y abrir ahora tu Resumen PDF A4:',
       pdfDescRe: 'Introduce tu correo para recibir acceso prioritario a Casa Calendario (alertas AEAT / ITP) y abrir al instante tu Memorándum PDF A4 listo para guardar:',
       pdfDescUs: 'Enter your email for priority access to AppealDesk software kits and immediately open your printable A4 Comparable Worksheet PDF:',
       ph: 'tu@email.com',
@@ -25,6 +26,7 @@
       pdfKicker: 'DOSSIER PDF A4 · TAULES OFICIALS 2026',
       pdfTitle: 'Descarregar Dossier PDF + Checklist Fiscal',
       pdfDescCar: 'Introdueix el teu correu per rebre gratis el Checklist dels 4 punts crítics (COC K i V.7 + factura §25a UStG) i obrir al moment el teu Dossier PDF A4:',
+      pdfDescM210: 'Introdueix el teu correu per rebre la Guia dels 4 controls del Model 210 (termini 31 des vs 20 gen, coeficient 1,1% / 2% IBI, 19% UE vs 24% i cotitulars per NIE) + avís de Casa Calendari i obrir ara el teu Resum PDF A4:',
       pdfDescRe: 'Introdueix el teu correu per rebre avís prioritari de Casa Calendario i obrir al moment el teu Memoràndum PDF A4:',
       pdfDescUs: 'Enter your email to unlock your printable PDF worksheet:',
       ph: 'el-teu@email.com',
@@ -40,6 +42,7 @@
       pdfKicker: 'PRINTABLE A4 PDF DOSSIER · 2026 TABLES',
       pdfTitle: 'Download A4 PDF Dossier + Tax Checklist',
       pdfDescCar: 'Enter your email to get the free 4-Point EU Import Checklist (COC fields K & V.7 + German §25a UStG invoice rule) and immediately open your A4 PDF Dossier:',
+      pdfDescM210: 'Enter your email for the free 4-Point Modelo 210 Checklist (Dec 31 vs Jan 20 deadline, 1.1% vs 2.0% IBI cadastral box, 19% EU vs 24% non-EU rule & separate NIE co-owner split) + Casa Calendario alerts, and open your A4 PDF Summary now:',
       pdfDescRe: 'Enter your email for priority access to Casa Calendario deadline alerts and immediately open your printable A4 Property Tax Memorandum PDF:',
       pdfDescUs: 'Enter your email for priority access to AppealDesk software templates and immediately open your printable Property Tax Appeal PDF Worksheet:',
       ph: 'you@example.com',
@@ -55,6 +58,7 @@
       pdfKicker: 'PDF-DOSSIER A4 · AMTLICHE TABELLEN 2026',
       pdfTitle: 'A4-PDF-Dossier + Steuer-Checkliste öffnen',
       pdfDescCar: 'E-Mail eingeben für die kostenlose 4-Punkte-Checkliste (COC-Felder K & V.7 + §25a-Rechnung) und sofortiges Öffnen Ihres A4-PDF-Dossiers:',
+      pdfDescM210: 'E-Mail eingeben für die 4-Punkte-Checkliste zum Modelo 210 (Frist 31.12. vs. 20.01., 1,1% / 2,0% IBI-Katasterfeld, 19% EU vs. 24% & getrennte NIE-Abgabe bei Ehepaaren) + Casa-Calendario-Hinweis und sofortiges Öffnen Ihrer A4-PDF-Berechnung:',
       pdfDescRe: 'E-Mail eingeben für prioritären Zugang zu Casa Calendario und sofortiges Öffnen Ihres A4-Steuer-Memorandums als PDF:',
       pdfDescUs: 'Enter your email to immediately open your PDF worksheet:',
       ph: 'ihre@email.de',
@@ -70,6 +74,7 @@
       pdfKicker: 'ДОСЬЕ PDF A4 · ОФИЦИАЛЬНЫЕ ТАБЛИЦЫ 2026',
       pdfTitle: 'Скачать PDF-досье А4 + налоговый чек-лист',
       pdfDescCar: 'Введите email, чтобы бесплатно получить памятку по 4 графам немецких документов (COC K и V.7 + счёт §25a UStG) и сразу открыть печать PDF-досье А4:',
+      pdfDescM210: 'Введите email для памятки по 4 графам Modelo 210 (срок 31.12 и 20.01, коэффициент 1,1% / 2,0% в квитанции IBI, 19% ЕС против 24% и раздельная подача по каждому NIE супругов) + доступ к Casa Calendario и мгновенного открытия PDF-расчёта А4:',
       pdfDescRe: 'Введите email для приоритетного доступа к календарю налогов Casa Calendario и мгновенного открытия PDF-меморандума А4:',
       pdfDescUs: 'Введите email для мгновенного открытия PDF-листа расчёта:',
       ph: 'you@example.com',
@@ -202,7 +207,8 @@
     var p = window.location.pathname.toLowerCase();
     var isCar = p.indexOf('/importar-coche-espana') === 0;
     var isUs = p.indexOf('/appealdesk') === 0;
-    var desc = isCar ? L.pdfDescCar : (isUs ? L.pdfDescUs : L.pdfDescRe);
+    var isM210 = p.indexOf('210') !== -1;
+    var desc = isCar ? L.pdfDescCar : (isUs ? L.pdfDescUs : (isM210 ? L.pdfDescM210 : L.pdfDescRe));
 
     var wrap = document.createElement('div');
     wrap.id = 'agyPdfGateModal';
@@ -280,7 +286,7 @@
           email: em,
           sku: sku,
           lang: lg,
-          page: window.location.pathname + window.location.search + '#pdf_gate'
+          page: window.location.pathname + window.location.search + (isM210 ? '#m210_pdf_gate' : '#pdf_gate')
         }),
         keepalive: true
       }).catch(function() {}).finally(function() {
@@ -312,7 +318,46 @@
     return false;
   };
 
+  function trackOrganicReferrer() {
+    try {
+      var qs = new URLSearchParams(window.location.search);
+      if (qs.get('utm_source')) return;
+      if (!document.referrer || !window.sessionStorage) return;
+      if (window.sessionStorage.getItem('fv_org_ref')) return;
+      var refUrl = new URL(document.referrer);
+      var rh = (refUrl.hostname || '').toLowerCase();
+      if (!rh || rh === window.location.hostname.toLowerCase() || rh.indexOf('fiscalvivienda.com') !== -1) return;
+      var src = '';
+      if (rh.indexOf('youtube.com') !== -1 || rh === 'youtu.be' || rh.indexOf('.youtu.be') !== -1) {
+        src = 'yt_ref';
+      } else if (
+        (rh.indexOf('google.') !== -1 && rh.indexOf('tagassistant.') === -1) ||
+        rh.indexOf('bing.com') !== -1 ||
+        rh.indexOf('duckduckgo.com') !== -1 ||
+        rh.indexOf('search.yahoo.com') !== -1 ||
+        rh.indexOf('ecosia.org') !== -1 ||
+        rh.indexOf('yandex.') !== -1
+      ) {
+        src = 'seo_search';
+      } else if (
+        rh.indexOf('chatgpt.com') !== -1 ||
+        rh.indexOf('openai.com') !== -1 ||
+        rh.indexOf('perplexity.ai') !== -1 ||
+        rh.indexOf('claude.ai') !== -1 ||
+        rh.indexOf('gemini.google.com') !== -1 ||
+        rh.indexOf('copilot.microsoft.com') !== -1
+      ) {
+        src = 'ai_search';
+      }
+      if (src) {
+        window.sessionStorage.setItem('fv_org_ref', src);
+        pingEvent(src);
+      }
+    } catch (e) {}
+  }
+
   function boot() {
+    trackOrganicReferrer();
     initBoePicker();
     syncMobileStickyNumbers();
     document.addEventListener('input', syncMobileStickyNumbers);

@@ -82,7 +82,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=optional" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=optional" /></noscript>
-  <style>* { border-radius: 0px !important; } body { font-family: 'Plus Jakarta Sans', sans-serif; background: #F4F1EA; color: #0B1220; padding-bottom: 72px; } .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }</style>
+  <style>* { border-radius: 0px !important; } body { font-family: 'Plus Jakarta Sans', sans-serif; background: #F4F1EA; color: #0B1220; padding-bottom: 72px; } .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; } .only-print { display: none; } @media print { header, nav, footer, .no-print, input[type="range"], a[href*="wa.me/"], a[href*="casa-calendario"], button[data-sku] { display: none !important; } body { background: #fff !important; padding-bottom: 0 !important; } .only-print { display: block !important; } }</style>
 
   <meta property="og:image" content="https://fiscalvivienda.com/assets/og/og-modelo-210.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -112,6 +112,10 @@
   </header>
 
   <main class="max-w-6xl mx-auto px-6 py-10">
+    <div class="only-print border-b-2 border-[#0B1220] pb-3 mb-6">
+      <div class="text-xs font-bold uppercase tracking-widest text-slate-500">FiscalVivienda.com · IRNR España</div>
+      <div class="font-serif text-2xl font-bold">Memoràndum Orientatiu Model 210 (IRNR) — Terminis 31 Des / 20 Gen</div>
+    </div>
     <section class="bg-white border border-slate-300 p-7 mb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
       <div>
         <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-red-700">IMPOST RENDA NO RESIDENTS (IRNR) · TERMINI 31 DE DESEMBRE</span>
@@ -205,6 +209,7 @@
             <span class="text-slate-300">Data Límit Oficial:</span>
             <strong id="due210Out" class="text-amber-300">31 / 12</strong>
           </div>
+          <button type="button" onclick="return window.agyOpenPdfGate(event)" class="no-print mt-3 block w-full text-center bg-emerald-500 hover:bg-emerald-400 text-[#0B1220] font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">📄 Descarregar Resum PDF Model 210 + Guia Caselles AEAT (0 €) →</button>
           <button type="button" data-sku="casa_calendario_49" onclick="window.fvOpenSku('casa_calendario_49', 'Casa Calendari Model 210 (49 €/any)')" class="mt-3 block w-full text-center bg-[#F59E0B] hover:bg-amber-400 text-[#0B1220] font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">Accés Anticipat (Email) · Casa Calendari Model 210 (49 €/any)</button>
           <a href="https://fiscalvivienda.com/ca/casa-calendario.html" class="mt-2.5 block w-full text-center bg-white/10 hover:bg-white/20 border border-amber-400/50 text-amber-300 font-bold text-xs py-2.5 px-3 transition">
             📅 Exportar avisos 31/12 i 20/01 al meu calendari (.ics gratis) →
@@ -301,12 +306,12 @@
     </div>
   </footer>
 
-  <div class="fixed bottom-0 inset-x-0 z-40 sm:hidden bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
+  <div class="no-print fixed bottom-0 inset-x-0 z-40 sm:hidden bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
     <div>
       <div class="text-[10px] uppercase text-slate-400">Quota Model 210</div>
       <div id="sticky210" class="font-bold text-sm text-[#F59E0B]">0 €</div>
     </div>
-    <button type="button" data-sku="casa_calendario_49" onclick="window.fvOpenSku('casa_calendario_49', '🔔 Avís Llicència 210')" class="bg-[#F59E0B] text-[#0B1220] font-extrabold text-[11px] uppercase tracking-wider px-3.5 py-2.5">Accés Anticipat (Email) · 🔔 Avís Llicència 210</button>
+    <div class="flex items-center gap-1.5"><button type="button" onclick="return window.agyOpenPdfGate(event)" class="bg-emerald-500 text-[#0B1220] font-extrabold text-[11px] uppercase tracking-wider px-3 py-2.5">📄 PDF</button><button type="button" data-sku="casa_calendario_49" onclick="window.fvOpenSku('casa_calendario_49', '🔔 Avís Llicència 210')" class="bg-[#F59E0B] text-[#0B1220] font-extrabold text-[11px] uppercase tracking-wider px-3.5 py-2.5">Accés Anticipat (Email) · 🔔 Avís Llicència 210</button></div>
   </div>
   
   <div id="fvWaitlistModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
@@ -546,5 +551,6 @@
     })();
   </script>
   <!-- AGY_GLOBAL_WA_TRACK_END -->
+  <script src="/assets/fv-ux-2026.js" defer></script>
 </body>
 </html>
