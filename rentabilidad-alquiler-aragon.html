@@ -82,7 +82,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=optional" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=optional" /></noscript>
-  <style>* { border-radius: 0px !important; } body { font-family: 'Plus Jakarta Sans', sans-serif; background: #F4F1EA; color: #0B1220; padding-bottom: 72px; } .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }</style>
+  <style>* { border-radius: 0px !important; } body { font-family: 'Plus Jakarta Sans', sans-serif; background: #F4F1EA; color: #0B1220; padding-bottom: 72px; } .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; } .only-print { display: none; } @media print { header, nav, footer, .no-print, input[type="range"], a[href*="wa.me/"], a[href*="kelisto"], a[href*="casa-calendario"], button[data-sku] { display: none !important; } body { background: #fff !important; padding-bottom: 0 !important; } .only-print { display: block !important; } }</style>
 </head>
 <body>
   <header class="no-print bg-[#0B1220] text-white border-b border-white/15">
@@ -107,6 +107,10 @@
   </header>
 
   <main class="max-w-6xl mx-auto px-6 py-10">
+    <div class="only-print border-b-2 border-[#0B1220] pb-3 mb-6">
+      <div class="text-xs font-bold uppercase tracking-widest text-slate-500">FiscalVivienda.com · España 2026</div>
+      <div class="font-serif text-2xl font-bold text-[#0B1220]">Memorándum Financiero y Fiscal Orientativo (2026)</div>
+    </div>
     <section class="bg-white border border-slate-300 p-7 mb-8">
       <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-[#C87D28]">SIMULADOR INVERSIÓN INMOBILIARIA · LEY DE VIVIENDA 2026</span>
       <h1 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Calculadora de Rentabilidad de Alquiler e IRPF en Aragón (2026)</h1>
@@ -211,6 +215,7 @@
             </div>
           </div>
 
+          <button type="button" onclick="return window.agyOpenPdfGate(event)" class="no-print mt-3 block w-full text-center bg-[#F59E0B] hover:bg-amber-400 text-[#0B1220] font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">📄 Descargar Informe PDF A4 + Alertas Fiscales (0 €) →</button>
           <a id="waShareYield" href="#" target="_blank" rel="noopener" class="mt-3 block w-full text-center bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs uppercase tracking-wider py-3 px-4 transition">
             📲 Compartir este cálculo por WhatsApp
           </a>
@@ -232,14 +237,14 @@
     </section>
   </main>
 
-  <div class="fixed bottom-0 inset-x-0 z-50 sm:hidden bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
+  <div class="no-print fixed bottom-0 inset-x-0 z-50 sm:hidden bg-[#0B1220] text-white border-t border-[#C87D28] px-4 py-2.5 flex items-center justify-between gap-3 shadow-2xl">
     <div>
       <div class="text-[10px] uppercase text-slate-400">ROE / Neto bolsillo</div>
       <div id="stickyKpi" class="font-bold text-sm text-[#F59E0B]">0%</div>
     </div>
-    <a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="bg-[#C87D28] text-white font-bold text-[11px] uppercase tracking-wider px-4 py-2.5">
+    <div class="flex items-center gap-1.5"><button type="button" onclick="return window.agyOpenPdfGate(event)" class="bg-emerald-500 text-[#0B1220] font-extrabold text-[11px] uppercase tracking-wider px-3 py-2.5">📄 PDF</button><a href="https://www.kelisto.es/hipotecas" target="_blank" rel="sponsored noopener" class="bg-[#C87D28] text-white font-bold text-[11px] uppercase tracking-wider px-4 py-2.5">
       Hipotecas 0€ →
-    </a>
+    </a></div>
   </div>
 
   <script>

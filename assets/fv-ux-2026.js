@@ -262,7 +262,7 @@
           window.agyShareCarWa(ev, lg);
           return;
         }
-        var existingWa = document.getElementById('waShareMain') || document.getElementById('wa210Btn') || document.getElementById('wa620Btn');
+        var existingWa = document.getElementById('waShareMain') || document.getElementById('wa210Btn') || document.getElementById('wa620Btn') || document.getElementById('waAffBtn') || document.getElementById('waShareYield');
         if (existingWa && existingWa.href && existingWa.href.indexOf('wa.me/') !== -1) {
           pingEvent('wa_share_out');
           window.open(existingWa.href, '_blank', 'noopener');
@@ -436,10 +436,36 @@
     }
   }
 
+  /* 5. Sitewide Outbound Partner Slot (`cpa_click`) & WhatsApp Share (`wa_share_out`) Telemetry */
+  function initOutboundClickTelemetry() {
+    document.addEventListener('click', function(ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = (a.getAttribute('href') || '').toLowerCase();
+      var rel = (a.getAttribute('rel') || '').toLowerCase();
+      if (h.indexOf('wa.me/') !== -1 || h.indexOf('api.whatsapp.com/') !== -1) {
+        pingEvent('wa_share_out');
+        return;
+      }
+      if (
+        rel.indexOf('sponsored') !== -1 ||
+        h.indexOf('kelisto.') !== -1 ||
+        h.indexOf('tarifalo.') !== -1 ||
+        h.indexOf('carvertical.') !== -1 ||
+        h.indexOf('autodna.') !== -1 ||
+        h.indexOf('abodemoney.') !== -1 ||
+        h.indexOf('ownwell.') !== -1
+      ) {
+        pingEvent('cpa_click');
+      }
+    }, true);
+  }
+
   function boot() {
     trackOrganicReferrer();
     initBoePicker();
     initM210InlineIcs();
+    initOutboundClickTelemetry();
     syncMobileStickyNumbers();
     document.addEventListener('input', syncMobileStickyNumbers);
     document.addEventListener('change', syncMobileStickyNumbers);

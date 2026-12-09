@@ -94,7 +94,7 @@
     .line-t { border-top: 1px solid #D5CFC2; }
     input[type="range"] { -webkit-appearance: none; width: 100%; height: 3px; background: #0B1220; }
     input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; background: #C87D28; border: 2px solid #0B1220; cursor: pointer; }
-  </style>
+   .only-print { display: none; } @media print { header, nav, footer, .no-print, input[type="range"], a[href*="wa.me/"], a[href*="kelisto"], a[href*="casa-calendario"], button[data-sku] { display: none !important; } body { background: #fff !important; padding-bottom: 0 !important; } .only-print { display: block !important; } }</style>
 </head>
 <body class="antialiased">
   <header class="no-print bg-[#0B1220] text-white border-b border-white/15">
@@ -126,6 +126,10 @@
   </div>
 
   <main class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+    <div class="only-print border-b-2 border-[#0B1220] pb-3 mb-6">
+      <div class="text-xs font-bold uppercase tracking-widest text-slate-500">FiscalVivienda.com · España 2026</div>
+      <div class="font-serif text-2xl font-bold text-[#0B1220]">Orientierungs-Memorandum Immobilien & Steuern Spanien (2026)</div>
+    </div>
     <div class="grid lg:grid-cols-12 gap-8 items-start">
       <div class="lg:col-span-7 bg-white line-box p-6 sm:p-8 space-y-6">
         <h2 class="font-serif text-2xl font-bold text-[#0B1220] border-b border-[#D5CFC2] pb-2">1. Rechtliche VUT-Prüfung (2026)</h2>
@@ -232,6 +236,7 @@
           <div><strong class="text-white">Riesgo moratoria:</strong> Muy Alta en Madrid Centro (prohibidas VUT dispersas en edificios residenciales sin acceso independiente)</div>
         </div>
         <div class="pt-2 space-y-2.5">
+          <button type="button" onclick="return window.agyOpenPdfGate(event)" class="no-print block w-full text-center bg-emerald-500 hover:bg-emerald-400 text-[#0B1220] font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">📄 Berechnung als A4-PDF + Steuer-Checkliste (0 €) →</button>
           <a href="itp-madrid.html" class="block w-full text-center bg-[#C87D28] hover:bg-amber-600 text-[#0B1220] font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">
             ITP-Kaufsteuer & Hypothek in Madrid berechnen →
           </a>
