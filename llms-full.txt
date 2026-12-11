@@ -15,31 +15,31 @@
 - [Russian Portal — Налоги при покупке и владении недвижимостью в Испании](https://fiscalvivienda.com/ru/)
 - [Modelo 210 Non-Resident Property Tax Calculator (Imputed Dec 31 & Rental Jan 20)](https://fiscalvivienda.com/calculadora-modelo-210-irnr-no-residentes.html)
 - [Casa Calendario — Non-Resident & Landlord Tax Calendar (.ics Alerts & Co-Owner Split)](https://fiscalvivienda.com/casa-calendario.html)
-- [Plusvalía Municipal (IIVTNU) & Capital Gains IRPF Seller Calculator](https://fiscalvivienda.com/calculadora-plusvalia-municipal-irpf-venta-vivienda.html)
-- [Rental Yield (Gross / Net / Mortgage ROE) & Ley de Vivienda IRPF Reductions](https://fiscalvivienda.com/calculadora-rentabilidad-alquiler-vivienda.html)
-- [Tourist License (VUT 2026) Regional Rules & Short-Term vs Long-Term Yield](https://fiscalvivienda.com/calculadora-licencia-turistica-vut-espana.html)
-- [Home Affordability Reverse Calculator (35% Bank of Spain Debt Ratio)](https://fiscalvivienda.com/que-vivienda-me-puedo-permitir.html)
+- [Plusvalía Municipal (IIVTNU) & Capital Gains IRPF Seller Calculator](https://fiscalvivienda.com/calculadora-plusvalia-irpf-venta.html)
+- [Rental Yield (Gross / Net / Mortgage ROE) & Ley de Vivienda IRPF Reductions](https://fiscalvivienda.com/calculadora-rentabilidad-alquiler-espana.html)
+- [Tourist License (VUT 2026) Regional Rules & Short-Term vs Long-Term Yield](https://fiscalvivienda.com/licencia-turistica-vut-espana.html)
+- [Home Affordability Reverse Calculator (35% Bank of Spain Debt Ratio)](https://fiscalvivienda.com/que-vivienda-puedo-comprar-sueldo-espana.html)
 - [Free Embeddable ITP & Mortgage Widget for Real Estate Agencies](https://fiscalvivienda.com/widget-inmobiliarias.html)
 - [Methodology & Statutory Reference Sources](https://fiscalvivienda.com/metodologia.html)
 
 ## 17 Spanish Autonomous Communities (2026 ITP / IVA / IGIC / AJD)
-- [Comunidad de Madrid — ITP 6.0% / Reduced 4.0% / IVA 10.0% + AJD 0.75%](https://fiscalvivienda.com/calculadora-itp-madrid.html)
-- [Cataluña — ITP 10.0% / Reduced 5.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-cataluna.html)
-- [Comunidad Valenciana — ITP 9.0% / Reduced 6.0% / IVA 10.0% + AJD 1.4%](https://fiscalvivienda.com/calculadora-itp-comunidad-valenciana.html)
-- [Andalucía — ITP 7.0% / Reduced 3.5% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/calculadora-itp-andalucia.html)
-- [Islas Baleares — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/calculadora-itp-baleares.html)
-- [Canarias — ITP 6.5% / Reduced 5.0% / IGIC 7.0% + AJD 0.75%](https://fiscalvivienda.com/calculadora-itp-canarias.html)
-- [País Vasco — ITP 4.0% / Reduced 2.5% / IVA 10.0% + AJD 0.5%](https://fiscalvivienda.com/calculadora-itp-pais-vasco.html)
-- [Galicia — ITP 8.0% / Reduced 3.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-galicia.html)
-- [Región de Murcia — ITP 7.75% / Reduced 3.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-murcia.html)
-- [Aragón — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-aragon.html)
-- [Principado de Asturias — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/calculadora-itp-asturias.html)
-- [Cantabria — ITP 9.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-cantabria.html)
-- [Castilla y León — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-castilla-y-leon.html)
-- [Castilla-La Mancha — ITP 9.0% / Reduced 5.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-castilla-la-mancha.html)
-- [Extremadura — ITP 8.0% / Reduced 7.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/calculadora-itp-extremadura.html)
-- [Comunidad Foral de Navarra — ITP 6.0% / Reduced 5.0% / IVA 10.0% + AJD 0.5%](https://fiscalvivienda.com/calculadora-itp-navarra.html)
-- [La Rioja — ITP 7.0% / Reduced 5.0% / IVA 10.0% + AJD 1.0%](https://fiscalvivienda.com/calculadora-itp-la-rioja.html)
+- [Comunidad de Madrid — ITP 6.0% / Reduced 4.0% / IVA 10.0% + AJD 0.75%](https://fiscalvivienda.com/itp-madrid.html)
+- [Cataluña — ITP 10.0% / Reduced 5.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/itp-cataluna.html)
+- [Comunidad Valenciana — ITP 9.0% / Reduced 6.0% / IVA 10.0% + AJD 1.4%](https://fiscalvivienda.com/itp-comunidad-valenciana.html)
+- [Andalucía — ITP 7.0% / Reduced 3.5% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/itp-andalucia.html)
+- [Islas Baleares — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/itp-baleares.html)
+- [Canarias — ITP 6.5% / Reduced 5.0% / IGIC 7.0% + AJD 0.75%](https://fiscalvivienda.com/itp-canarias.html)
+- [País Vasco — ITP 4.0% / Reduced 2.5% / IVA 10.0% + AJD 0.5%](https://fiscalvivienda.com/itp-pais-vasco.html)
+- [Galicia — ITP 8.0% / Reduced 3.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/itp-galicia.html)
+- [Región de Murcia — ITP 7.75% / Reduced 3.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/itp-murcia.html)
+- [Aragón — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/itp-aragon.html)
+- [Principado de Asturias — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.2%](https://fiscalvivienda.com/itp-asturias.html)
+- [Cantabria — ITP 9.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/itp-cantabria.html)
+- [Castilla y León — ITP 8.0% / Reduced 4.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/itp-castilla-y-leon.html)
+- [Castilla-La Mancha — ITP 9.0% / Reduced 5.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/itp-castilla-la-mancha.html)
+- [Extremadura — ITP 8.0% / Reduced 7.0% / IVA 10.0% + AJD 1.5%](https://fiscalvivienda.com/itp-extremadura.html)
+- [Comunidad Foral de Navarra — ITP 6.0% / Reduced 5.0% / IVA 10.0% + AJD 0.5%](https://fiscalvivienda.com/itp-navarra.html)
+- [La Rioja — ITP 7.0% / Reduced 5.0% / IVA 10.0% + AJD 1.0%](https://fiscalvivienda.com/itp-la-rioja.html)
 
 ## Spain Car Import & Modelo 576 BOE 2026 Calculators (497 Pages — ES, EN, DE, CA, RU)
 - [Importar Coche a España — Calculadora BOE 2026 & Modelo 576 (ES)](https://fiscalvivienda.com/importar-coche-espana/)
@@ -76,126 +76,126 @@
 
 ---
 
-## Detailed 2026 Spanish Regional Property Tax Reference (Updated 2026-12-03)
+## Detailed 2026 Spanish Regional Property Tax Reference (Updated 2026-12-11)
 
 ### Comunidad de Madrid (`madrid`)
 - General Resale ITP: 6.0% (Flat 6.0%)
 - Reduced ITP: 4.0% (Familia Numerosa (4%) / Bonificación habitual ≤250k€ (5,4%))
 - New Build Tax: IVA 10.0% + AJD 0.75%
 - Regional Note: Madrid aplica el ITP general más competitivo de régimen común (6%), con bonificación del 10% en cuota (5,4% efectivo) para viviendas habituales hasta 250.000 € y tipo superreducido del 4% para familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-madrid.html
+- Calculator: https://fiscalvivienda.com/itp-madrid.html
 
 ### Cataluña (`cataluna`)
 - General Resale ITP: 10.0% (up to €600,000: 10.0%, up to €900,000: 11.0%, up to €1,500,000: 12.0%, excess: 13.0%)
 - Reduced ITP: 5.0% (Jóvenes ≤32 años / Familia Numerosa o Monoparental (5%))
 - New Build Tax: IVA 10.0% + AJD 1.5%
 - Regional Note: Cataluña aplica una tarifa progresiva por tramos en ITP: 10% hasta 600.000 €, 11% de 600k a 900k €, 12% de 900k a 1,5M € y 13% a partir de 1,5M €. Tipo reducido del 5% para jóvenes y familias numerosas bajo límites de renta.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-cataluna.html
+- Calculator: https://fiscalvivienda.com/itp-cataluna.html
 
 ### Comunidad Valenciana (`comunidad-valenciana`)
 - General Resale ITP: 9.0% (up to €1,000,000: 9.0%, excess: 11.0%)
 - Reduced ITP: 6.0% (Jóvenes <35 años / Familia Numerosa (6% – 4%))
 - New Build Tax: IVA 10.0% + AJD 1.4%
 - Regional Note: La Comunidad Valenciana redujo su tipo general de ITP al 9% (y AJD al 1,4%), manteniendo un tramo del 11% para viviendas superiores a 1.000.000 € y tipos reducidos para jóvenes y familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-comunidad-valenciana.html
+- Calculator: https://fiscalvivienda.com/itp-comunidad-valenciana.html
 
 ### Andalucía (`andalucia`)
 - General Resale ITP: 7.0% (Flat 7.0%)
 - Reduced ITP: 3.5% (Jóvenes <35 años / Familia Numerosa (3,5%))
 - New Build Tax: IVA 10.0% + AJD 1.2%
 - Regional Note: Andalucía aplica un tipo fijo muy competitivo del 7% en ITP para cualquier importe, y un tipo reducido del 3,5% para menores de 35 años y familias numerosas en vivienda habitual (según topes de valor).
-- Calculator: https://fiscalvivienda.com/calculadora-itp-andalucia.html
+- Calculator: https://fiscalvivienda.com/itp-andalucia.html
 
 ### Islas Baleares (`baleares`)
 - General Resale ITP: 8.0% (up to €400,000: 8.0%, up to €600,000: 9.0%, up to €1,000,000: 10.0%, up to €2,000,000: 12.0%, excess: 13.0%)
 - Reduced ITP: 4.0% (Vivienda habitual ≤270k€ / Familia Numerosa (4% – 2%))
 - New Build Tax: IVA 10.0% + AJD 1.2%
 - Regional Note: Baleares aplica escala progresiva por tramos: 8% hasta 400k €, 9% de 400k a 600k €, 10% de 600k a 1M €, 12% hasta 2M € y 13% en exceso de 2M €, con exenciones para menores de 30 años en primera vivienda.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-baleares.html
+- Calculator: https://fiscalvivienda.com/itp-baleares.html
 
 ### Canarias (`canarias`)
 - General Resale ITP: 6.5% (Flat 6.5%)
 - Reduced ITP: 5.0% (Vivienda habitual (5%) / Familia Numerosa (1%))
 - New Build Tax: IGIC 7.0% + AJD 0.75%
 - Regional Note: Particularidad fiscal clave en Canarias: la vivienda de Obra Nueva NO tributa por IVA (10%), sino por IGIC al 7%, con AJD reducido al 0,75%. En segunda mano el ITP general es del 6,5%.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-canarias.html
+- Calculator: https://fiscalvivienda.com/itp-canarias.html
 
 ### País Vasco (`pais-vasco`)
 - General Resale ITP: 4.0% (Flat 4.0%)
 - Reduced ITP: 2.5% (Vivienda habitual / Familia Numerosa / Jóvenes (2,5%))
 - New Build Tax: IVA 10.0% + AJD 0.5%
 - Regional Note: Las Haciendas Forales del País Vasco (Bizkaia, Gipuzkoa, Álava) ofrecen el ITP más bajo de España: 4% general en segunda mano y 2,5% reducido para vivienda habitual y familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-pais-vasco.html
+- Calculator: https://fiscalvivienda.com/itp-pais-vasco.html
 
 ### Galicia (`galicia`)
 - General Resale ITP: 8.0% (Flat 8.0%)
 - Reduced ITP: 3.0% (Menores de 36 años / Familia Numerosa (3%))
 - New Build Tax: IVA 10.0% + AJD 1.5%
 - Regional Note: Galicia aplica un tipo general del 8% en ITP y un tipo superreducido del 3% para menores de 36 años y familias numerosas en vivienda habitual.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-galicia.html
+- Calculator: https://fiscalvivienda.com/itp-galicia.html
 
 ### Región de Murcia (`murcia`)
 - General Resale ITP: 7.75% (Flat 7.75%)
 - Reduced ITP: 3.0% (Jóvenes ≤35 años / Familia Numerosa (3%))
 - New Build Tax: IVA 10.0% + AJD 1.5%
 - Regional Note: La Región de Murcia fija su ITP general en el 7,75%, con reducción al 3% para jóvenes de hasta 35 años y familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-murcia.html
+- Calculator: https://fiscalvivienda.com/itp-murcia.html
 
 ### Aragón (`aragon`)
 - General Resale ITP: 8.0% (up to €400,000: 8.0%, up to €700,000: 9.0%, excess: 10.0%)
 - Reduced ITP: 4.0% (Bonificación Familia Numerosa / Jóvenes <35 (~4%))
 - New Build Tax: IVA 10.0% + AJD 1.5%
 - Regional Note: Aragón aplica escala progresiva desde el 8% (primeros 400.000 €) hasta el 10%, con importantes bonificaciones en cuota para familias numerosas y menores de 35 años.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-aragon.html
+- Calculator: https://fiscalvivienda.com/itp-aragon.html
 
 ### Principado de Asturias (`asturias`)
 - General Resale ITP: 8.0% (up to €300,000: 8.0%, up to €500,000: 9.0%, excess: 10.0%)
 - Reduced ITP: 4.0% (Jóvenes ≤35 años / Familia Numerosa (4%))
 - New Build Tax: IVA 10.0% + AJD 1.2%
 - Regional Note: Asturias grava con el 8% hasta 300.000 €, 9% entre 300k y 500k € y 10% el exceso, ofreciendo tipo reducido del 4% a jóvenes y familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-asturias.html
+- Calculator: https://fiscalvivienda.com/itp-asturias.html
 
 ### Cantabria (`cantabria`)
 - General Resale ITP: 9.0% (Flat 9.0%)
 - Reduced ITP: 4.0% (Jóvenes <36 / Familia Numerosa (4%) · Habitual ≤300k (7%))
 - New Build Tax: IVA 10.0% + AJD 1.5%
 - Regional Note: Cantabria sitúa el tipo general en el 9% (7% para vivienda habitual hasta 300.000 €) y tipos reducidos del 4% para jóvenes y familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-cantabria.html
+- Calculator: https://fiscalvivienda.com/itp-cantabria.html
 
 ### Castilla y León (`castilla-y-leon`)
 - General Resale ITP: 8.0% (Flat 8.0%)
 - Reduced ITP: 4.0% (Menores de 36 años / Familia Numerosa (4%))
 - New Build Tax: IVA 10.0% + AJD 1.5%
 - Regional Note: Castilla y León aplica un 8% general de ITP y un 4% reducido para menores de 36 años y familias numerosas en vivienda habitual.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-castilla-y-leon.html
+- Calculator: https://fiscalvivienda.com/itp-castilla-y-leon.html
 
 ### Castilla-La Mancha (`castilla-la-mancha`)
 - General Resale ITP: 9.0% (Flat 9.0%)
 - Reduced ITP: 5.0% (Primera vivienda <36 años / Familia Numerosa (5% – 3%))
 - New Build Tax: IVA 10.0% + AJD 1.5%
 - Regional Note: Castilla-La Mancha aplica un 9% general, reduciéndose al 6% en primera vivienda habitual y hasta el 3%–5% para menores de 36 años y familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-castilla-la-mancha.html
+- Calculator: https://fiscalvivienda.com/itp-castilla-la-mancha.html
 
 ### Extremadura (`extremadura`)
 - General Resale ITP: 8.0% (up to €360,000: 8.0%, up to €600,000: 10.0%, excess: 11.0%)
 - Reduced ITP: 7.0% (Vivienda habitual / Jóvenes / Familia Numerosa (7% – 4%))
 - New Build Tax: IVA 10.0% + AJD 1.5%
 - Regional Note: Extremadura aplica un 8% hasta 360.000 € y tramos superiores del 10% y 11%, con reducciones para vivienda habitual de jóvenes y familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-extremadura.html
+- Calculator: https://fiscalvivienda.com/itp-extremadura.html
 
 ### Comunidad Foral de Navarra (`navarra`)
 - General Resale ITP: 6.0% (Flat 6.0%)
 - Reduced ITP: 5.0% (Vivienda habitual / Familia Numerosa (5%))
 - New Build Tax: IVA 10.0% + AJD 0.5%
 - Regional Note: Navarra mantiene bajo su régimen foral un competitivo 6% general de ITP y 0,5% de AJD, con reducciones al 5% para familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-navarra.html
+- Calculator: https://fiscalvivienda.com/itp-navarra.html
 
 ### La Rioja (`la-rioja`)
 - General Resale ITP: 7.0% (Flat 7.0%)
 - Reduced ITP: 5.0% (Jóvenes <36 años / Familia Numerosa (5% – 3%))
 - New Build Tax: IVA 10.0% + AJD 1.0%
 - Regional Note: La Rioja grava las transmisiones de vivienda usada al 7% general, con tipos reducidos del 5% y 3% para jóvenes y familias numerosas.
-- Calculator: https://fiscalvivienda.com/calculadora-itp-la-rioja.html
+- Calculator: https://fiscalvivienda.com/itp-la-rioja.html
 
 ---
 

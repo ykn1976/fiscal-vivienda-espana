@@ -323,6 +323,18 @@
     return false;
   };
 
+  function trackUtmSourceSitewide() {
+    try {
+      var qs = new URLSearchParams(window.location.search);
+      var src = (qs.get('utm_source') || '').toLowerCase();
+      var allowed = ['yt_short', 'yt_long', 'yt_m210', 'yt_bio', 'tg_feed', 'mcp_tool', 'wa_share'];
+      if (allowed.indexOf(src) !== -1 && window.sessionStorage && !window.sessionStorage.getItem('fv_ref_' + src)) {
+        window.sessionStorage.setItem('fv_ref_' + src, '1');
+        pingEvent(src);
+      }
+    } catch (e) {}
+  }
+
   function trackOrganicReferrer() {
     try {
       var qs = new URLSearchParams(window.location.search);
@@ -462,6 +474,7 @@
   }
 
   function boot() {
+    trackUtmSourceSitewide();
     trackOrganicReferrer();
     initBoePicker();
     initM210InlineIcs();
