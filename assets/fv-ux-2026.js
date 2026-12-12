@@ -8,33 +8,35 @@
     es: {
       applied: '✅ Aplicado de tablas BOE:',
       pdfKicker: 'DOSSIER PDF A4 · TABLAS OFICIALES 2026',
-      pdfTitle: 'Descargar Dossier PDF + Checklist Fiscal',
-      pdfDescCar: 'Introduce tu correo para recibir gratis el Checklist de los 4 puntos críticos (casillas K y V.7 del COC + factura alemana §25a UStG contra ITP doble) y abrir al instante tu Dossier PDF A4:',
-      pdfDescM210: 'Introduce tu correo para recibir la Guía de los 4 controles del Modelo 210 (plazo 31 dic vs 20 ene, casilla 1,1% / 2% del recibo IBI, 19% UE vs 24% y división por cada NIE en parejas) + aviso de Casa Calendario y abrir ahora tu Resumen PDF A4:',
-      pdfDescRe: 'Introduce tu correo para recibir acceso prioritario a Casa Calendario (alertas AEAT / ITP) y abrir al instante tu Memorándum PDF A4 listo para guardar:',
-      pdfDescUs: 'Enter your email for priority access to AppealDesk software kits and immediately open your printable A4 Comparable Worksheet PDF:',
+      pdfTitle: 'Enviar copia del cálculo + Abrir PDF A4',
+      pdfCalcPrefix: 'Tu cálculo actual:',
+      pdfDescCar: 'Recibe en tu correo esta liquidación exacta con las 4 casillas críticas (COC K y V.7 + factura §25a UStG) y abre al instante tu Dossier PDF A4:',
+      pdfDescM210: 'Recibe en tu correo una copia de tu cuota calculada + la guía de 4 casillas del Modelo 210 (IBI 1,1%/2%, plazo 31 dic vs 20 ene y NIE por cotitular) y abre ahora el PDF A4:',
+      pdfDescRe: 'Recibe en tu correo una copia de este cálculo desglosado + resumen de plazos AEAT y abre ahora tu Memorándum PDF A4:',
+      pdfDescUs: 'Send a copy of this exact worksheet to your inbox and immediately open your printable A4 Property Tax Appeal PDF:',
       ph: 'tu@email.com',
-      submit: '📩 Recibir Checklist + Abrir PDF A4 →',
+      submit: '📩 Enviar copia + Abrir PDF A4 →',
       sending: 'Abriendo PDF...',
-      waBtn: '💬 Enviarme este cálculo a mi WhatsApp',
-      skip: 'Imprimir borrador básico directamente sin checklist →',
+      waBtn: '💬 Guardar este resumen en WhatsApp',
+      skip: 'Solo imprimir sin copia por correo',
       close: 'Cerrar',
-      priv: 'RGPD · Cero spam · Solo herramientas fiscales de autoservicio.',
+      priv: 'RGPD · Cero spam · Solo tu copia y herramientas de autoservicio.',
       icsToast: '✅ Archivo .ics descargado con tu cuota exacta para Apple / Google Calendar'
     },
     ca: {
       applied: '✅ Aplicat de taules BOE:',
       pdfKicker: 'DOSSIER PDF A4 · TAULES OFICIALS 2026',
-      pdfTitle: 'Descarregar Dossier PDF + Checklist Fiscal',
-      pdfDescCar: 'Introdueix el teu correu per rebre gratis el Checklist dels 4 punts crítics (COC K i V.7 + factura §25a UStG) i obrir al moment el teu Dossier PDF A4:',
-      pdfDescM210: 'Introdueix el teu correu per rebre la Guia dels 4 controls del Model 210 (termini 31 des vs 20 gen, coeficient 1,1% / 2% IBI, 19% UE vs 24% i cotitulars per NIE) + avís de Casa Calendari i obrir ara el teu Resum PDF A4:',
-      pdfDescRe: 'Introdueix el teu correu per rebre avís prioritari de Casa Calendario i obrir al moment el teu Memoràndum PDF A4:',
-      pdfDescUs: 'Enter your email to unlock your printable PDF worksheet:',
+      pdfTitle: 'Enviar còpia del càlcul + Obrir PDF A4',
+      pdfCalcPrefix: 'El teu càlcul:',
+      pdfDescCar: 'Rep al teu correu aquesta liquidació exacta amb les 4 caselles crítiques (COC K i V.7 + factura §25a UStG) i obre al moment el Dossier PDF A4:',
+      pdfDescM210: 'Rep al teu correu una còpia de la teva quota calculada + guia de 4 caselles del Model 210 (IBI 1,1%/2%, termini 31 des vs 20 gen i NIE) i obre ara el PDF A4:',
+      pdfDescRe: 'Rep al teu correu una còpia d\'aquest càlcul detallat i obre ara el teu Memoràndum PDF A4:',
+      pdfDescUs: 'Email yourself a copy of this worksheet and immediately open your printable PDF:',
       ph: 'el-teu@email.com',
-      submit: '📩 Rebre Checklist + Obrir PDF A4 →',
+      submit: '📩 Enviar còpia + Obrir PDF A4 →',
       sending: 'Obrint PDF...',
-      waBtn: '💬 Enviar-me aquest càlcul per WhatsApp',
-      skip: 'Imprimir esborrany bàsic sense checklist →',
+      waBtn: '💬 Guardar aquest resum a WhatsApp',
+      skip: 'Només imprimir sense còpia per correu',
       close: 'Tancar',
       priv: 'RGPD · Sense spam.',
       icsToast: '✅ Arxiu .ics descarregat amb la teva quota exacta al calendari'
@@ -42,52 +44,55 @@
     en: {
       applied: '✅ Applied from BOE tables:',
       pdfKicker: 'PRINTABLE A4 PDF DOSSIER · 2026 TABLES',
-      pdfTitle: 'Download A4 PDF Dossier + Tax Checklist',
-      pdfDescCar: 'Enter your email to get the free 4-Point EU Import Checklist (COC fields K & V.7 + German §25a UStG invoice rule) and immediately open your A4 PDF Dossier:',
-      pdfDescM210: 'Enter your email for the free 4-Point Modelo 210 Checklist (Dec 31 vs Jan 20 deadline, 1.1% vs 2.0% IBI cadastral box, 19% EU vs 24% non-EU rule & separate NIE co-owner split) + Casa Calendario alerts, and open your A4 PDF Summary now:',
-      pdfDescRe: 'Enter your email for priority access to Casa Calendario deadline alerts and immediately open your printable A4 Property Tax Memorandum PDF:',
-      pdfDescUs: 'Enter your email for priority access to AppealDesk software templates and immediately open your printable Property Tax Appeal PDF Worksheet:',
+      pdfTitle: 'Email calculation copy + Open A4 PDF',
+      pdfCalcPrefix: 'Your figure:',
+      pdfDescCar: 'Get a saved copy of your exact import breakdown with the 4 critical boxes (COC K & V.7 + §25a UStG invoice) and open your A4 PDF now:',
+      pdfDescM210: 'Get a saved copy of your exact Modelo 210 figure + 4-box filing guide (1.1%/2% IBI coefficient, Dec 31 vs Jan 20 deadline & NIE split) and open your A4 PDF now:',
+      pdfDescRe: 'Get a saved copy of this breakdown + tax deadline summary and open your printable A4 PDF now:',
+      pdfDescUs: 'Email yourself a copy of this worksheet and immediately open your printable A4 Appeal PDF:',
       ph: 'you@example.com',
-      submit: '📩 Send Checklist + Open PDF Now →',
+      submit: '📩 Email copy + Open A4 PDF →',
       sending: 'Opening PDF...',
-      waBtn: '💬 Save / Share this breakdown on WhatsApp',
-      skip: 'Print basic draft directly without checklist →',
+      waBtn: '💬 Save this summary on WhatsApp',
+      skip: 'Print only without email copy',
       close: 'Close',
-      priv: 'GDPR compliant · Zero spam · Self-serve software notice only.',
+      priv: 'GDPR compliant · Zero spam · Saved copy only.',
       icsToast: '✅ .ics reminder downloaded with your exact Modelo 210 tax figure'
     },
     de: {
       applied: '✅ Aus BOE-Tabelle übernommen:',
       pdfKicker: 'PDF-DOSSIER A4 · AMTLICHE TABELLEN 2026',
-      pdfTitle: 'A4-PDF-Dossier + Steuer-Checkliste öffnen',
-      pdfDescCar: 'E-Mail eingeben für die kostenlose 4-Punkte-Checkliste (COC-Felder K & V.7 + §25a-Rechnung) und sofortiges Öffnen Ihres A4-PDF-Dossiers:',
-      pdfDescM210: 'E-Mail eingeben für die 4-Punkte-Checkliste zum Modelo 210 (Frist 31.12. vs. 20.01., 1,1% / 2,0% IBI-Katasterfeld, 19% EU vs. 24% & getrennte NIE-Abgabe bei Ehepaaren) + Casa-Calendario-Hinweis und sofortiges Öffnen Ihrer A4-PDF-Berechnung:',
-      pdfDescRe: 'E-Mail eingeben für prioritären Zugang zu Casa Calendario und sofortiges Öffnen Ihres A4-Steuer-Memorandums als PDF:',
+      pdfTitle: 'Berechnung sichern + A4-PDF öffnen',
+      pdfCalcPrefix: 'Aktuelle Berechnung:',
+      pdfDescCar: 'Erhalten Sie Ihre exakte Import-Berechnung samt 4 Pflichtfeldern (COC K & V.7 + §25a-Rechnung) per E-Mail und öffnen Sie sofort Ihr A4-PDF:',
+      pdfDescM210: 'Erhalten Sie Ihre exakte Modelo-210-Summe samt 4-Felder-Prüfguide (1,1%/2,0% IBI, Frist 31.12. vs. 20.01., NIE-Aufteilung) per E-Mail und öffnen Sie sofort Ihr A4-PDF:',
+      pdfDescRe: 'Erhalten Sie diese Berechnung als E-Mail-Kopie und öffnen Sie sofort Ihr druckfertiges A4-PDF:',
       pdfDescUs: 'Enter your email to immediately open your PDF worksheet:',
       ph: 'ihre@email.de',
-      submit: '📩 Checkliste + A4-PDF jetzt öffnen →',
+      submit: '📩 Kopie senden + A4-PDF öffnen →',
       sending: 'PDF wird geöffnet...',
-      waBtn: '💬 Berechnung per WhatsApp speichern / teilen',
-      skip: 'Basis-Entwurf direkt ohne Checkliste drucken →',
+      waBtn: '💬 Ergebnis per WhatsApp speichern',
+      skip: 'Nur drucken ohne E-Mail-Kopie',
       close: 'Schließen',
-      priv: 'DSGVO-konform · Kein Spam.',
+      priv: 'DSGVO-konform · Kein Spam · Nur Ihre Berechnung.',
       icsToast: '✅ .ics-Termin mit Ihrem exakten Modelo-210-Betrag heruntergeladen'
     },
     ru: {
       applied: '✅ Подставлено из таблиц BOE:',
       pdfKicker: 'ДОСЬЕ PDF A4 · ОФИЦИАЛЬНЫЕ ТАБЛИЦЫ 2026',
-      pdfTitle: 'Скачать PDF-досье А4 + налоговый чек-лист',
-      pdfDescCar: 'Введите email, чтобы бесплатно получить памятку по 4 графам немецких документов (COC K и V.7 + счёт §25a UStG) и сразу открыть печать PDF-досье А4:',
-      pdfDescM210: 'Введите email для памятки по 4 графам Modelo 210 (срок 31.12 и 20.01, коэффициент 1,1% / 2,0% в квитанции IBI, 19% ЕС против 24% и раздельная подача по каждому NIE супругов) + доступ к Casa Calendario и мгновенного открытия PDF-расчёта А4:',
-      pdfDescRe: 'Введите email для приоритетного доступа к календарю налогов Casa Calendario и мгновенного открытия PDF-меморандума А4:',
+      pdfTitle: 'Сохранить расчёт на почту + Открыть PDF А4',
+      pdfCalcPrefix: 'Текущий расчёт:',
+      pdfDescCar: 'Получите точный расчёт с памяткой по 4 обязательным графам (COC K и V.7 + счёт §25a UStG) на почту и сразу откройте PDF-досье А4:',
+      pdfDescM210: 'Получите копию вашего точного расчёта Modelo 210 и шпаргалку по 4 графам (IBI 1,1%/2,0%, срок 31.12/20.01 и разделение по NIE) на почту и откройте PDF А4:',
+      pdfDescRe: 'Получите копию этого расчёта на почту и сразу откройте PDF А4 для печати:',
       pdfDescUs: 'Введите email для мгновенного открытия PDF-листа расчёта:',
       ph: 'you@example.com',
-      submit: '📩 Получить чек-лист + Открыть PDF А4 →',
+      submit: '📩 Сохранить копию + Открыть PDF А4 →',
       sending: 'Открываем PDF...',
-      waBtn: '💬 Сохранить / отправить расчёт в WhatsApp',
-      skip: 'Напечатать базовый черновик без чек-листа →',
+      waBtn: '💬 Сохранить расчёт в WhatsApp',
+      skip: 'Только печать без копии на почту',
       close: 'Закрыть',
-      priv: 'Без спама · Только уведомление по налоговому калькулятору.',
+      priv: 'Без спама · Только копия расчёта.',
       icsToast: '✅ Файл .ics с вашей точной суммой налога Modelo 210 скачан в календарь'
     }
   };
@@ -205,6 +210,17 @@
 
   /* 3. 1-Step PDF Dossier Email + WhatsApp Gate */
   var modalEl = null;
+  function getLiveCalcSummary() {
+    var ids = ['tax210Out', 'totalOut', 'resTax', 'rowGrandTotal', 'maxHouseOut', 'outNet', 'netOut', 'totalTaxOut'];
+    for (var i = 0; i < ids.length; i++) {
+      var el = document.getElementById(ids[i]);
+      if (el && el.textContent && el.textContent.trim()) {
+        var txt = el.textContent.replace(/\s+/g, ' ').trim();
+        if (txt.length <= 40) return txt;
+      }
+    }
+    return '';
+  }
   function ensurePdfModal() {
     if (modalEl) return modalEl;
     var lg = detectLang();
@@ -227,16 +243,17 @@
           '</div>' +
           '<button type="button" id="agyPdfCloseBtn" class="text-xs font-bold uppercase px-2.5 py-1 border border-slate-300 hover:bg-slate-100">' + L.close + '</button>' +
         '</div>' +
+        '<div id="agyPdfCalcPreview" class="hidden px-3 py-2 bg-[#F5F4F0] border-l-4 border-[#B45309] text-xs font-bold text-[#0B1220]"></div>' +
         '<p class="text-xs text-slate-600 leading-relaxed">' + desc + '</p>' +
         '<form id="agyPdfGateForm" class="space-y-2.5">' +
-          '<input id="agyPdfGateEmail" type="email" required placeholder="' + L.ph + '" class="w-full p-3 bg-[#F5F4F0] border border-slate-300 text-xs font-semibold text-[#0B1220]" />' +
+          '<input id="agyPdfGateEmail" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" autocorrect="off" spellcheck="false" required placeholder="' + L.ph + '" class="w-full p-3 bg-[#F5F4F0] border border-slate-300 text-base sm:text-xs font-semibold text-[#0B1220]" />' +
           '<button id="agyPdfGateSubmit" type="submit" class="w-full bg-[#0B1220] hover:bg-[#D97706] hover:text-[#0B1220] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 px-4 transition">' + L.submit + '</button>' +
         '</form>' +
-        (isUs ? '' : '<button type="button" id="agyPdfWaBtn" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs uppercase tracking-wider py-3 px-4 transition">' + L.waBtn + '</button>') +
+        (isUs ? '' : '<button type="button" id="agyPdfWaBtn" class="block w-full text-center text-xs font-semibold text-emerald-700 hover:text-emerald-900 py-2 border border-emerald-200 bg-emerald-50/70 transition">' + L.waBtn + '</button>') +
         '<div class="pt-1 flex items-center justify-between gap-2 text-[11px] text-slate-500">' +
           '<span>' + L.priv + '</span>' +
         '</div>' +
-        '<button type="button" id="agyPdfSkipBtn" class="block w-full text-center text-[11px] text-slate-500 underline hover:text-slate-800 pt-1">' + L.skip + '</button>' +
+        '<button type="button" id="agyPdfSkipBtn" class="block w-full text-center text-[11px] text-slate-400 underline hover:text-slate-600 pt-0.5">' + L.skip + '</button>' +
       '</div>';
     document.body.appendChild(wrap);
     modalEl = wrap;
@@ -245,14 +262,21 @@
       wrap.classList.add('hidden');
       wrap.classList.remove('flex');
     }
+    function closeWithLog() {
+      pingEvent('pdf_close');
+      closeM();
+    }
     function triggerPrint() {
       closeM();
       setTimeout(function() { window.print(); }, 150);
     }
 
-    document.getElementById('agyPdfCloseBtn').addEventListener('click', closeM);
-    wrap.addEventListener('click', function(e) { if (e.target === wrap) closeM(); });
-    document.getElementById('agyPdfSkipBtn').addEventListener('click', triggerPrint);
+    document.getElementById('agyPdfCloseBtn').addEventListener('click', closeWithLog);
+    wrap.addEventListener('click', function(e) { if (e.target === wrap) closeWithLog(); });
+    document.getElementById('agyPdfSkipBtn').addEventListener('click', function() {
+      pingEvent('pdf_skip');
+      triggerPrint();
+    });
 
     var waBtn = document.getElementById('agyPdfWaBtn');
     if (waBtn) {
@@ -314,6 +338,17 @@
       }
     } catch (e) {}
     var m = ensurePdfModal();
+    var prevEl = document.getElementById('agyPdfCalcPreview');
+    if (prevEl) {
+      var fig = getLiveCalcSummary();
+      var L = I18N[detectLang()] || I18N.es;
+      if (fig) {
+        prevEl.textContent = L.pdfCalcPrefix + ' ' + fig;
+        prevEl.classList.remove('hidden');
+      } else {
+        prevEl.classList.add('hidden');
+      }
+    }
     m.classList.remove('hidden');
     m.classList.add('flex');
     setTimeout(function() {
@@ -455,6 +490,10 @@
       if (!a) return;
       var h = (a.getAttribute('href') || '').toLowerCase();
       var rel = (a.getAttribute('rel') || '').toLowerCase();
+      if (h.indexOf('t.me/importarcocheboe_bot') !== -1) {
+        pingEvent('tg_bot_click');
+        return;
+      }
       if (h.indexOf('wa.me/') !== -1 || h.indexOf('api.whatsapp.com/') !== -1) {
         pingEvent('wa_share_out');
         return;
