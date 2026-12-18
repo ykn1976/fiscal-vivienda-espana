@@ -206,8 +206,8 @@
 
         <div class="bg-white line-box p-6 space-y-3">
           <h2 class="font-serif text-2xl font-bold">Su Calendario Personalizado de Obligaciones (2026–2027)</h2>
-          <div class="p-3 bg-[#F4F1EA] border-l-4 border-[#C87D28] text-xs"><strong class="uppercase text-[#C87D28]">Hasta 31 Diciembre:</strong> Modelo 210 AEAT — Renta Imputada (días no alquilados del año anterior)</div>
-          <div id="evRentBox" class="p-3 bg-[#F4F1EA] border-l-4 border-emerald-600 text-xs"><strong class="uppercase text-emerald-800">1 – 20 Enero:</strong> Modelo 210 Agrupación Anual de Alquileres (ingresos del año anterior)</div>
+          <div class="p-3 bg-[#F4F1EA] border-l-4 border-[#C87D28] text-xs"><strong class="uppercase text-[#C87D28]">Hasta 31 Diciembre:</strong> Modelo 210 AEAT — Renta Imputada (días no alquilados del año anterior; rentas de 2026: del 1 de abril al 31 de diciembre de 2027)</div>
+          <div id="evRentBox" class="p-3 bg-[#F4F1EA] border-l-4 border-emerald-600 text-xs"><strong class="uppercase text-emerald-800">1 – 20 Abril:</strong> Modelo 210 Agrupación Anual de Alquileres con resultado a ingresar (ingresos del año anterior; domiciliación hasta el 15 de abril). Resultado cero: 1 – 20 enero</div>
           <div id="evVutBox" class="p-3 bg-[#F4F1EA] border-l-4 border-blue-700 text-xs"><strong class="uppercase text-blue-900">Febrero (anual):</strong> Modelo Informativo NRU / Ventanilla Única Digital (si tiene licencia turística VUT)</div>
           <div class="p-3 bg-[#F4F1EA] border-l-4 border-slate-700 text-xs"><strong class="uppercase text-slate-900">Mayo – Noviembre:</strong> Recibo Municipal IBI y Tasa de Basuras (domiciliar en cuenta SEPA para evitar recargo 5%–20%)</div>
         </div>
@@ -249,8 +249,8 @@
         <div style="background:#FEF2F2; padding:9px; border-left:3px solid #B91C1C;"><div>Riesgo Recargo Extemporáneo (+6m)</div><strong id="pCalPen" style="font-size:18px;">+0 €</strong></div>
       </div>
       <div style="font-size:10px; line-height:1.7;">
-        <div>• <strong>Hasta 31 Diciembre:</strong> Modelo 210 AEAT — Renta Imputada (días no alquilados del año anterior)</div>
-        <div>• <strong>1 – 20 Enero:</strong> Modelo 210 Agrupación Anual de Alquileres (ingresos del año anterior)</div>
+        <div>• <strong>Hasta 31 Diciembre:</strong> Modelo 210 AEAT — Renta Imputada (días no alquilados del año anterior; rentas de 2026: del 1 de abril al 31 de diciembre de 2027)</div>
+        <div>• <strong>1 – 20 Abril:</strong> Modelo 210 Agrupación Anual de Alquileres con resultado a ingresar (ingresos del año anterior; domiciliación hasta el 15 de abril). Resultado cero: 1 – 20 enero</div>
         <div>• <strong>Febrero (anual):</strong> Modelo Informativo NRU / Ventanilla Única Digital (si tiene licencia turística VUT)</div>
         <div>• <strong>Mayo – Noviembre:</strong> Recibo Municipal IBI y Tasa de Basuras (domiciliar en cuenta SEPA para evitar recargo 5%–20%)</div>
       </div>
@@ -305,8 +305,14 @@
         'BEGIN:VEVENT',
         'DTSTART;VALUE=DATE:20270110',
         'DTEND;VALUE=DATE:20270111',
-        'SUMMARY:AEAT Modelo 210 Alquiler Anual (Plazo 1-20 Enero)',
-        'DESCRIPTION:Liquidacion anual alquileres no residentes - https://fiscalvivienda.com/casa-calendario.html',
+        'SUMMARY:AEAT Modelo 210 Alquiler 2026 - SOLO si el resultado es cero (1-20 Enero)',
+        'DESCRIPTION:Con resultado a ingresar el plazo es del 1 al 20 de abril de 2027 - https://fiscalvivienda.com/casa-calendario.html',
+        'END:VEVENT',
+        'BEGIN:VEVENT',
+        'DTSTART;VALUE=DATE:20270410',
+        'DTEND;VALUE=DATE:20270411',
+        'SUMMARY:AEAT Modelo 210 Alquiler 2026 a ingresar (Plazo 1-20 Abril)',
+        'DESCRIPTION:Domiciliacion hasta el 15 de abril. Orden HAC/623/2026 - https://fiscalvivienda.com/casa-calendario.html',
         'END:VEVENT',
         'BEGIN:VEVENT',
         'DTSTART;VALUE=DATE:20270210',

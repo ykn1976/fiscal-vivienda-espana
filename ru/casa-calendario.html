@@ -206,8 +206,8 @@
 
         <div class="bg-white line-box p-6 space-y-3">
           <h2 class="font-serif text-2xl font-bold">Ваш персональный график обязательств в Испании (2026–2027)</h2>
-          <div class="p-3 bg-[#F4F1EA] border-l-4 border-[#C87D28] text-xs"><strong class="uppercase text-[#C87D28]">До 31 декабря:</strong> Декларация Modelo 210 AEAT — вменённый налог за все дни без аренды прошлого года</div>
-          <div id="evRentBox" class="p-3 bg-[#F4F1EA] border-l-4 border-emerald-600 text-xs"><strong class="uppercase text-emerald-800">1 – 20 января:</strong> Годовая декларация Modelo 210 по доходам от сдачи жилья в аренду за прошлый год</div>
+          <div class="p-3 bg-[#F4F1EA] border-l-4 border-[#C87D28] text-xs"><strong class="uppercase text-[#C87D28]">До 31 декабря:</strong> Декларация Modelo 210 AEAT — вменённый налог за дни без аренды в прошлом году (за 2026 год: 1 апреля – 31 декабря 2027)</div>
+          <div id="evRentBox" class="p-3 bg-[#F4F1EA] border-l-4 border-emerald-600 text-xs"><strong class="uppercase text-emerald-800">1 – 20 апреля:</strong> Годовая декларация Modelo 210 с налогом к уплате по аренде за прошлый год (автосписание — до 15 апреля). Нулевой результат: 1 – 20 января</div>
           <div id="evVutBox" class="p-3 bg-[#F4F1EA] border-l-4 border-blue-700 text-xs"><strong class="uppercase text-blue-900">Февраль (ежегодно):</strong> Ежегодный информационный отчёт по номеру туристического реестра NRU / VUT</div>
           <div class="p-3 bg-[#F4F1EA] border-l-4 border-slate-700 text-xs"><strong class="uppercase text-slate-900">Май – Ноябрь:</strong> Муниципальный налог IBI и сбор за вывоз мусора (подключите автосписание SEPA во избежание пени 5%–20%)</div>
         </div>
@@ -249,8 +249,8 @@
         <div style="background:#FEF2F2; padding:9px; border-left:3px solid #B91C1C;"><div>Риск пени при просрочке (+6 мес)</div><strong id="pCalPen" style="font-size:18px;">+0 €</strong></div>
       </div>
       <div style="font-size:10px; line-height:1.7;">
-        <div>• <strong>До 31 декабря:</strong> Декларация Modelo 210 AEAT — вменённый налог за все дни без аренды прошлого года</div>
-        <div>• <strong>1 – 20 января:</strong> Годовая декларация Modelo 210 по доходам от сдачи жилья в аренду за прошлый год</div>
+        <div>• <strong>До 31 декабря:</strong> Декларация Modelo 210 AEAT — вменённый налог за дни без аренды в прошлом году (за 2026 год: 1 апреля – 31 декабря 2027)</div>
+        <div>• <strong>1 – 20 апреля:</strong> Годовая декларация Modelo 210 с налогом к уплате по аренде за прошлый год (автосписание — до 15 апреля). Нулевой результат: 1 – 20 января</div>
         <div>• <strong>Февраль (ежегодно):</strong> Ежегодный информационный отчёт по номеру туристического реестра NRU / VUT</div>
         <div>• <strong>Май – Ноябрь:</strong> Муниципальный налог IBI и сбор за вывоз мусора (подключите автосписание SEPA во избежание пени 5%–20%)</div>
       </div>
@@ -305,8 +305,14 @@
         'BEGIN:VEVENT',
         'DTSTART;VALUE=DATE:20270110',
         'DTEND;VALUE=DATE:20270111',
-        'SUMMARY:AEAT Modelo 210 Alquiler Anual (Plazo 1-20 Enero)',
-        'DESCRIPTION:Liquidacion anual alquileres no residentes - https://fiscalvivienda.com/casa-calendario.html',
+        'SUMMARY:AEAT Modelo 210 Alquiler 2026 - SOLO si el resultado es cero (1-20 Enero)',
+        'DESCRIPTION:Con resultado a ingresar el plazo es del 1 al 20 de abril de 2027 - https://fiscalvivienda.com/casa-calendario.html',
+        'END:VEVENT',
+        'BEGIN:VEVENT',
+        'DTSTART;VALUE=DATE:20270410',
+        'DTEND;VALUE=DATE:20270411',
+        'SUMMARY:AEAT Modelo 210 Alquiler 2026 a ingresar (Plazo 1-20 Abril)',
+        'DESCRIPTION:Domiciliacion hasta el 15 de abril. Orden HAC/623/2026 - https://fiscalvivienda.com/casa-calendario.html',
         'END:VEVENT',
         'BEGIN:VEVENT',
         'DTSTART;VALUE=DATE:20270210',

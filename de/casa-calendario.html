@@ -206,8 +206,8 @@
 
         <div class="bg-white line-box p-6 space-y-3">
           <h2 class="font-serif text-2xl font-bold">Ihr persönlicher Fristenplan 2026–2027 in Spanien</h2>
-          <div class="p-3 bg-[#F4F1EA] border-l-4 border-[#C87D28] text-xs"><strong class="uppercase text-[#C87D28]">Bis 31. Dezember:</strong> AEAT Modelo 210 — Selbstnutzungssteuer (Eigennutzungstage des Vorjahres)</div>
-          <div id="evRentBox" class="p-3 bg-[#F4F1EA] border-l-4 border-emerald-600 text-xs"><strong class="uppercase text-emerald-800">1. – 20. Januar:</strong> AEAT Modelo 210 — Jährliche Mieteinnahmen-Erklärung (Vorjahresmieten)</div>
+          <div class="p-3 bg-[#F4F1EA] border-l-4 border-[#C87D28] text-xs"><strong class="uppercase text-[#C87D28]">Bis 31. Dezember:</strong> AEAT Modelo 210 — Selbstnutzungssteuer (Eigennutzungstage des Vorjahres; für 2026: 1. April – 31. Dezember 2027)</div>
+          <div id="evRentBox" class="p-3 bg-[#F4F1EA] border-l-4 border-emerald-600 text-xs"><strong class="uppercase text-emerald-800">1. – 20. April:</strong> AEAT Modelo 210 — Jährliche Mieteinnahmen-Erklärung mit Zahlbetrag (Vorjahresmieten; Lastschrift bis 15. April). Nullerklärung: 1. – 20. Januar</div>
           <div id="evVutBox" class="p-3 bg-[#F4F1EA] border-l-4 border-blue-700 text-xs"><strong class="uppercase text-blue-900">Februar (jährlich):</strong> NRU-Jahresmeldung für touristische Ferienvermietung (VUT)</div>
           <div class="p-3 bg-[#F4F1EA] border-l-4 border-slate-700 text-xs"><strong class="uppercase text-slate-900">Mai – November:</strong> Gemeindliche Grundsteuer IBI &amp; Müllgebühr (SEPA-Lastschrift schützt vor 5%–20% Zuschlag)</div>
         </div>
@@ -249,8 +249,8 @@
         <div style="background:#FEF2F2; padding:9px; border-left:3px solid #B91C1C;"><div>Verspätungszuschlag (+6 Mon.)</div><strong id="pCalPen" style="font-size:18px;">+0 €</strong></div>
       </div>
       <div style="font-size:10px; line-height:1.7;">
-        <div>• <strong>Bis 31. Dezember:</strong> AEAT Modelo 210 — Selbstnutzungssteuer (Eigennutzungstage des Vorjahres)</div>
-        <div>• <strong>1. – 20. Januar:</strong> AEAT Modelo 210 — Jährliche Mieteinnahmen-Erklärung (Vorjahresmieten)</div>
+        <div>• <strong>Bis 31. Dezember:</strong> AEAT Modelo 210 — Selbstnutzungssteuer (Eigennutzungstage des Vorjahres; für 2026: 1. April – 31. Dezember 2027)</div>
+        <div>• <strong>1. – 20. April:</strong> AEAT Modelo 210 — Jährliche Mieteinnahmen-Erklärung mit Zahlbetrag (Vorjahresmieten; Lastschrift bis 15. April). Nullerklärung: 1. – 20. Januar</div>
         <div>• <strong>Februar (jährlich):</strong> NRU-Jahresmeldung für touristische Ferienvermietung (VUT)</div>
         <div>• <strong>Mai – November:</strong> Gemeindliche Grundsteuer IBI &amp; Müllgebühr (SEPA-Lastschrift schützt vor 5%–20% Zuschlag)</div>
       </div>
@@ -305,8 +305,14 @@
         'BEGIN:VEVENT',
         'DTSTART;VALUE=DATE:20270110',
         'DTEND;VALUE=DATE:20270111',
-        'SUMMARY:AEAT Modelo 210 Alquiler Anual (Plazo 1-20 Enero)',
-        'DESCRIPTION:Liquidacion anual alquileres no residentes - https://fiscalvivienda.com/casa-calendario.html',
+        'SUMMARY:AEAT Modelo 210 Alquiler 2026 - SOLO si el resultado es cero (1-20 Enero)',
+        'DESCRIPTION:Con resultado a ingresar el plazo es del 1 al 20 de abril de 2027 - https://fiscalvivienda.com/casa-calendario.html',
+        'END:VEVENT',
+        'BEGIN:VEVENT',
+        'DTSTART;VALUE=DATE:20270410',
+        'DTEND;VALUE=DATE:20270411',
+        'SUMMARY:AEAT Modelo 210 Alquiler 2026 a ingresar (Plazo 1-20 Abril)',
+        'DESCRIPTION:Domiciliacion hasta el 15 de abril. Orden HAC/623/2026 - https://fiscalvivienda.com/casa-calendario.html',
         'END:VEVENT',
         'BEGIN:VEVENT',
         'DTSTART;VALUE=DATE:20270210',

@@ -11,7 +11,7 @@
       pdfTitle: 'Enviar copia del cálculo + Abrir PDF A4',
       pdfCalcPrefix: 'Tu cálculo actual:',
       pdfDescCar: 'Recibe en tu correo esta liquidación exacta con las 4 casillas críticas (COC K y V.7 + factura §25a UStG) y abre al instante tu Dossier PDF A4:',
-      pdfDescM210: 'Recibe en tu correo una copia de tu cuota calculada + la guía de 4 casillas del Modelo 210 (IBI 1,1%/2%, plazo 31 dic vs 20 ene y NIE por cotitular) y abre ahora el PDF A4:',
+      pdfDescM210: 'Recibe en tu correo una copia de tu cuota calculada + la guía de 4 casillas del Modelo 210 (IBI 1,1%/2%, plazo 31 dic vs 20 abr y NIE por cotitular) y abre ahora el PDF A4:',
       pdfDescRe: 'Recibe en tu correo una copia de este cálculo desglosado + resumen de plazos AEAT y abre ahora tu Memorándum PDF A4:',
       pdfDescUs: 'Send a copy of this exact worksheet to your inbox and immediately open your printable A4 Property Tax Appeal PDF:',
       ph: 'tu@email.com',
@@ -29,7 +29,7 @@
       pdfTitle: 'Enviar còpia del càlcul + Obrir PDF A4',
       pdfCalcPrefix: 'El teu càlcul:',
       pdfDescCar: 'Rep al teu correu aquesta liquidació exacta amb les 4 caselles crítiques (COC K i V.7 + factura §25a UStG) i obre al moment el Dossier PDF A4:',
-      pdfDescM210: 'Rep al teu correu una còpia de la teva quota calculada + guia de 4 caselles del Model 210 (IBI 1,1%/2%, termini 31 des vs 20 gen i NIE) i obre ara el PDF A4:',
+      pdfDescM210: 'Rep al teu correu una còpia de la teva quota calculada + guia de 4 caselles del Model 210 (IBI 1,1%/2%, termini 31 des vs 20 abr i NIE) i obre ara el PDF A4:',
       pdfDescRe: 'Rep al teu correu una còpia d\'aquest càlcul detallat i obre ara el teu Memoràndum PDF A4:',
       pdfDescUs: 'Email yourself a copy of this worksheet and immediately open your printable PDF:',
       ph: 'el-teu@email.com',
@@ -47,7 +47,7 @@
       pdfTitle: 'Email calculation copy + Open A4 PDF',
       pdfCalcPrefix: 'Your figure:',
       pdfDescCar: 'Get a saved copy of your exact import breakdown with the 4 critical boxes (COC K & V.7 + §25a UStG invoice) and open your A4 PDF now:',
-      pdfDescM210: 'Get a saved copy of your exact Modelo 210 figure + 4-box filing guide (1.1%/2% IBI coefficient, Dec 31 vs Jan 20 deadline & NIE split) and open your A4 PDF now:',
+      pdfDescM210: 'Get a saved copy of your exact Modelo 210 figure + 4-box filing guide (1.1%/2% IBI coefficient, Dec 31 vs Apr 20 deadline & NIE split) and open your A4 PDF now:',
       pdfDescRe: 'Get a saved copy of this breakdown + tax deadline summary and open your printable A4 PDF now:',
       pdfDescUs: 'Email yourself a copy of this worksheet and immediately open your printable A4 Appeal PDF:',
       ph: 'you@example.com',
@@ -65,7 +65,7 @@
       pdfTitle: 'Berechnung sichern + A4-PDF öffnen',
       pdfCalcPrefix: 'Aktuelle Berechnung:',
       pdfDescCar: 'Erhalten Sie Ihre exakte Import-Berechnung samt 4 Pflichtfeldern (COC K & V.7 + §25a-Rechnung) per E-Mail und öffnen Sie sofort Ihr A4-PDF:',
-      pdfDescM210: 'Erhalten Sie Ihre exakte Modelo-210-Summe samt 4-Felder-Prüfguide (1,1%/2,0% IBI, Frist 31.12. vs. 20.01., NIE-Aufteilung) per E-Mail und öffnen Sie sofort Ihr A4-PDF:',
+      pdfDescM210: 'Erhalten Sie Ihre exakte Modelo-210-Summe samt 4-Felder-Prüfguide (1,1%/2,0% IBI, Frist 31.12. vs. 20.04., NIE-Aufteilung) per E-Mail und öffnen Sie sofort Ihr A4-PDF:',
       pdfDescRe: 'Erhalten Sie diese Berechnung als E-Mail-Kopie und öffnen Sie sofort Ihr druckfertiges A4-PDF:',
       pdfDescUs: 'Enter your email to immediately open your PDF worksheet:',
       ph: 'ihre@email.de',
@@ -83,7 +83,7 @@
       pdfTitle: 'Сохранить расчёт на почту + Открыть PDF А4',
       pdfCalcPrefix: 'Текущий расчёт:',
       pdfDescCar: 'Получите точный расчёт с памяткой по 4 обязательным графам (COC K и V.7 + счёт §25a UStG) на почту и сразу откройте PDF-досье А4:',
-      pdfDescM210: 'Получите копию вашего точного расчёта Modelo 210 и шпаргалку по 4 графам (IBI 1,1%/2,0%, срок 31.12/20.01 и разделение по NIE) на почту и откройте PDF А4:',
+      pdfDescM210: 'Получите копию вашего точного расчёта Modelo 210 и шпаргалку по 4 графам (IBI 1,1%/2,0%, срок 31.12/20.04 и разделение по NIE) на почту и откройте PDF А4:',
       pdfDescRe: 'Получите копию этого расчёта на почту и сразу откройте PDF А4 для печати:',
       pdfDescUs: 'Введите email для мгновенного открытия PDF-листа расчёта:',
       ph: 'you@example.com',
@@ -431,10 +431,11 @@
         var isRent = useEl && useEl.value === 'rent';
         var pageUrl = 'https://fiscalvivienda.com' + window.location.pathname;
         var calUrl = 'https://fiscalvivienda.com/' + (lg === 'es' ? '' : (lg + '/')) + 'casa-calendario.html';
-        var dtStart = isRent ? '20270115' : '20261228';
-        var dtEnd = isRent ? '20270121' : '20270101';
-        var deadlineTxt = isRent ? '20/01/2027 (Alquiler anual IRNR)' : '31/12/2026 (Renta imputada IRNR)';
-        var summary = 'AEAT Modelo 210: ' + taxStr.trim() + ' — Plazo ' + (isRent ? '20/01' : '31/12');
+        var isZero = isRent && parseFloat(baseStr) === 0; // resultado cero: 1-20 enero; a ingresar: 1-20 abril
+        var dtStart = isRent ? (isZero ? '20270115' : '20270414') : '20261228';
+        var dtEnd = isRent ? (isZero ? '20270121' : '20270421') : '20270101';
+        var deadlineTxt = isRent ? (isZero ? '20/01/2027 (Alquiler 2026, resultado cero)' : '20/04/2027 (Alquiler 2026 a ingresar; domiciliacion hasta el 15/04)') : '31/12/2026 (Renta imputada IRNR)';
+        var summary = 'AEAT Modelo 210: ' + taxStr.trim() + ' — Plazo ' + (isRent ? (isZero ? '20/01' : '20/04') : '31/12');
         var desc = (
           'Cuota orientativa Modelo 210 (IRNR): ' + taxStr.trim() +
           ' | Base: ' + baseStr.trim() +
@@ -451,7 +452,7 @@
           'CALSCALE:GREGORIAN',
           'METHOD:PUBLISH',
           'BEGIN:VEVENT',
-          'UID:m210-' + (isRent ? '20270120' : '20261231') + '-' + Date.now() + '@fiscalvivienda.com',
+          'UID:m210-' + (isRent ? (isZero ? '20270120' : '20270420') : '20261231') + '-' + Date.now() + '@fiscalvivienda.com',
           'DTSTAMP:20261208T100000Z',
           'DTSTART;VALUE=DATE:' + dtStart,
           'DTEND;VALUE=DATE:' + dtEnd,
@@ -469,7 +470,7 @@
         var blob = new Blob([icsLines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
         var dl = document.createElement('a');
         dl.href = URL.createObjectURL(blob);
-        dl.download = isRent ? 'modelo-210-alquiler-20-enero.ics' : 'modelo-210-vivienda-31-diciembre.ics';
+        dl.download = isRent ? (isZero ? 'modelo-210-alquiler-20-enero.ics' : 'modelo-210-alquiler-20-abril.ics') : 'modelo-210-vivienda-31-diciembre.ics';
         document.body.appendChild(dl);
         dl.click();
         setTimeout(function() {

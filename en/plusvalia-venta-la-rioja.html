@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Capital Gains Tax & Plusvalía Calculator Selling Property in La Rioja (2026)</title>
-  <meta name="description" content="Calculate Spanish Capital Gains Tax (IRPF 19%-28% or Non-Resident 3% Modelo 211 retention) and Municipal Plusvalía (Real vs Objective method) when selling a home in La Rioja." />
+  <meta name="description" content="Calculate Spanish Capital Gains Tax (IRPF 19%-30% or Non-Resident 3% Modelo 211 retention) and Municipal Plusvalía (Real vs Objective method) when selling a home in La Rioja." />
   <link rel="canonical" href="https://fiscalvivienda.com/en/plusvalia-venta-la-rioja.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Capital Gains Tax & Plusvalía Calculator Selling Property in La Rioja (2026)" />
-  <meta property="og:description" content="Calculate Spanish Capital Gains Tax (IRPF 19%-28% or Non-Resident 3% Modelo 211 retention) and Municipal Plusvalía (Real vs Objective method) when selling a home in La Rioja." />
+  <meta property="og:description" content="Calculate Spanish Capital Gains Tax (IRPF 19%-30% or Non-Resident 3% Modelo 211 retention) and Municipal Plusvalía (Real vs Objective method) when selling a home in La Rioja." />
   <meta property="og:url" content="https://fiscalvivienda.com/en/plusvalia-venta-la-rioja.html" />
   <meta name="google-adsense-account" content="ca-pub-7537646897013970" />
   <script>
@@ -169,7 +169,7 @@
           <div>
             <label class="block text-xs font-semibold mb-1.5">Seller Tax Residency Profile</label>
             <select id="profIn" onchange="calcSale()" class="w-full border border-slate-300 bg-[#F4F1EA] p-2.5 text-xs font-semibold">
-              <option value="res">Spanish Tax Resident (IRPF 19%–28% brackets)</option>
+              <option value="res">Spanish Tax Resident (IRPF 19%–30% brackets)</option>
               <option value="reinv">Main Home Reinvestment / Over 65 Main Home (0 € Exempt)</option>
               <option value="nonres">Non-Resident Seller — 3% Modelo 211 Withholding + 19% EU Tax</option>
             </select>
@@ -210,7 +210,7 @@
 
     <section class="mt-10 bg-white line-box p-6 sm:p-8 text-xs sm:text-sm text-slate-600 space-y-2">
       <h2 class="font-serif text-2xl font-bold text-[#0B1220]">Worked Sale Tax Example in La Rioja: 122.100 € → 165.000 €</h2>
-      <p>Under Spain's <strong>Royal Decree-Law 26/2021</strong>, sellers in La Rioja legally choose the lower Municipal Plusvalía between the <em>Objective Cadastral Formula</em> and <em>Actual Capital Gain Method</em> (0 € if sold at a loss), and deduct Municipal Plusvalía from national Capital Gains tax (19%–28%).</p>
+      <p>Under Spain's <strong>Royal Decree-Law 26/2021</strong>, sellers in La Rioja legally choose the lower Municipal Plusvalía between the <em>Objective Cadastral Formula</em> and <em>Actual Capital Gain Method</em> (0 € if sold at a loss), and deduct Municipal Plusvalía from national Capital Gains tax (19%–30%). The calculation uses the maximum coefficients of Royal Decree-Law 29/2026, for sales from 1 December 2026 outside the Basque Country and Navarre; your town hall may apply lower ones.</p>
     </section>
 
     <section class="mt-10 pt-8 line-t">
@@ -232,8 +232,8 @@
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4bfa5fa1609e4c83b2df03f95f03c913"}'></script>
 
   <script>
-    // Official BOE maximum objective coefficients by years of ownership (RD-ley 26/2021 updated table)
-    const COEF = {1:0.15,2:0.15,3:0.15,4:0.16,5:0.18,6:0.19,7:0.20,8:0.19,9:0.15,10:0.12,11:0.10,12:0.09,13:0.09,14:0.09,15:0.10,16:0.12,17:0.16,18:0.21,19:0.27,20:0.45};
+    // Official BOE maximum objective coefficients by years of ownership (RD-ley 29/2026, art. 10, in force since 2026-12-01)
+    const COEF = {1:0.16,2:0.16,3:0.17,4:0.17,5:0.19,6:0.21,7:0.23,8:0.24,9:0.25,10:0.22,11:0.18,12:0.14,13:0.12,14:0.11,15:0.11,16:0.11,17:0.11,18:0.13,19:0.20,20:0.30};
     function fmt(n) { return Math.round(n).toLocaleString('es-ES') + ' €'; }
     function calcIrpfSavings(g) {
       if (g <= 0) return 0;
@@ -242,7 +242,7 @@
       if (g > 6000) t += Math.min(g - 6000, 44000) * 0.21;
       if (g > 50000) t += Math.min(g - 50000, 150000) * 0.23;
       if (g > 200000) t += Math.min(g - 200000, 100000) * 0.27;
-      if (g > 300000) t += (g - 300000) * 0.28;
+      if (g > 300000) t += (g - 300000) * 0.30;
       return t;
     }
     function calcSale() {
@@ -264,7 +264,7 @@
       let methodLbl = 'Exento (venta sin incremento de valor)';
       if (grossGain > 0) {
         const vSuelo = cat * landPct;
-        const c = COEF[Math.min(yrs, 20)] || 0.45;
+        const c = COEF[Math.min(yrs, 20)] || 0.30;
         const baseObj = vSuelo * c;
         const baseReal = grossGain * landPct;
         const taxRate = 0.29; // Tipo municipal medio capitales (máx legal 30%)

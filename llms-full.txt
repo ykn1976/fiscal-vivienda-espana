@@ -13,7 +13,7 @@
 - [German Portal — Grunderwerbsteuer (ITP) & Modelo 210 Spanien](https://fiscalvivienda.com/de/)
 - [Catalan Portal — Calculadora ITP i Impostos d'Habitatge](https://fiscalvivienda.com/ca/)
 - [Russian Portal — Налоги при покупке и владении недвижимостью в Испании](https://fiscalvivienda.com/ru/)
-- [Modelo 210 Non-Resident Property Tax Calculator (Imputed Dec 31 & Rental Jan 20)](https://fiscalvivienda.com/calculadora-modelo-210-irnr-no-residentes.html)
+- [Modelo 210 Non-Resident Property Tax Calculator (Imputed Dec 31 & Rental Apr 20)](https://fiscalvivienda.com/calculadora-modelo-210-irnr-no-residentes.html)
 - [Casa Calendario — Non-Resident & Landlord Tax Calendar (.ics Alerts & Co-Owner Split)](https://fiscalvivienda.com/casa-calendario.html)
 - [Plusvalía Municipal (IIVTNU) & Capital Gains IRPF Seller Calculator](https://fiscalvivienda.com/calculadora-plusvalia-irpf-venta.html)
 - [Rental Yield (Gross / Net / Mortgage ROE) & Ley de Vivienda IRPF Reductions](https://fiscalvivienda.com/calculadora-rentabilidad-alquiler-espana.html)
@@ -201,7 +201,7 @@
 
 ## Modelo 210 Non-Resident Tax (IRNR) Quick Statutory Rules
 - **Imputed Income (Empty / Personal Use Days):** `Valor Catastral * (1.1% if revised within 10 yrs else 2.0%) * (Days / 365) * Ownership%`, taxed at **19%** (EU/EEA residents) or **24%** (non-EU residents: UK, USA, Switzerland, etc.). Deadline: **December 31** of the following calendar year.
-- **Rental Income (Rented Days):** Taxed at **19% on net income** (deducting proportional IBI, community fees, insurance, mortgage interest, repairs, and 3% building depreciation for EU/EEA residents) or **24% on gross rent without deductions** (non-EU residents). Annual grouping filing window: **January 1 – January 20**.
+- **Rental Income (Rented Days):** Taxed at **19% on net income** (deducting proportional IBI, community fees, insurance, mortgage interest, repairs, and 3% building depreciation for EU/EEA residents) or **24% on gross rent without deductions** (non-EU residents). Annual grouping filing window: **April 1 – April 20** of the following year (nil returns: January 1 – 20).
 
 ---
 
