@@ -84,7 +84,7 @@
             <input id="rateIn" type="number" step="0.01" value="2.02" oninput="recalcAD()" class="w-full p-2.5 bg-[#F7F5F0] line-box font-bold text-sm" />
           </div>
           <div>
-            <label for="hsIn" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">4. Homestead Exemption ($)</label>
+            <label for="hsIn" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">4. Homeowner Exemption — EAV ($)</label>
             <input id="hsIn" type="number" step="1000" value="10000" oninput="recalcAD()" class="w-full p-2.5 bg-[#F7F5F0] line-box font-bold text-sm" />
           </div>
         </div>
@@ -203,8 +203,10 @@
       document.getElementById('assDisp').textContent = fmtU(ass);
       document.getElementById('compDisp').textContent = fmtU(comp);
 
-      const curTax = Math.max(0, ass - hs) * (rate / 100);
-      const fairTax = Math.max(0, comp - hs) * (rate / 100);
+      const eqFactor = 0.30163;
+      const eavRate = (rate / 100) / eqFactor;
+      const curTax = Math.max(0, ass * eqFactor - hs) * eavRate;
+      const fairTax = Math.max(0, comp * eqFactor - hs) * eavRate;
       const saveYr = Math.max(0, curTax - fairTax);
 
       document.getElementById('saveYrOut').textContent = fmtU(saveYr) + ' / yr';
