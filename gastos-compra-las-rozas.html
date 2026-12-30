@@ -213,15 +213,45 @@
             <input id="priceNumber" type="number" min="20000" max="15000000" step="1000" value="480000" oninput="syncPrice(this.value)" class="px-3 py-1 bg-white line-box text-sm font-bold w-36 text-right focus:outline-none focus:border-[#0B1220]" />
           </div>
         </div>
-
-        <div id="reducedWrap" class="pt-4 line-t">
-          <label for="chkReduced" class="flex items-start gap-3 p-3.5 bg-[#F4F1EA] line-box cursor-pointer">
-            <input type="checkbox" id="chkReduced" onchange="recalc()" class="mt-1 w-4 h-4 accent-[#9A5B13]" />
-            <span class="text-xs leading-relaxed">
-              <strong class="block text-[#0B1220]">Aplicar Bonificación / Tipo Reducido (4%)</strong>
-              <span class="text-slate-700">Familia Numerosa (4%) / Bonificación habitual ≤250k€ (5,4%)</span>
-            </span>
-          </label>
+        <div id="reducedWrap" style="display:none"><input type="checkbox" id="chkReduced" /></div>
+        <div id="madridTaxWrap" class="pt-4 line-t space-y-3">
+          <div class="p-3.5 bg-[#F4F1EA] line-box space-y-3 text-xs">
+            <div class="grid sm:grid-cols-2 gap-3">
+              <div>
+                <label for="madridRegime" class="block text-[11px] font-bold uppercase tracking-[0.14em] text-slate-600 mb-1">Régimen fiscal Madrid (2026 / Ley 12/2026):</label>
+                <select id="madridRegime" onchange="recalc()" class="w-full p-2.5 bg-white line-box text-xs font-semibold text-[#0B1220]">
+                  <option value="general" selected>General 6% (segunda vivienda, inversión o sin requisitos)</option>
+                  <option value="habitual_250k">Vivienda habitual ≤250.000 € (bonif. 10% cuota → 5,4%)</option>
+                  <option value="under40_2027">Menor de 40 años · habitual ≤450.000 € (Ley 12/2026 → 4%)</option>
+                  <option value="familia_numerosa">Familia Numerosa · vivienda habitual (4% ITP)</option>
+                </select>
+              </div>
+              <div>
+                <label for="madridDeedDate" class="block text-[11px] font-bold uppercase tracking-[0.14em] text-slate-600 mb-1">Fecha prevista de escritura:</label>
+                <select id="madridDeedDate" onchange="recalc()" class="w-full p-2.5 bg-white line-box text-xs font-semibold text-[#0B1220]">
+                  <option value="2026" selected>Hasta 31/12/2026 (norma 2026)</option>
+                  <option value="2027">Desde 01/01/2027 (Ley 12/2026 en vigor)</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <div>
+                <label for="madridShare" class="block text-[11px] font-bold uppercase tracking-[0.14em] text-slate-600 mb-1">Cuota de compra que cumple requisitos:</label>
+                <select id="madridShare" onchange="recalc()" class="w-full p-2.5 bg-white line-box text-xs font-semibold text-[#0B1220]">
+                  <option value="100" selected>100% (todos los compradores cumplen)</option>
+                  <option value="50">50% (1 de 2 cotitulares iguales cumple)</option>
+                </select>
+              </div>
+              <div id="madridVpoWrap" style="display:none">
+                <label for="madridVpo" class="block text-[11px] font-bold uppercase tracking-[0.14em] text-slate-600 mb-1">Tipo de IVA en obra nueva (RDL 29/2026):</label>
+                <select id="madridVpo" onchange="recalc()" class="w-full p-2.5 bg-white line-box text-xs font-semibold text-[#0B1220]">
+                  <option value="0" selected>Vivienda libre habitual (10% IVA)</option>
+                  <option value="1">VPO régimen especial / VPD permanente (4% IVA)</option>
+                </select>
+              </div>
+            </div>
+            <p id="madridRuleStatus" class="text-[11px] text-slate-700 leading-relaxed">Tarifa general 6% ITP (segunda vivienda, inversión o sin requisitos de bonificación).</p>
+          </div>
         </div>
 
         <div class="pt-4 line-t space-y-4">
@@ -252,7 +282,7 @@
 
         <div class="pt-3 text-xs text-slate-700 bg-[#F4F1EA] p-4 line-box leading-relaxed border-l-4 border-l-[#9A5B13]">
           <strong class="text-[#0B1220] uppercase tracking-wider text-[11px] block mb-1">Comunidad de Madrid:</strong>
-          Madrid aplica el ITP general más competitivo de régimen común (6%), con bonificación del 10% en cuota (5,4% efectivo) para viviendas habituales hasta 250.000 € y tipo superreducido del 4% para familias numerosas.
+          Madrid aplica el ITP general del 6%. En 2026 conviven la bonificación del 10% en cuota (5,4% efectivo) para vivienda habitual ≤250.000 € y el 4% para familia numerosa; desde el 01/01/2027 (Ley 12/2026) se suma el 4% ITP y 0,4% AJD para menores de 40 años en vivienda habitual ≤450.000 € sobre la cuota que cumpla requisitos.
         </div>
       </div>
 
@@ -542,6 +572,7 @@
       { name: "Comunidad Valenciana (9%)", rate: 9.0, url: 'itp-comunidad-valenciana.html', slug: 'comunidad-valenciana' },
       { name: "Catalu\u00f1a (10%\u201313%)", rate: 10.0, url: 'itp-cataluna.html', slug: 'cataluna' }
     ];
+    const MADRID_TXT = {"lbl_gen": "ITP General Madrid", "lbl_hab250": "ITP Madrid habitual ≤250k€", "lbl_u40": "ITP Madrid <40 (Ley 12/2026)", "lbl_fn": "ITP Familia Numerosa", "msg_gen": "Tarifa general 6% ITP (segunda vivienda, inversión o sin requisitos de bonificación).", "msg_hab_ok": "Art. 30 bis aplicado: bonificación del 10% sobre cuota (5,4% efectivo en vivienda habitual ≤250.000 € con anejos; incompatible con otras reducciones).", "msg_hab_over": "Precio >250.000 €: excede el límite total de la bonificación habitual Art. 30 bis; se aplica el tipo general del 6%.", "msg_u40_date": "Ley 12/2026 entra en vigor el 01/01/2027: para escrituras de 2026 se aplica la tarifa ordinaria (6% ITP / 0,75% AJD).", "msg_u40_over": "Precio >450.000 €: excede el tope máximo conjunto (con garajes/anejos) de la Ley 12/2026; se aplica el tipo general (6% ITP / 0,75% AJD).", "msg_u40_ok": "Ley 12/2026 (01/01/2027): tipo reducido 4% ITP al 100% (<40 años, habitual ≤450.000 €, venta previa ±2 años y ocupación 12m/3a).", "msg_u40_split": "Ley 12/2026 (regla por titularidad): solo la parte del comprador <40 tributa al 4% y el resto al 6% → tipo efectivo {eff}%.", "msg_fn": "Tipo reducido 4% para familia numerosa en vivienda habitual sobre la cuota que cumple requisitos.", "msg_new_std": "Obra nueva ordinaria en Madrid: 10% IVA + 0,75% AJD.", "msg_vpo": "VPO régimen especial / VPD permanente (RDL 29/2026): 4% IVA + 0,75% AJD.", "msg_new_u40": "Ley 12/2026 obra nueva (desde 01/01/2027): AJD reducido al 0,4% sobre la cuota <40 años (≤450.000 €)."};
     let mode = 'used';
     let currentPrice = 480000;
     function fmt(n) { return Math.round(n).toLocaleString('es-ES') + ' €'; }
@@ -549,7 +580,10 @@
       mode = m;
       document.getElementById('btnUsed').className = m === 'used' ? 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-[#0B1220] text-white line-r' : 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-white text-[#0B1220] hover:bg-slate-100 line-r';
       document.getElementById('btnNew').className = m === 'new' ? 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-[#0B1220] text-white' : 'py-3.5 px-4 text-xs font-bold uppercase tracking-wider bg-white text-[#0B1220] hover:bg-slate-100';
-      document.getElementById('reducedWrap').style.display = m === 'used' ? 'block' : 'none';
+      const rw = document.getElementById('reducedWrap');
+      const mvw = document.getElementById('madridVpoWrap');
+      if (mvw) { mvw.style.display = m === 'new' ? 'block' : 'none'; }
+      else if (rw) { rw.style.display = m === 'used' ? 'block' : 'none'; }
       recalc();
     }
     function syncPrice(val) {
@@ -581,6 +615,71 @@
       document.getElementById('mortgageSummaryStrip').style.display = hasMortgage ? 'grid' : 'none';
 
       let tax = 0, taxLabel = '';
+      const mRegEl = document.getElementById('madridRegime');
+      if (mRegEl) {
+        const mReg = mRegEl.value;
+        const mDate = document.getElementById('madridDeedDate').value;
+        const mShare = Math.min(100, Math.max(0, parseFloat(document.getElementById('madridShare').value || '100'))) / 100.0;
+        const mVpoEl = document.getElementById('madridVpo');
+        const isVpo = mVpoEl && mVpoEl.value === '1';
+        const is2027 = (mDate === '2027');
+        let statusMsg = '';
+        if (mode === 'used') {
+          if (mReg === 'general') {
+            tax = currentPrice * 0.06;
+            taxLabel = MADRID_TXT.lbl_gen + ' (6%)';
+            statusMsg = MADRID_TXT.msg_gen;
+          } else if (mReg === 'habitual_250k') {
+            if (currentPrice <= 250000) {
+              const eff = 6.0 * (1.0 - 0.10 * mShare);
+              tax = currentPrice * (eff / 100.0);
+              taxLabel = MADRID_TXT.lbl_hab250 + ' (' + eff.toFixed(2).replace(/\.00$/, '').replace('.', ',') + '%)';
+              statusMsg = MADRID_TXT.msg_hab_ok;
+            } else {
+              tax = currentPrice * 0.06;
+              taxLabel = MADRID_TXT.lbl_gen + ' (6%)';
+              statusMsg = MADRID_TXT.msg_hab_over;
+            }
+          } else if (mReg === 'under40_2027') {
+            if (!is2027) {
+              tax = currentPrice * 0.06;
+              taxLabel = MADRID_TXT.lbl_gen + ' (6%)';
+              statusMsg = MADRID_TXT.msg_u40_date;
+            } else if (currentPrice > 450000) {
+              tax = currentPrice * 0.06;
+              taxLabel = MADRID_TXT.lbl_gen + ' (6%)';
+              statusMsg = MADRID_TXT.msg_u40_over;
+            } else {
+              const eff = mShare * 4.0 + (1.0 - mShare) * 6.0;
+              tax = currentPrice * (eff / 100.0);
+              taxLabel = MADRID_TXT.lbl_u40 + ' (' + eff.toFixed(2).replace(/\.00$/, '').replace('.', ',') + '%)';
+              statusMsg = mShare < 1 ? MADRID_TXT.msg_u40_split.replace('{eff}', eff.toFixed(2).replace('.', ',')) : MADRID_TXT.msg_u40_ok;
+            }
+          } else if (mReg === 'familia_numerosa') {
+            const eff = mShare * 4.0 + (1.0 - mShare) * 6.0;
+            tax = currentPrice * (eff / 100.0);
+            taxLabel = MADRID_TXT.lbl_fn + ' (' + eff.toFixed(2).replace(/\.00$/, '').replace('.', ',') + '%)';
+            statusMsg = MADRID_TXT.msg_fn;
+          }
+        } else {
+          const ivaRate = isVpo ? 4.0 : 10.0;
+          let ajdRate = 0.75;
+          if (mReg === 'under40_2027') {
+            if (is2027 && currentPrice <= 450000) {
+              ajdRate = mShare * 0.4 + (1.0 - mShare) * 0.75;
+              statusMsg = MADRID_TXT.msg_new_u40;
+            } else {
+              statusMsg = !is2027 ? MADRID_TXT.msg_u40_date : MADRID_TXT.msg_u40_over;
+            }
+          } else {
+            statusMsg = isVpo ? MADRID_TXT.msg_vpo : MADRID_TXT.msg_new_std;
+          }
+          tax = currentPrice * ((ivaRate + ajdRate) / 100.0);
+          taxLabel = (isVpo ? 'IVA VPO/VPD (4%)' : 'IVA (10%)') + ' + AJD (' + ajdRate.toFixed(2).replace(/0$/, '').replace(/\.00$/, '').replace('.', ',') + '%)';
+        }
+        const stEl = document.getElementById('madridRuleStatus');
+        if (stEl) stEl.textContent = statusMsg;
+      } else {
       if (mode === 'used') {
         if (isReduced) {
           tax = currentPrice * (REGION.itpReduced / 100.0);
@@ -588,9 +687,6 @@
         } else if (REGION.brackets) {
           tax = computeProgressiveITP(currentPrice, REGION.brackets);
           taxLabel = `ITP Progresivo (${((tax / currentPrice) * 100).toFixed(2)}%)`;
-        } else if (REGION.name === 'Comunidad de Madrid' && currentPrice <= 250000) {
-          tax = currentPrice * 0.054;
-          taxLabel = `ITP Madrid ≤250k€ (5,4%)`;
         } else {
           tax = currentPrice * (REGION.itpGeneral / 100.0);
           taxLabel = `ITP General (${REGION.itpGeneral}%)`;
@@ -598,6 +694,7 @@
       } else {
         tax = currentPrice * ((REGION.newBuildRate + REGION.ajdGeneral) / 100.0);
         taxLabel = `${REGION.newBuildTaxName} (${REGION.newBuildRate}%) + AJD (${REGION.ajdGeneral}%)`;
+      }
       }
 
       const notary = Math.min(2100, Math.max(620, 520 + currentPrice * 0.0014));

@@ -588,9 +588,6 @@
         } else if (REGION.brackets) {
           tax = computeProgressiveITP(currentPrice, REGION.brackets);
           taxLabel = `ITP Progressiu (${((tax / currentPrice) * 100).toFixed(2)}%)`;
-        } else if (REGION.name === 'Comunidad de Madrid' && currentPrice <= 250000) {
-          tax = currentPrice * 0.054;
-          taxLabel = `ITP Madrid ≤250k€ (5,4%)`;
         } else {
           tax = currentPrice * (REGION.itpGeneral / 100.0);
           taxLabel = `ITP General (${REGION.itpGeneral}%)`;
